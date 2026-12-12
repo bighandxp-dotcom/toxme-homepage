@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>비급여 진료비용 · 제증명수수료 | 톡스미의원</title>
+<meta name="description" content="톡스미의원(TOXME CLINIC)의 비급여 진료비용과 제증명수수료 고지. 의료법 제45조에 따른 안내입니다.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://toxme.co.kr/fees.html">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link id="gf" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300..500&family=Noto+Serif+KR:wght@400..600&display=swap" rel="stylesheet" media="print">
+<script>/* 한글 글꼴 스타일은 화면을 막지 않게 불러온 뒤(media=print) 다 받으면 켠다 */(function(l){if(!l)return;var f=function(){l.media='all'};l.addEventListener('load',f);if(l.sheet)f()})(document.getElementById('gf'))</script>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300..500&family=Noto+Serif+KR:wght@400..600&display=swap" rel="stylesheet"></noscript>
+<style>
+@font-face{font-family:"Marcellus";src:url(fonts/marcellus.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+/* 톡스미의원 홈페이지(index.html)의 딸린 화면. 같은 블랙 · 골드 메뉴판 결로, 인쇄된 요금표처럼 조용하게.
+   금액과 항목은 tools/build_fees.py 의 표에서 만들어 넣는다. */
+:root{color-scheme:dark;--bg:#000;--line:#24211d;--line2:#3b362e;--gold:#c5a059;--gold2:#a98f5c;--champ:#ecdcb2;--brass:#8c7239;--silver:#cbcac5;--ink:#f1ebe0;--mute:#a59f93;--dim:#7d776d;
+--eng:"Marcellus","Noto Serif KR","Noto Serif CJK KR",serif;--ks:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",serif;--sans:"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+html[data-lang=zh]{--eng:"Marcellus","Noto Serif SC","Noto Serif CJK SC",serif;--ks:"Noto Serif SC","Noto Serif CJK SC","Songti SC",serif;--sans:"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.8 var(--sans);overflow-x:clip;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+html[data-lang=zh] body{word-break:normal}
+h1,h2,h3,p,ul,dl,dd,dt{margin:0;padding:0}ul{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}small{font-size:inherit}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,20px)}
+.eng{font-family:var(--eng);letter-spacing:.3em;font-size:12.5px;color:var(--gold2);font-style:normal}
+:focus-visible{outline:1px solid var(--champ);outline-offset:3px}
+::selection{background:var(--gold);color:#000}
+html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-only]:not([data-only~=zh]),html[data-lang=en] [data-only]:not([data-only~=en]){display:none!important}
+.gl{display:block;font:300 12.5px/1.5 "Noto Sans KR","Noto Sans CJK KR",sans-serif;color:#8d93a8;letter-spacing:0;margin-top:2px;word-break:keep-all;white-space:normal}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{:root{--bg:#fff;--ink:#000;--mute:#333;--dim:#444;--line:#ccc;--line2:#999;--gold:#000;--champ:#000;--brass:#666;--silver:#000}.hd{position:static}.lang,.back,#rv,.jump{display:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{position:sticky;top:0;z-index:40;background:rgba(0,0,0,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd .in{display:flex;align-items:center;gap:18px;min-height:66px;padding-inline:max(4vw,16px)}
+.logo{display:flex;align-items:center;color:var(--champ);margin-right:auto}
+.logo svg{display:block;height:21px;width:auto;flex:none;fill:currentColor}
+.lang{display:flex;border:1px solid var(--line2)}
+.lang button{border:0;background:none;cursor:pointer;min-width:42px;min-height:36px;padding:0 8px;font-size:13px;color:var(--mute)}
+.lang button[aria-pressed=true]{background:none;color:var(--champ);font-weight:500;box-shadow:inset 0 -1px 0 var(--gold)}
+.back{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:4px 16px 4px 14px;border:1px solid var(--gold);color:var(--champ);font-size:14px;line-height:1.3;transition:background .25s}
+.back:hover{background:rgba(197,160,89,.16)}
+.back::before{content:"";width:7px;height:7px;flex:none;border-left:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg)}
+.hd .logo,.hd .lang,.hd .back{flex:none}.hd .back .gl{display:none}
+@media(max-width:560px){.logo svg{height:17px}.hd .in{gap:12px}.back{padding-inline:12px}}
+</style>
+<header class="hd"><div class="in">
+  <a class="logo" href="./" data-home aria-label="TOXME CLINIC"><svg viewBox="0 0 3079 742" aria-hidden="true"><path fill-rule="evenodd" d="M3000 735C2990 735 2977 734 2970 733C2960 732 2874 731 2872 732C2872 733 2867 732 2862 731C2857 731 2849 730 2845 730C2841 730 2832 730 2826 729C2819 729 2805 729 2795 730C2785 730 2774 730 2771 730C2763 729 2742 727 2728 726C2716 726 2716 726 2713 722C2710 718 2706 718 2699 722C2690 727 2674 726 2671 719C2670 715 2667 599 2669 592C2669 591 2669 570 2670 546C2670 522 2670 499 2670 494C2670 490 2670 476 2670 464C2670 451 2670 434 2671 425C2672 413 2672 407 2671 401C2670 392 2670 365 2671 218C2672 183 2672 131 2672 102C2673 69 2673 45 2674 42C2674 38 2675 34 2676 32C2677 24 2672 25 2757 25C2798 24 2852 25 2876 25C2901 26 2937 26 2956 26C3079 28 3070 27 3072 38C3077 62 3067 64 2951 59C2936 59 2908 58 2890 58C2867 58 2854 58 2850 57C2846 56 2831 56 2806 56C2781 55 2767 55 2765 54C2756 51 2749 53 2748 60C2744 71 2743 354 2746 359C2748 361 2757 362 2794 363C2814 363 2839 363 2850 363C2874 364 2949 365 2971 365C2997 366 3005 373 2998 390C2995 397 2950 401 2922 396C2918 395 2895 395 2863 394C2828 394 2809 394 2806 393C2803 392 2798 392 2795 392C2792 393 2784 392 2777 392C2749 388 2734 390 2740 397C2745 401 2745 407 2743 438C2743 454 2742 475 2742 486C2743 514 2742 554 2742 574C2742 593 2742 605 2742 640C2742 650 2742 667 2742 676C2741 700 2740 699 2779 700C2795 700 2823 700 2842 700C2862 701 2892 701 2910 701C2928 702 2958 702 2976 703C2994 703 3020 703 3032 703C3063 704 3065 705 3065 720C3066 735 3055 737 3000 735ZM2520 722C2517 721 2514 721 2510 722C2506 722 2501 722 2499 722C2496 721 2492 721 2490 721C2474 721 2472 714 2473 648C2473 609 2474 584 2475 564C2476 550 2476 536 2475 526C2474 498 2474 410 2476 394C2477 384 2477 378 2476 371C2475 362 2475 236 2476 234C2477 234 2477 226 2476 217C2475 197 2476 171 2479 168C2484 162 2484 160 2480 156C2474 149 2475 138 2480 134C2488 130 2484 110 2476 110C2471 110 2467 119 2470 126C2471 130 2471 130 2469 134C2466 141 2456 173 2456 176C2456 178 2450 197 2446 208C2445 212 2442 221 2440 228C2437 234 2435 242 2434 245C2431 253 2426 268 2423 280C2420 291 2417 300 2413 309C2412 313 2410 319 2409 324C2407 329 2405 337 2403 342C2401 348 2399 357 2397 361C2396 366 2394 372 2393 375C2392 377 2391 381 2391 383C2390 385 2389 390 2387 394C2384 401 2381 413 2374 434C2367 460 2364 469 2362 474C2359 482 2352 505 2348 517C2346 523 2344 530 2343 534C2342 537 2340 543 2339 547C2337 551 2335 557 2334 560C2333 563 2331 571 2329 578C2318 611 2313 628 2309 639C2306 647 2304 653 2299 668C2288 703 2284 712 2279 716C2272 720 2255 722 2247 718C2242 716 2241 716 2237 717C2229 719 2212 718 2207 716C2200 714 2198 710 2193 694C2191 689 2189 682 2187 678C2185 674 2183 669 2183 666C2180 657 2175 642 2173 636C2171 633 2170 628 2169 626C2168 624 2166 618 2164 614C2163 610 2160 604 2159 601C2159 598 2156 592 2155 589C2153 585 2151 579 2150 575C2149 571 2146 562 2143 556C2141 550 2137 539 2135 533C2133 527 2130 520 2129 517C2128 515 2127 511 2126 508C2122 494 2110 461 2108 456C2107 454 2106 452 2106 451C2106 451 2104 446 2102 441C2100 435 2098 430 2098 429C2098 428 2097 426 2096 424C2092 415 2090 409 2089 406C2089 404 2087 399 2085 396C2082 386 2077 372 2077 370C2077 370 2076 367 2074 364C2073 361 2072 359 2072 358C2072 357 2071 355 2070 353C2069 350 2067 344 2065 339C2064 334 2061 326 2059 321C2057 316 2055 310 2054 308C2053 305 2050 298 2048 292C2046 285 2042 275 2040 269C2034 253 2033 249 2031 244C2030 242 2029 239 2029 238C2029 236 2025 227 2023 223C2022 221 2021 219 2020 216C2020 214 2018 209 2018 207C2017 205 2015 199 2014 195C2013 191 2011 187 2010 186C2010 184 2009 182 2008 180C2008 178 2007 175 2006 173C2005 171 2004 169 2004 167C2004 166 2003 164 2003 162C1999 154 1998 147 1999 145C2001 142 2001 137 1999 134C1998 133 1997 129 1996 125C1993 115 1983 95 1980 94C1971 89 1963 105 1971 114C1973 117 1973 106 1973 234C1973 242 1973 262 1973 278C1973 295 1973 315 1973 324C1973 333 1973 352 1973 366C1973 381 1973 399 1973 406C1973 412 1973 449 1973 488C1973 564 1973 580 1973 625C1973 677 1973 705 1972 709C1969 717 1956 719 1948 712C1945 709 1944 652 1946 609C1947 596 1947 588 1946 574C1944 559 1944 553 1945 540C1946 531 1946 516 1946 507C1945 487 1945 455 1946 426C1947 393 1945 145 1945 138C1944 135 1945 122 1945 109C1946 94 1947 79 1946 68C1945 37 1948 21 1953 19C1958 17 2019 19 2023 21C2027 24 2033 35 2039 54C2042 61 2046 73 2050 82C2064 122 2073 146 2082 169C2083 174 2087 185 2090 192C2093 199 2097 210 2099 216C2101 222 2104 229 2105 232C2107 237 2111 248 2120 272C2126 290 2136 318 2141 328C2143 335 2148 348 2151 358C2155 369 2163 392 2169 409C2185 450 2194 475 2204 504C2207 513 2212 527 2215 534C2218 541 2222 554 2225 562C2228 571 2232 581 2234 586C2237 594 2243 610 2254 642C2257 650 2259 657 2259 659C2259 663 2262 669 2265 671C2271 674 2274 670 2277 656C2277 651 2279 642 2281 638C2283 633 2285 624 2287 618C2289 613 2291 606 2292 602C2293 599 2295 594 2296 592C2296 589 2298 584 2299 582C2300 579 2302 573 2303 570C2303 566 2305 561 2306 560C2307 556 2309 551 2315 529C2317 525 2318 520 2319 519C2320 517 2322 513 2323 509C2323 504 2325 500 2325 498C2326 497 2327 493 2328 490C2329 486 2334 470 2340 454C2342 447 2348 428 2352 415C2354 409 2356 401 2358 396C2360 391 2362 385 2362 382C2364 376 2370 358 2373 348C2376 340 2379 330 2382 321C2383 316 2385 310 2386 307C2389 299 2392 290 2394 280C2396 276 2398 270 2399 266C2400 262 2403 255 2405 248C2409 233 2421 197 2423 190C2424 186 2426 180 2428 175C2431 164 2441 131 2445 122C2448 112 2460 75 2467 52C2477 21 2475 22 2513 22C2541 23 2543 23 2546 28C2548 32 2548 129 2547 329C2547 361 2547 391 2547 394C2547 418 2546 494 2546 497C2545 499 2545 512 2546 526C2547 543 2547 555 2546 564C2545 575 2545 677 2545 707C2546 720 2534 727 2520 722ZM882 722C880 722 875 721 870 720C865 719 859 718 855 717C843 714 841 713 837 713C829 713 788 695 768 682C746 668 739 663 733 658C730 656 725 651 722 649C712 642 681 611 673 600C669 596 664 589 662 586C660 584 655 577 652 572C649 567 644 559 641 556C627 536 605 482 599 458C599 455 598 450 597 448C593 431 592 425 592 421C592 419 591 412 590 407C586 385 586 340 591 314C607 221 636 161 693 102C721 74 771 38 794 31C796 30 800 28 804 26C836 10 907 1 949 8C985 14 1009 20 1034 31C1045 36 1068 47 1075 52C1079 55 1084 59 1086 60C1103 69 1139 102 1152 118C1156 123 1161 130 1164 134C1180 152 1207 199 1218 227C1231 260 1241 302 1241 322C1241 326 1241 331 1242 334C1244 347 1245 353 1244 373C1243 397 1242 407 1239 419C1238 423 1237 430 1236 435C1235 441 1235 444 1233 447C1230 450 1230 451 1231 457C1231 464 1228 474 1217 502C1215 505 1213 511 1211 513C1210 516 1209 519 1209 519C1209 521 1200 539 1197 543C1196 544 1193 549 1191 554C1183 569 1180 573 1166 585C1165 586 1164 589 1163 591C1162 598 1162 598 1153 608C1148 613 1141 621 1137 625C1134 630 1129 635 1126 637C1124 639 1118 644 1113 648C1109 651 1102 657 1099 660C1095 663 1090 667 1088 668C1085 669 1083 670 1082 671C1082 672 1080 673 1078 674C1073 676 1066 681 1061 685C1059 686 1056 688 1054 689C1052 690 1049 692 1046 694C1044 695 1040 697 1039 698C1037 698 1033 699 1031 701C1029 702 1022 704 1017 706C1013 707 1005 710 1001 711C994 714 982 717 962 720C951 722 890 723 882 722ZM241 720C237 718 234 716 233 715C230 712 229 292 232 288C234 284 234 287 234 326C236 423 237 464 238 466C240 468 245 467 245 464C247 457 245 80 243 70C239 51 234 44 222 44C216 44 216 44 213 48C210 54 201 55 170 54C160 54 148 55 144 55C137 56 87 57 47 57C21 57 19 57 15 55C2 49 3 28 17 25C28 23 143 20 212 20C266 20 309 19 323 18C347 16 517 14 523 16C542 23 525 49 503 47C499 46 492 46 486 47C480 48 455 48 430 49C404 49 373 49 359 50C332 51 332 51 326 45C322 42 322 42 316 42C302 42 296 48 294 66C292 80 293 637 294 640C296 642 299 641 302 639C303 638 304 637 304 638C306 640 306 710 305 713C301 721 267 726 266 718C265 713 261 711 259 715C252 723 251 723 241 720ZM1782 715C1778 713 1775 713 1772 713C1751 715 1735 712 1731 704C1730 701 1720 685 1706 660C1703 655 1699 649 1697 646C1696 644 1689 634 1683 623C1676 612 1669 600 1666 596C1663 591 1659 583 1656 578C1652 572 1648 565 1645 561C1643 557 1640 552 1638 549C1636 546 1632 539 1629 534C1618 516 1608 502 1604 493C1600 487 1595 478 1582 458C1578 451 1574 444 1572 441C1569 434 1564 425 1559 419C1558 417 1556 413 1555 412C1555 410 1553 406 1551 404C1547 399 1547 399 1548 394C1549 384 1541 380 1533 387C1531 389 1528 392 1525 394C1523 396 1520 400 1515 410C1511 417 1506 426 1505 428C1503 431 1500 437 1498 441C1494 448 1490 455 1476 475C1472 482 1463 496 1457 507C1450 518 1444 529 1442 532C1439 536 1434 545 1428 554C1423 562 1417 571 1416 575C1414 579 1409 587 1404 594C1400 601 1395 609 1393 612C1392 615 1387 623 1383 629C1379 636 1374 644 1371 648C1369 652 1364 661 1360 667C1357 673 1349 685 1345 693C1334 710 1332 712 1322 713C1306 714 1306 707 1325 678C1334 665 1342 651 1354 630C1359 622 1364 614 1366 612C1367 610 1370 606 1371 603C1373 600 1378 593 1382 586C1385 580 1391 571 1395 564C1399 558 1404 550 1407 546C1413 535 1428 512 1431 506C1436 498 1464 451 1483 422C1486 418 1490 411 1493 406C1495 402 1500 395 1502 392C1518 372 1522 359 1517 350C1508 337 1506 334 1506 332C1506 332 1504 329 1502 327C1498 321 1493 311 1492 306C1491 302 1490 301 1486 298C1481 294 1475 284 1473 278C1473 273 1472 272 1468 270C1465 268 1464 267 1462 262C1460 259 1458 256 1457 254C1456 253 1454 251 1454 249C1453 247 1450 243 1448 241C1445 238 1441 231 1439 225C1436 220 1432 214 1430 212C1427 209 1416 192 1411 183C1408 178 1408 178 1409 173C1411 165 1406 156 1398 154C1391 152 1387 143 1388 135C1389 131 1386 127 1381 127C1377 127 1373 123 1368 113C1366 109 1363 103 1361 101C1359 99 1355 92 1352 87C1349 83 1341 70 1333 59C1307 21 1305 11 1324 14C1329 15 1342 15 1355 15C1384 16 1387 17 1399 38C1401 42 1405 48 1408 52C1410 56 1414 63 1416 66C1419 70 1423 77 1426 81C1428 85 1432 91 1434 94C1436 97 1441 105 1445 112C1449 118 1455 128 1458 134C1462 139 1467 147 1469 151C1474 158 1478 164 1487 178C1493 188 1505 207 1510 216C1513 220 1518 228 1522 233C1525 239 1531 249 1536 257C1541 264 1546 273 1547 276C1553 293 1567 293 1572 276C1574 270 1583 254 1595 236C1598 231 1604 221 1608 214C1611 207 1618 195 1623 188C1628 181 1636 168 1641 159C1646 150 1652 141 1654 137C1657 134 1661 127 1664 122C1666 118 1675 103 1682 91C1690 78 1699 63 1702 57C1717 31 1725 20 1732 17C1740 13 1749 15 1749 21C1749 26 1722 75 1704 102C1701 107 1695 117 1688 128C1687 131 1682 140 1676 148C1671 156 1667 163 1667 164C1667 164 1665 167 1663 171C1657 180 1641 205 1637 212C1636 214 1633 219 1631 222C1629 225 1625 231 1623 235C1619 244 1605 266 1591 285C1570 316 1570 315 1600 360C1602 365 1607 373 1610 378C1613 382 1620 394 1626 402C1631 411 1639 424 1643 430C1647 437 1654 448 1658 455C1662 461 1666 468 1667 469C1667 470 1676 484 1691 508C1695 514 1701 524 1705 530C1708 536 1713 543 1715 547C1717 551 1720 556 1722 558C1724 561 1728 568 1731 572C1734 577 1738 585 1740 589C1743 593 1749 603 1753 611C1758 619 1767 634 1773 644C1793 676 1801 690 1805 695C1815 707 1814 711 1802 715C1794 717 1789 717 1782 715ZM931 695C951 692 978 687 985 683C988 682 993 680 996 679C1015 672 1044 654 1058 640C1063 635 1067 631 1068 631C1069 631 1093 604 1102 591C1110 582 1122 563 1127 553C1129 549 1132 544 1134 540C1142 525 1160 476 1162 462C1162 460 1163 455 1164 452C1165 447 1169 423 1172 406C1174 394 1174 358 1173 346C1172 339 1171 330 1171 326C1171 322 1171 317 1170 314C1169 312 1169 306 1168 301C1168 296 1166 290 1166 287C1165 285 1164 281 1164 279C1164 277 1163 272 1162 269C1161 266 1160 262 1160 260C1160 258 1159 254 1158 251C1157 248 1156 244 1156 244C1156 242 1153 235 1149 226C1148 223 1146 218 1145 215C1140 201 1138 197 1134 188C1131 182 1128 176 1127 175C1125 173 1123 169 1121 166C1106 138 1073 100 1053 85C1050 83 1043 77 1038 74C1033 70 1026 66 1023 64C1020 63 1014 59 1009 57C969 35 903 28 866 41C862 43 858 44 856 44C852 45 835 53 808 66C803 68 799 70 799 70C798 70 796 71 794 73C792 75 790 75 787 75C778 73 743 106 720 139C717 144 713 150 710 153C693 177 673 226 662 269C655 294 655 295 660 300C665 305 665 309 663 326C660 342 660 368 661 381C662 387 663 400 663 411C664 431 665 440 669 452C671 458 674 470 678 483C682 495 684 503 688 512C690 517 693 525 695 530C701 545 718 575 727 585C729 587 732 591 733 594C741 606 758 624 776 640C825 682 880 702 931 695ZM290 40C303 35 302 25 289 27C286 27 281 27 278 27C276 27 271 27 268 27C264 28 259 28 257 29C244 30 241 36 250 40C255 42 285 42 290 40Z"/></svg></a>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="ko" aria-pressed="true">KO</button>
+    <button type="button" data-l="zh" aria-pressed="false">中文</button>
+    <button type="button" data-l="en" aria-pressed="false">EN</button>
+  </div>
+  <a class="back" href="./" data-home><span data-i="x_home">홈으로</span></a>
+</div></header>
+
+<main class="wrap">
+<style>
+.top{padding:clamp(48px,7vw,104px) 0 clamp(36px,5vw,64px)}
+.top .eng{margin-bottom:16px}
+h1{font-family:var(--ks);font-weight:500;font-size:clamp(29px,4.3vw,56px);line-height:1.22;letter-spacing:-.012em;text-wrap:balance}
+.lead{color:var(--mute);max-width:38em;margin-top:20px}
+.meta{display:flex;flex-wrap:wrap;gap:14px clamp(28px,5vw,72px);margin-top:34px;padding-top:22px;border-top:1px solid var(--brass)}
+.meta dt{font-size:12.5px;color:var(--dim)}
+.meta dd{font-size:16px;color:var(--champ)}
+.jump{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-size:14.5px}
+.jump a{color:var(--silver);border-bottom:1px solid var(--line2);padding-bottom:2px}
+.jump a:hover{color:var(--champ);border-color:var(--brass)}
+</style>
+<header class="top">
+  <p class="eng" lang="en">FEE NOTICE</p>
+  <h1 data-i="x_h">비급여 진료비용 · 제증명수수료</h1>
+  <p class="lead" data-i="x_lead">「의료법」 제45조와 같은 법 시행규칙 제42조의2에 따라 톡스미의원의 비급여 진료비용과 제증명수수료를 알려 드립니다.</p>
+  <dl class="meta">
+    <div><dt data-i="m1">최종 변경일</dt><dd data-i="m1v">2026년 12월 10일</dd></div>
+    <div><dt data-i="m2">금액</dt><dd data-i="m2v">원 · 부가가치세 포함</dd></div>
+  </dl>
+  <nav class="jump" aria-label="이 화면에서 이동"><a href="#fee" data-i="j1">비급여 진료비용</a><a href="#cert" data-i="j2">제증명수수료</a></nav>
+</header>
+
+<style>
+.sec{padding:clamp(40px,6vw,84px) 0;border-top:1px solid var(--line)}
+h2{font-family:var(--ks);font-weight:500;font-size:clamp(24px,2.7vw,36px);line-height:1.3;letter-spacing:-.01em}
+.notes{margin-top:18px;color:var(--mute);font-size:14.5px;line-height:1.75;max-width:52em}
+.notes li{position:relative;padding-left:18px}
+.notes li+li{margin-top:6px}
+.notes li::before{content:"";position:absolute;left:1px;top:.72em;width:5px;height:5px;background:var(--brass);transform:rotate(45deg)}
+.cats{columns:2;column-gap:clamp(36px,6.5vw,104px);margin-top:clamp(34px,4.5vw,56px)}
+.cat{break-inside:avoid;padding-bottom:46px}
+.cat h3{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-family:var(--ks);font-weight:500;font-size:22px;line-height:1.4;padding-bottom:12px;border-bottom:1px solid var(--brass)}
+.cat h3 .eng{flex:none;font-size:11.5px;letter-spacing:.26em;white-space:nowrap}
+table{width:100%;border-collapse:collapse}
+thead th{font-weight:300;font-size:12.5px;color:var(--dim);text-align:left;padding:10px 0 2px}
+tbody th{font-weight:300;text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid var(--line)}
+tbody th b{display:block;font-weight:400;font-size:16px;line-height:1.55;color:var(--ink)}
+tbody th small{display:block;color:var(--mute);font-size:13.5px;line-height:1.65;margin-top:2px}
+.won{text-align:right;white-space:nowrap}
+td.won{vertical-align:top;padding:12px 0;border-bottom:1px solid var(--line)}
+thead .won{text-align:right}
+.won .in,.won .ex{font-family:var(--eng);font-weight:400;font-style:normal;font-size:17px;line-height:1.5;letter-spacing:.02em;color:var(--champ)}
+html[data-lang=zh] .won .ex{display:block}
+html[data-lang=zh] .won .ex+.in{display:block;font-size:12.5px;line-height:1.5;letter-spacing:0;color:var(--mute)}
+html[data-lang=zh] .won .ex+.in::before{content:"含VAT ";font-family:var(--sans)}
+.grp th{border-bottom:0;padding-bottom:8px}
+.sub th{padding-left:18px;position:relative}
+.sub th::before{content:"";position:absolute;left:1px;top:0;bottom:0;border-left:1px solid var(--line2)}
+.sub th b{font-size:15px;color:var(--silver)}
+.sub .won .in,.sub .won .ex{font-size:16px}
+.cn{color:var(--dim);font-size:13px;line-height:1.7;margin-top:12px}
+.same{font-size:13px;color:var(--mute);white-space:normal}
+.cats+.notes{margin-top:4px}
+.end{padding:8px 0 clamp(56px,7vw,96px)}
+@media(max-width:820px){.cats{columns:1}.cat{padding-bottom:38px}tbody th{padding-right:14px}}
+</style>
+<section class="sec" id="fee">
+  <h2 data-i="h_fee">비급여 진료비용</h2>
+  <ul class="notes">
+    <li data-i="n1">모두 건강보험이 적용되지 않는 비급여 항목이며, 1회 시술 비용입니다.</li>
+    <li data-i="n2">부가가치세가 포함된 금액입니다. 약제비, 치료재료대, 마취 비용이 포함되어 있어 표시된 금액 외에 추가 비용이 없습니다.</li>
+  </ul>
+  <div class="cats">
+<div class="cat"><h3 id="h_s"><span data-i="c_s">스킨 세트</span><span class="eng" lang="en">SKIN SET</span></h3>
+<table aria-labelledby="h_s">
+<thead><tr><th scope="col" data-i="x_item">항목</th><th scope="col" class="won" data-i="x_fee">비용 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="s1">스킨 3종 세트</b><small data-i="s1d">페이스 스킨톡스 + 물광주사 + 연어주사 (PDRN) 2cc</small></th><td class="won"><i class="ex" data-only="zh">250,000</i><b class="in">275,000</b></td></tr>
+<tr class="grp"><th scope="rowgroup" colspan="2"><b data-i="s2">스킨 4종 세트</b><small data-i="s2d">스킨 3종 세트 구성 + 아래 스킨부스터 중 1종</small></th></tr>
+<tr class="sub"><th scope="row"><b data-i="s3">리쥬란 HB+ 2cc</b></th><td class="won"><i class="ex" data-only="zh">500,000</i><b class="in">550,000</b></td></tr>
+<tr class="sub"><th scope="row"><b data-i="s4">리쥬란 블랙 2cc</b></th><td class="won"><i class="ex" data-only="zh">400,000</i><b class="in">440,000</b></td></tr>
+<tr class="sub"><th scope="row"><b data-i="s5">PN 재생부스터 (릴리이드K) 2cc</b></th><td class="won"><i class="ex" data-only="zh">340,000</i><b class="in">374,000</b></td></tr>
+<tr class="sub"><th scope="row"><b data-i="s6">리투오 6cc</b></th><td class="won"><i class="ex" data-only="zh">500,000</i><b class="in">550,000</b></td></tr>
+<tr class="sub"><th scope="row"><b data-i="s7">고우리</b></th><td class="won"><i class="ex" data-only="zh">500,000</i><b class="in">550,000</b></td></tr>
+<tr class="sub"><th scope="row"><b data-i="s8">셀르디엠</b></th><td class="won"><i class="ex" data-only="zh">530,000</i><b class="in">583,000</b></td></tr>
+<tr class="sub"><th scope="row"><b data-i="s9">쥬베룩</b></th><td class="won"><i class="ex" data-only="zh">440,000</i><b class="in">484,000</b></td></tr>
+<tr><th scope="row"><b data-i="s10">스킨 5종 세트</b><small data-i="s10d">스킨 3종 세트 구성 + 리쥬란 HB+ 2cc + 리투오 6cc</small></th><td class="won"><i class="ex" data-only="zh">750,000</i><b class="in">825,000</b></td></tr>
+</tbody></table>
+<p class="cn" data-i="n_s">스킨톡스 · 물광주사 · 연어주사(PDRN)를 하루에 함께 받는 세트입니다.</p>
+</div>
+<div class="cat"><h3 id="h_b"><span data-i="c_b">보톡스</span><span class="eng" lang="en">TOXIN</span></h3>
+<table aria-labelledby="h_b">
+<thead><tr><th scope="col" data-i="x_item">항목</th><th scope="col" class="won" data-i="x_fee">비용 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="b1">얼굴전체 보톡스 12부위</b><small data-i="b1d">이마 · 미간 · 눈가 · 눈밑 · 콧등 · 콧볼 · 입꼬리 · 자갈턱 · 팔자 · 거미스마일 · 입가 · 사각턱</small></th><td class="won"><i class="ex" data-only="zh">79,000</i><b class="in">86,900</b></td></tr>
+<tr><th scope="row"><b data-i="b2">1부위</b><small data-i="b2d">위 12부위 중 한 곳</small></th><td class="won"><i class="ex" data-only="zh">49,000</i><b class="in">53,900</b></td></tr>
+<tr><th scope="row"><b data-i="b3">다른 제제로 변경</b><small data-i="b3d">얼굴전체 보톡스에 더하는 금액</small></th><td class="won"><i class="ex" data-only="zh">+40,000</i><b class="in">+44,000</b></td></tr>
+</tbody></table>
+</div>
+<div class="cat"><h3 id="h_t"><span data-i="c_t">스킨톡스 · 리프팅 · 다한증</span><span class="eng" lang="en">SKIN TOXIN</span></h3>
+<table aria-labelledby="h_t">
+<thead><tr><th scope="col" data-i="x_item">항목</th><th scope="col" class="won" data-i="x_fee">비용 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="t1">페이스 스킨톡스 (+주름전체)</b><small data-i="t1d">얼굴 주름 보톡스 전체 포함</small></th><td class="won"><i class="ex" data-only="zh">150,000</i><b class="in">165,000</b></td></tr>
+<tr><th scope="row"><b data-i="t2">목주름 스킨톡스</b></th><td class="won"><i class="ex" data-only="zh">110,000</i><b class="in">121,000</b></td></tr>
+<tr><th scope="row"><b data-i="t3">백조목 세트</b><small data-i="t3d">목주름 스킨톡스 + 목 물광주사</small></th><td class="won"><i class="ex" data-only="zh">190,000</i><b class="in">209,000</b></td></tr>
+<tr><th scope="row"><b data-i="t4">턱라인 리프팅 보톡스</b></th><td class="won"><i class="ex" data-only="zh">110,000</i><b class="in">121,000</b></td></tr>
+<tr><th scope="row"><b data-i="t5">브리티쉬 리프팅 보톡스</b></th><td class="won"><i class="ex" data-only="zh">200,000</i><b class="in">220,000</b></td></tr>
+<tr><th scope="row"><b data-i="t6">다한증 (겨드랑이 / 손바닥)</b></th><td class="won"><i class="ex" data-only="zh">110,000</i><b class="in">121,000</b></td></tr>
+</tbody></table>
+</div>
+<div class="cat"><h3 id="h_k"><span data-i="c_k">스킨부스터</span><span class="eng" lang="en">SKIN BOOSTER</span></h3>
+<table aria-labelledby="h_k">
+<thead><tr><th scope="col" data-i="x_item">항목</th><th scope="col" class="won" data-i="x_fee">비용 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="k1">리쥬란 HB+ 2cc</b></th><td class="won"><i class="ex" data-only="zh">350,000</i><b class="in">385,000</b></td></tr>
+<tr><th scope="row"><b data-i="k2">리쥬란 HB+ 1cc</b></th><td class="won"><i class="ex" data-only="zh">230,000</i><b class="in">253,000</b></td></tr>
+<tr><th scope="row"><b data-i="k3">리쥬란 블랙 2cc</b></th><td class="won"><i class="ex" data-only="zh">250,000</i><b class="in">275,000</b></td></tr>
+<tr><th scope="row"><b data-i="k4">PN 재생부스터 (릴리이드K) 2cc</b></th><td class="won"><i class="ex" data-only="zh">190,000</i><b class="in">209,000</b></td></tr>
+<tr><th scope="row"><b data-i="k5">리투오 6cc</b></th><td class="won"><i class="ex" data-only="zh">350,000</i><b class="in">385,000</b></td></tr>
+<tr><th scope="row"><b data-i="k6">고우리 1박스</b></th><td class="won"><i class="ex" data-only="zh">350,000</i><b class="in">385,000</b></td></tr>
+<tr><th scope="row"><b data-i="k7">셀르디엠 1시린지</b></th><td class="won"><i class="ex" data-only="zh">380,000</i><b class="in">418,000</b></td></tr>
+<tr><th scope="row"><b data-i="k8">쥬베룩 스킨 1병</b></th><td class="won"><i class="ex" data-only="zh">290,000</i><b class="in">319,000</b></td></tr>
+<tr><th scope="row"><b data-i="k9">물광주사</b></th><td class="won"><i class="ex" data-only="zh">110,000</i><b class="in">121,000</b></td></tr>
+<tr><th scope="row"><b data-i="k10">연어주사 (PDRN) 2cc</b></th><td class="won"><i class="ex" data-only="zh">100,000</i><b class="in">110,000</b></td></tr>
+</tbody></table>
+</div>
+<div class="cat"><h3 id="h_c"><span data-i="c_c">윤곽 · 롤링 · 조각주사</span><span class="eng" lang="en">CONTOUR</span></h3>
+<table aria-labelledby="h_c">
+<thead><tr><th scope="col" data-i="x_item">항목</th><th scope="col" class="won" data-i="x_fee">비용 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="c1">윤곽주사 · 1부위</b><small data-i="c1d">풀페이스 또는 턱밑 라인</small></th><td class="won"><i class="ex" data-only="zh">70,000</i><b class="in">77,000</b></td></tr>
+<tr><th scope="row"><b data-i="c2">윤곽주사 · 전체</b><small data-i="c2d">풀페이스 + 턱밑 라인</small></th><td class="won"><i class="ex" data-only="zh">90,000</i><b class="in">99,000</b></td></tr>
+<tr><th scope="row"><b data-i="c3">롤링주사 (PDRN 포함) · 1부위</b><small data-i="c3d">풀페이스 또는 턱밑 라인</small></th><td class="won"><i class="ex" data-only="zh">90,000</i><b class="in">99,000</b></td></tr>
+<tr><th scope="row"><b data-i="c4">롤링주사 (PDRN 포함) · 전체</b><small data-i="c4d">풀페이스 + 턱밑 라인</small></th><td class="won"><i class="ex" data-only="zh">110,000</i><b class="in">121,000</b></td></tr>
+<tr><th scope="row"><b data-i="c5">윤곽톡스 패키지</b><small data-i="c5d">윤곽주사 전체 + 사각턱 보톡스</small></th><td class="won"><i class="ex" data-only="zh">103,000</i><b class="in">113,300</b></td></tr>
+<tr><th scope="row"><b data-i="c6">윤곽 업그레이드 세트</b><small data-i="c6d">윤곽톡스 패키지 + 턱라인 리프팅 보톡스</small></th><td class="won"><i class="ex" data-only="zh">190,000</i><b class="in">209,000</b></td></tr>
+<tr><th scope="row"><b data-i="c7">슬림코 조각주사</b><small data-i="c7d">콧볼 보톡스 포함</small></th><td class="won"><i class="ex" data-only="zh">100,000</i><b class="in">110,000</b></td></tr>
+<tr><th scope="row"><b data-i="c8">슬림턱 조각주사</b></th><td class="won"><i class="ex" data-only="zh">100,000</i><b class="in">110,000</b></td></tr>
+<tr><th scope="row"><b data-i="c9">심부볼 조각주사</b></th><td class="won"><i class="ex" data-only="zh">100,000</i><b class="in">110,000</b></td></tr>
+<tr><th scope="row"><b data-i="c10">심부볼 리프팅 세트</b><small data-i="c10d">심부볼 조각주사 + 턱라인 리프팅 보톡스</small></th><td class="won"><i class="ex" data-only="zh">180,000</i><b class="in">198,000</b></td></tr>
+</tbody></table>
+</div>
+<div class="cat"><h3 id="h_d"><span data-i="c_d">바디</span><span class="eng" lang="en">BODY</span></h3>
+<table aria-labelledby="h_d">
+<thead><tr><th scope="col" data-i="x_item">항목</th><th scope="col" class="won" data-i="x_fee">비용 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="d1">승무원주사 · 1부위</b><small data-i="d1d">팔뚝 · 허벅지 · 날개살 · 뱃살 · 목덜미 중 한 곳</small></th><td class="won"><i class="ex" data-only="zh">110,000</i><b class="in">121,000</b></td></tr>
+<tr><th scope="row"><b data-i="d2">승무원주사 무릎 / 발목 · 1부위</b><small data-i="d2d">보톡스 100u 포함</small></th><td class="won"><i class="ex" data-only="zh">130,000</i><b class="in">143,000</b></td></tr>
+<tr><th scope="row"><b data-i="d3">종아리 / 승모근 보톡스 · 200u</b></th><td class="won"><i class="ex" data-only="zh">90,000</i><b class="in">99,000</b></td></tr>
+<tr><th scope="row"><b data-i="d4">종아리 / 승모근 보톡스 · 300u</b></th><td class="won"><i class="ex" data-only="zh">115,000</i><b class="in">126,500</b></td></tr>
+<tr><th scope="row"><b data-i="d5">종아리 / 승모근 보톡스 · 다른 제제 200u</b></th><td class="won"><i class="ex" data-only="zh">170,000</i><b class="in">187,000</b></td></tr>
+<tr><th scope="row"><b data-i="d6">종아리 / 승모근 보톡스 · 다른 제제 300u</b></th><td class="won"><i class="ex" data-only="zh">235,000</i><b class="in">258,500</b></td></tr>
+</tbody></table>
+</div>
+<div class="cat"><h3 id="h_f"><span data-i="c_f">필러</span><span class="eng" lang="en">FILLER</span></h3>
+<table aria-labelledby="h_f">
+<thead><tr><th scope="col" data-i="x_item">항목</th><th scope="col" class="won" data-i="x_fee">비용 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="f1">볼륨입꼬리</b><small data-i="f1d">입술 볼륨 + 입꼬리 필러 + 입꼬리 보톡스</small></th><td class="won"><i class="ex" data-only="zh">290,000</i><b class="in">319,000</b></td></tr>
+<tr><th scope="row"><b data-i="f2">무턱필러 + 자갈턱보톡스</b><small data-only="zh">下巴玻尿酸 + 核桃下巴肉毒</small></th><td class="won"><i class="ex" data-only="zh">270,000</i><b class="in">297,000</b></td></tr>
+<tr><th scope="row"><b data-i="f3">콧대필러</b><small data-only="zh">鼻梁玻尿酸</small></th><td class="won"><i class="ex" data-only="zh">270,000</i><b class="in">297,000</b></td></tr>
+<tr><th scope="row"><b data-i="f4">이마 필러 2cc</b></th><td class="won"><i class="ex" data-only="zh">360,000</i><b class="in">396,000</b></td></tr>
+<tr><th scope="row"><b data-i="f5">볼 필러 2cc</b></th><td class="won"><i class="ex" data-only="zh">360,000</i><b class="in">396,000</b></td></tr>
+<tr><th scope="row"><b data-i="f6">팔자필러</b></th><td class="won"><i class="ex" data-only="zh">360,000</i><b class="in">396,000</b></td></tr>
+<tr><th scope="row"><b data-i="f7">1cc 추가</b></th><td class="won"><i class="ex" data-only="zh">120,000</i><b class="in">132,000</b></td></tr>
+<tr><th scope="row"><b data-i="f8">필러녹임</b><small data-i="f8d">히알루론산 필러를 녹이는 주사</small></th><td class="won"><i class="ex" data-only="zh">50,000~90,000</i><b class="in">55,000~99,000</b></td></tr>
+</tbody></table>
+<p class="cn" data-i="n_f">사용 필러는 더채움 프리미엄(휴젤의 히알루론산 필러)입니다.</p>
+</div>
+  </div>
+  <ul class="notes">
+    <li data-i="n3">시술 가능 여부와 용량은 대표원장 상담 후 결정합니다.</li>
+    <li data-i="n4">금액이 바뀌면 변경일과 함께 이 화면에 다시 알려 드립니다.</li>
+  </ul>
+</section>
+
+<section class="sec" id="cert">
+  <h2 id="hc" data-i="h_cert">제증명수수료</h2>
+  <div class="cats">
+<div class="cat"><table aria-labelledby="hc"><thead><tr><th scope="col" data-i="x_doc">증명서</th><th scope="col" class="won" data-i="x_cfee">수수료 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="z1">일반진단서</b></th><td class="won"><b class="in">20,000</b></td></tr>
+<tr><th scope="row"><b data-i="z2">건강진단서</b></th><td class="won"><b class="in">20,000</b></td></tr>
+<tr><th scope="row"><b data-i="z3">근로능력평가용 진단서</b></th><td class="won"><b class="in">10,000</b></td></tr>
+<tr><th scope="row"><b data-i="z4">사망진단서</b></th><td class="won"><b class="in">10,000</b></td></tr>
+<tr><th scope="row"><b data-i="z5">장애진단서 (신체적 장애)</b></th><td class="won"><b class="in">15,000</b></td></tr>
+<tr><th scope="row"><b data-i="z6">장애진단서 (정신적 장애)</b></th><td class="won"><b class="in">40,000</b></td></tr>
+<tr><th scope="row"><b data-i="z7">후유장애진단서</b></th><td class="won"><b class="in">100,000</b></td></tr>
+<tr><th scope="row"><b data-i="z8">병무용 진단서</b></th><td class="won"><b class="in">20,000</b></td></tr>
+<tr><th scope="row"><b data-i="z9">국민연금 장애심사용 진단서</b></th><td class="won"><b class="in">15,000</b></td></tr>
+<tr><th scope="row"><b data-i="z10">상해진단서 (3주 미만)</b></th><td class="won"><b class="in">100,000</b></td></tr>
+<tr><th scope="row"><b data-i="z11">상해진단서 (3주 이상)</b></th><td class="won"><b class="in">150,000</b></td></tr>
+<tr><th scope="row"><b data-i="z12">영문 일반진단서</b></th><td class="won"><b class="in">20,000</b></td></tr>
+<tr><th scope="row"><b data-i="z13">입퇴원확인서</b></th><td class="won"><b class="in">3,000</b></td></tr>
+<tr><th scope="row"><b data-i="z14">통원확인서</b></th><td class="won"><b class="in">3,000</b></td></tr>
+<tr><th scope="row"><b data-i="z15">진료확인서</b></th><td class="won"><b class="in">3,000</b></td></tr>
+</tbody></table></div>
+<div class="cat"><table aria-labelledby="hc"><thead><tr><th scope="col" data-i="x_doc">증명서</th><th scope="col" class="won" data-i="x_cfee">수수료 (원)</th></tr></thead><tbody>
+<tr><th scope="row"><b data-i="z16">향후진료비추정서 (천만 원 미만)</b></th><td class="won"><b class="in">50,000</b></td></tr>
+<tr><th scope="row"><b data-i="z17">향후진료비추정서 (천만 원 이상)</b></th><td class="won"><b class="in">100,000</b></td></tr>
+<tr><th scope="row"><b data-i="z18">출생증명서</b></th><td class="won"><b class="in">3,000</b></td></tr>
+<tr><th scope="row"><b data-i="z19">시체검안서</b></th><td class="won"><b class="in">30,000</b></td></tr>
+<tr><th scope="row"><b data-i="z20">장애인증명서</b></th><td class="won"><b class="in">1,000</b></td></tr>
+<tr><th scope="row"><b data-i="z21">사산(사태)증명서</b></th><td class="won"><b class="in">10,000</b></td></tr>
+<tr><th scope="row"><b data-i="z22">입원사실증명서</b><small data-i="z_same">입퇴원확인서와 같음</small></th><td class="won"><b class="in">3,000</b></td></tr>
+<tr><th scope="row"><b data-i="z23">채용신체검사서 (공무원)</b></th><td class="won"><b class="in">40,000</b></td></tr>
+<tr><th scope="row"><b data-i="z24">채용신체검사서 (일반)</b></th><td class="won"><b class="in">30,000</b></td></tr>
+<tr><th scope="row"><b data-i="z25">진료기록사본 (1~5매, 1매당)</b></th><td class="won"><b class="in">1,000</b></td></tr>
+<tr><th scope="row"><b data-i="z26">진료기록사본 (6매부터, 1매당)</b></th><td class="won"><b class="in">100</b></td></tr>
+<tr><th scope="row"><b data-i="z27">진료기록영상 · 사진 (필름)</b></th><td class="won"><b class="in">5,000</b></td></tr>
+<tr><th scope="row"><b data-i="z28">진료기록영상 · 사진 (CD, USB)</b></th><td class="won"><b class="in">10,000</b></td></tr>
+<tr><th scope="row"><b data-i="z29">진료기록영상 · 사진 (DVD)</b></th><td class="won"><b class="in">20,000</b></td></tr>
+<tr><th scope="row"><b data-i="z30">제증명서 사본</b></th><td class="won"><b class="in">1,000</b></td></tr>
+</tbody></table></div>
+  </div>
+  <ul class="notes">
+    <li data-i="q1">제증명 1통당 발급 비용입니다. 진료기록사본은 1매, 진료기록영상과 사진은 1장(개) 기준입니다.</li>
+    <li data-i="q2">수수료에는 진찰료와 각종 검사료 등 진료비용이 포함되지 않습니다.</li>
+  </ul>
+</section>
+<p class="end"><a class="back" href="./" data-home><span data-i="x_home">홈으로</span></a></p>
+</main>
+
+<style>
+.ft{border-top:1px solid var(--line);padding:48px 0 64px;color:var(--dim);font-size:13px;line-height:1.85}
+.ft .f1{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:14px}
+.ft .fm{font-family:"Marcellus",serif;color:var(--gold2);letter-spacing:.26em;font-size:17px}
+.ft .f1 span+span{color:var(--silver);letter-spacing:.3em}
+#rv{margin-top:18px;border:1px solid var(--line2);background:none;color:var(--mute);font-size:12.5px;padding:7px 14px;cursor:pointer}
+#rv[aria-pressed=true]{border-color:var(--gold);color:var(--champ)}
+</style>
+<footer class="ft"><div class="wrap">
+  <div class="f1"><span class="fm">TOXME CLINIC</span><span data-i="name">톡스미의원</span></div>
+  <p data-i="ft_a">서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호</p>
+  <p data-i="ft_b">대표자 고상현 · 사업자등록번호 782-26-00169</p>
+</div></footer>
+
+<script>
+{
+/* 값: [중국어, 영어, (선택) 중국어의 한국어 뜻 — 한국어 원문과 다를 때만] */
+const T={
+"c_s":["皮肤套餐", "Skin sets"],
+"s1":["基础款 3项", "Set of 3"],
+"s1d":["全脸微滴肉毒 + 韩式水光针 + 三文鱼水光（PDRN）2cc", "Full-face skin toxin + water-glow injection + salmon PDRN 2cc"],
+"s2":["人气款 4项", "Set of 4"],
+"s2d":["基础款 3项 + 以下再生单品任选1种", "The Set of 3 plus one skin booster from the list below"],
+"s3":["丽珠兰 HB+ 2cc", "Rejuran HB+ 2cc"],
+"s4":["丽珠兰 Black 2cc", "Rejuran Black 2cc"],
+"s5":["PN 再生针（LILIED K）2cc", "PN booster (Lilied K) 2cc"],
+"s6":["RE2O 人源胶原水光 6cc", "Re2O 6cc"],
+"s7":["GOURI 液态PCL", "GOURI"],
+"s8":["CellREDM", "CellREDM"],
+"s9":["JUVELOOK", "Juvelook"],
+"s10":["尊享款 5项", "Set of 5"],
+"s10d":["基础款 3项 + 丽珠兰 HB+ 2cc + RE2O 人源胶原水光 6cc", "The Set of 3 plus Rejuran HB+ 2cc and Re2O 6cc"],
+"n_s":["微滴肉毒、水光针、三文鱼水光（PDRN）一天内一起完成的套餐。", "Skin toxin, a water-glow injection and salmon PDRN, given together in a single visit."],
+"c_b":["肉毒素", "Botulinum toxin"],
+"b1":["全脸除皱针 12部位", "Full-face toxin, 12 areas"],
+"b1d":["额头 · 眉间 · 眼周 · 眼下 · 鼻梁 · 鼻翼 · 嘴角 · 核桃下巴 · 法令纹 · 露龈笑 · 口周 · 咬肌", "Forehead · frown · crow's feet · under-eye · bunny lines · nostrils · mouth corners · chin · nasolabial · gummy smile · lip lines · jaw"],
+"b2":["单部位", "Single area"],
+"b2d":["以上12部位任选一处", "Any one of the 12 areas"],
+"b3":["更换其他产品", "Switch to another product"],
+"b3d":["在全脸除皱针价格上另加", "Added to the full-face toxin fee"],
+"c_t":["微滴肉毒 · 提升 · 止汗", "Skin toxin · lifting · hyperhidrosis"],
+"t1":["全脸微滴肉毒", "Full-face skin toxin"],
+"t1d":["含全脸除皱针", "Includes full-face wrinkle toxin"],
+"t2":["颈纹针", "Neck skin toxin"],
+"t3":["天鹅颈套餐", "Swan-neck set"],
+"t3d":["颈纹针 + 颈部水光针", "Neck skin toxin + neck water-glow injection"],
+"t4":["下颌线提拉肉毒", "Jawline lifting toxin"],
+"t5":["英式提升肉毒", "British lifting toxin"],
+"t6":["止汗针（腋下 / 手掌）", "Hyperhidrosis (underarms / palms)"],
+"c_k":["水光 · 再生", "Skin boosters"],
+"k1":["丽珠兰 HB+ 2cc", "Rejuran HB+ 2cc"],
+"k2":["丽珠兰 HB+ 1cc", "Rejuran HB+ 1cc"],
+"k3":["丽珠兰 Black 2cc", "Rejuran Black 2cc"],
+"k4":["PN 再生针（LILIED K）2cc", "PN booster (Lilied K) 2cc"],
+"k5":["RE2O 人源胶原水光 6cc", "Re2O 6cc"],
+"k6":["GOURI 液态PCL 1盒", "GOURI, 1 box"],
+"k7":["CellREDM 1支", "CellREDM, 1 syringe"],
+"k8":["JUVELOOK 1瓶", "Juvelook Skin, 1 vial"],
+"k9":["韩式水光针", "Water-glow injection"],
+"k10":["三文鱼水光（PDRN）2cc", "Salmon PDRN 2cc"],
+"c_c":["小V脸 · Rolling · 雕塑", "Contour · rolling · sculpting"],
+"c1":["双下巴溶脂（小V脸）· 单部位", "Contour injection · one area"],
+"c1d":["全脸 或 下巴线", "Full face or under-jaw line"],
+"c2":["双下巴溶脂（小V脸）· 全部", "Contour injection · both areas"],
+"c2d":["全脸 + 下巴线", "Full face + under-jaw line"],
+"c3":["Rolling（含PDRN）· 单部位", "Rolling injection (with PDRN) · one area"],
+"c3d":["全脸 或 下巴线", "Full face or under-jaw line"],
+"c4":["Rolling（含PDRN）· 全部", "Rolling injection (with PDRN) · both areas"],
+"c4d":["全脸 + 下巴线", "Full face + under-jaw line"],
+"c5":["V脸瘦脸针套餐", "Contour-tox package"],
+"c5d":["溶脂全部 + 咬肌肉毒", "Full contour injection + jaw toxin"],
+"c6":["V脸升级套餐", "Contour upgrade set"],
+"c6d":["瘦脸针套餐 + 下颌线提拉肉毒", "Contour-tox package + jawline lifting toxin"],
+"c7":["精致小鼻针", "Slim-nose sculpting shot"],
+"c7d":["含鼻翼肉毒", "Includes nostril toxin"],
+"c8":["下巴雕塑", "Slim-chin sculpting shot"],
+"c9":["嘴边肉雕塑针", "Jowl sculpting shot"],
+"c10":["嘴边肉提升套餐", "Jowl lifting set"],
+"c10d":["嘴边肉雕塑针 + 下颌线提拉肉毒", "Sculpting shot + jawline lifting toxin"],
+"c_d":["身体塑形", "Body"],
+"d1":["身体溶脂针 · 单部位", "Seungmuwon Jusa body injection · one area"],
+"d1d":["拜拜肉 · 大腿 · 副乳背部 · 小肚子 · 富贵包 任选一处", "Arms, thighs, bra-line, belly or upper back: any one area"],
+"d2":["膝盖 / 脚踝溶脂 · 单部位", "Seungmuwon Jusa, knees or ankles · one area"],
+"d2d":["含肉毒100单位", "Includes 100 units of toxin"],
+"d3":["瘦腿针 / 瘦肩针 · 200单位", "Calf / trapezius toxin · 200u"],
+"d4":["瘦腿针 / 瘦肩针 · 300单位", "Calf / trapezius toxin · 300u"],
+"d5":["瘦腿针 / 瘦肩针 · 其他产品 200单位", "Calf / trapezius toxin · another product 200u"],
+"d6":["瘦腿针 / 瘦肩针 · 其他产品 300单位", "Calf / trapezius toxin · another product 300u"],
+"c_f":["玻尿酸", "Fillers"],
+"f1":["韩式微笑唇", "Lip volume and corners"],
+"f1d":["丰唇 + 嘴角玻尿酸 + 嘴角肉毒", "Lip filler + mouth-corner filler + mouth-corner toxin"],
+"f2":["翘下巴套餐", "Chin filler + chin toxin"],
+"f3":["妈生感挺鼻", "Nose-bridge filler"],
+"f4":["饱满额头 2cc", "Forehead filler 2cc"],
+"f5":["面颊 2cc", "Cheek filler 2cc"],
+"f6":["法令纹", "Nasolabial fold filler"],
+"f7":["1cc 追加", "Additional 1cc"],
+"f8":["溶解酶", "Filler dissolving"],
+"f8d":["溶解玻尿酸的针剂", "An injection that dissolves hyaluronic acid filler"],
+"n_f":["使用产品为 THE CHAEUM Premium（韩国 Hugel 的玻尿酸）。", "The filler used is The Chaeum Premium, a hyaluronic acid filler by Hugel."],
+"z1":["普通诊断书", "Medical certificate (general)"],
+"z2":["健康诊断书", "Health certificate"],
+"z3":["劳动能力评估用诊断书", "Certificate for work-capacity assessment"],
+"z4":["死亡诊断书", "Death certificate"],
+"z5":["残疾诊断书（身体残疾）", "Disability certificate (physical)"],
+"z6":["残疾诊断书（精神残疾）", "Disability certificate (mental)"],
+"z7":["后遗残疾诊断书", "Certificate of residual disability"],
+"z8":["兵役用诊断书", "Certificate for military service"],
+"z9":["国民年金残疾审查用诊断书", "Certificate for National Pension disability review"],
+"z10":["伤害诊断书（不满3周）", "Injury certificate (under 3 weeks)"],
+"z11":["伤害诊断书（3周以上）", "Injury certificate (3 weeks or more)"],
+"z12":["英文普通诊断书", "Medical certificate in English"],
+"z13":["住院 · 出院确认书", "Admission and discharge confirmation"],
+"z14":["门诊就诊确认书", "Outpatient visit confirmation"],
+"z15":["诊疗确认书", "Treatment confirmation"],
+"z16":["今后诊疗费估算书（不满1000万韩元）", "Estimate of future treatment costs (under KRW 10 million)"],
+"z17":["今后诊疗费估算书（1000万韩元以上）", "Estimate of future treatment costs (KRW 10 million or more)"],
+"z18":["出生证明书", "Birth certificate"],
+"z19":["尸体检案书", "Postmortem examination certificate"],
+"z20":["残疾人证明书", "Certificate of disabled person"],
+"z21":["死产（死胎）证明书", "Stillbirth certificate"],
+"z_same":["同住院 · 出院确认书", "Same as admission and discharge confirmation"],
+"z22":["住院事实证明书", "Certificate of hospitalization"],
+"z23":["录用体检表（公务员）", "Pre-employment medical report (civil service)"],
+"z24":["录用体检表（一般）", "Pre-employment medical report (general)"],
+"z25":["病历复印件（第1~5张，每张）", "Copy of medical records (pages 1 to 5, per page)"],
+"z26":["病历复印件（第6张起，每张）", "Copy of medical records (from page 6, per page)"],
+"z27":["诊疗影像 · 照片（胶片）", "Medical images or photos (film)"],
+"z28":["诊疗影像 · 照片（CD、USB）", "Medical images or photos (CD, USB)"],
+"z29":["诊疗影像 · 照片（DVD）", "Medical images or photos (DVD)"],
+"z30":["证明书副本", "Copy of a certificate"],
+"name":["托斯美诊所", "TOXME CLINIC"],
+"x_home":["返回首页","Home"],
+"x_h":["非医保项目费用 · 证明书手续费", "Non-covered treatment fees · certificate fees"],
+"x_lead":["根据韩国《医疗法》第45条，公示托斯美诊所的非医保项目费用与证明书手续费。","Under Article 45 of Korea's Medical Service Act, TOXME CLINIC publishes its fees for treatments not covered by national health insurance, and its fees for certificates."],
+"m1":["最后更新","Last updated"],
+"m1v":["2026年12月10日", "10 December 2026"],
+"m2":["金额","Amounts"],
+"m2v":["韩元 · 大字不含VAT，小字含VAT（实付）","Korean won · VAT included"],
+"j1":["非医保项目费用","Treatment fees"],
+"j2":["证明书手续费","Certificate fees"],
+"h_fee":["非医保项目费用","Non-covered treatment fees"],
+"h_cert":["证明书手续费","Certificate fees"],
+"x_item":["项目","Item"],
+"x_fee":["费用（韩元）","Fee (KRW)"],
+"x_doc":["证明书","Document"],
+"x_cfee":["手续费（韩元）","Fee (KRW)"],
+"n1":["以下均为不适用韩国健康保险的非医保项目，价格为单次费用。","All items are outside Korean national health insurance, and each fee is for one session."],
+"n2":["大字为不含VAT价格，小字为含VAT的实付金额。价格已含药品、耗材和麻药费用，无其他费用。","Fees include VAT, and also the product, materials and anesthesia. Nothing is added to the fee shown."],
+"n3":["能否治疗及用量由代表院长面诊后决定。", "Suitability and dosage are decided after consultation with the head doctor."],
+"n4":["价格如有变动，将连同变更日期在本页面更新。","If a fee changes, this page is updated with the date of the change."],
+"q1":["以上为每份证明书的开具费用。病历复印件按每张、诊疗影像和照片按每张（个）计算。","Fees are per document issued. Copies of records are charged per page, and images or photos per sheet or disc."],
+"q2":["手续费不含诊察费及各项检查费等诊疗费用。", "Certificate fees do not include consultation or examination fees."],
+"ft_a":["首尔瑞草区江南大路53街12号 Solatium City 5楼508室", "#508, 5F Solatium City, 12 Gangnam-daero 53-gil, Seocho-gu, Seoul"],
+"ft_b":["代表人 고상현 · 营业登记号 782-26-00169", "Representative 고상현 · Business registration no. 782-26-00169"]
+};
+const root=document.documentElement,$$=s=>[...document.querySelectorAll(s)];
+const els=$$('[data-i]'),KO={};
+els.forEach(e=>{const k=e.dataset.i;if(!(k in KO))KO[k]=e.innerHTML});
+const btns=$$('.lang button'),rv=document.getElementById('rv'),homes=$$('[data-home]');
+/* 홈페이지(index.html)가 미리보기 프레임 안에서 이 화면을 겹쳐 띄운 경우: '홈으로'는 이동 대신 닫기를 부탁한다 */
+const embedded=window.name==='toxme-fees'&&window.parent!==window;
+const tell=m=>{if(embedded)try{parent.postMessage(m,'*')}catch(_){}};
+let lang='ko',review=false;
+const ok=l=>l==='ko'||l==='zh'||l==='en';
+const needSC=()=>{if(document.getElementById('sc'))return;const l=document.createElement('link');l.id='sc';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300..500&family=Noto+Serif+SC:wght@500..600&display=swap';document.head.appendChild(l)};
+const apply=l=>{
+  lang=l;if(l==='zh')needSC();
+  root.dataset.lang=l;root.lang=l==='zh'?'zh-CN':l;
+  const ix=l==='zh'?0:1;
+  els.forEach(e=>{const k=e.dataset.i,t=T[k];let h=(l==='ko'||!t||t[ix]==null)?KO[k]:t[ix];
+    if(l==='zh'&&review)h+='<span class="gl">'+((t&&t[2])||KO[k])+'</span>';
+    e.innerHTML=h});
+  btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
+  if(rv)rv.setAttribute('aria-pressed',String(review));
+  homes.forEach(a=>a.setAttribute('href',l==='ko'?'./#ko':l+'.html'));
+};
+const save=l=>{try{localStorage.setItem('toxme-lang',l)}catch(_){}tell({toxme:'lang',lang:l})};
+btns.forEach(b=>b.addEventListener('click',()=>{apply(b.dataset.l);save(b.dataset.l)}));
+if(rv)rv.addEventListener('click',()=>{review=!review;apply(lang)});
+homes.forEach(a=>a.addEventListener('click',e=>{if(embedded){e.preventDefault();tell({toxme:'fees-close'})}}));
+if(embedded)addEventListener('keydown',e=>{if(e.key==='Escape')tell({toxme:'fees-close'})});
+/* 언어: 주소 끝의 #zh · #en · #ko, 저장된 선택(홈페이지와 같은 이름), 브라우저 언어(중국어만 자동) 순서 */
+let first=location.hash.slice(1);
+if(!ok(first)){first=null;try{first=localStorage.getItem('toxme-lang')}catch(_){}}
+if(!ok(first))first=(navigator.language||'').toLowerCase().startsWith('zh')?'zh':'ko';
+apply(first);
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(ok(h)){apply(h);save(h)}});
+}
+</script>
+</body>
+</html>
