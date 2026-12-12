@@ -114,9 +114,7 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 .info .adr:hover{border-color:var(--champ)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalClinic","name":"톡스미의원","alternateName":["TOXME CLINIC","托斯美诊所"],"url":"https://toxme.co.kr/","address":{"@type":"PostalAddress","streetAddress":"강남대로53길 12, 솔라티움시티 5층 508호","addressLocality":"서초구","addressRegion":"서울","addressCountry":"KR"},"foundingDate":"2014","sameAs":["https://pf.kakao.com/_USqrl","https://www.instagram.com/toxme","https://blog.naver.com/toxme","https://cafe.naver.com/toxme"]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","@id":"https://toxme.co.kr/#clinic","name":"TOXME CLINIC","alternateName":["톡스미의원"],"url":"https://toxme.co.kr/en.html","image":"https://toxme.co.kr/og.jpg","description":"ONE DOCTOR, ONE PATIENT. An appointment-only private clinic at Gangnam Station Exit 5, Seoul, where one doctor personally sees each patient from consultation to treatment.","foundingDate":"2014","address":{"@type":"PostalAddress","streetAddress":"12 Gangnam-daero 53-gil, Solatium City 5F #508","addressLocality":"Seocho-gu","addressRegion":"Seoul","addressCountry":"KR"},"hasMap":"https://www.google.com/maps/search/?api=1&query=TOXME+CLINIC+%ED%86%A1%EC%8A%A4%EB%AF%B8%EC%9D%98%EC%9B%90&query_place_id=ChIJIc7JA7OhfDURqDbOYQzmags","sameAs":["https://www.instagram.com/toxme","https://blog.naver.com/toxme","https://pf.kakao.com/_USqrl"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "톡스미의원", "alternateName": ["TOXME CLINIC", "톡스미", "톡스미의원 TOXME CLINIC"], "url": "https://toxme.co.kr/"}</script>
 </head>
 <body>
@@ -1148,6 +1146,7 @@ html.fee-on{overflow:hidden}
   <p data-i="ft_a">#508, 5F Solatium City, 12 Gangnam-daero 53-gil, Seocho-gu, Seoul</p>
   <p class="ftb" data-i="ft_b">Business registration no. 782-26-00169</p>
   <p class="fl"><a href="fees.html#en" id="fee-link" data-i="ft_fee">Non-covered fees · certificate fees</a></p>
+  <p class="fl"><a href="journal/en.html" lang="en">Journal</a></p>
   <p data-i="ft_d">Suitability and dosage are decided after consultation with the head doctor. Results and how long they last vary by person, and swelling or bruising may occur.</p>
   <p class="cp" lang="en">© 2014–2027 TOXME CLINIC</p>
 </div></footer>
@@ -1311,6 +1310,23 @@ if(film&&fctl&&film.canPlayType&&film.canPlayType('video/mp4')){
   resync=sync;sync();
 }
 }
+</script>
+<script>/* 방문 집계: 쿠키 없이 기기마다 하루 한 번, 주에 한 번만 센다. 이름과 주소 같은 개인 정보는 보내지 않는다 */
+(function(){try{
+var h=location.hostname;if(h!=='toxme.co.kr'&&h!=='www.toxme.co.kr')return;
+if(window.__txgo)return;
+var B='https://abacus.jasoncameron.dev/hit/toxme-co-kr/',hs=location.hash;
+if(hs==='#txtest'){fetch(B+'test',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'}).then(function(r){return r.json()}).then(function(j){document.title='txtest ok '+j.value}).catch(function(){document.title='txtest fail'});return}
+var L=window.localStorage;
+if(hs==='#nocount')L.setItem('tx_nc','1');else if(hs==='#count')L.removeItem('tx_nc');
+if(L.getItem('tx_nc'))return;
+if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|scrap|yeti|daumoa|inspection/i.test(navigator.userAgent))return;
+var hit=function(k){try{fetch(B+k,{mode:'no-cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(function(){})}catch(_){}};
+var d=new Date(Date.now()+324e5),f=function(x){return x.toISOString().slice(0,10)},day=f(d),wk=f(new Date(d.getTime()-((d.getUTCDay()+6)%7)*864e5));
+var lg=document.documentElement.getAttribute('data-lang');if(lg!=='zh'&&lg!=='en')lg='ko';
+if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('total')}
+if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
+}catch(_){}})();
 </script>
 </body>
 </html>
