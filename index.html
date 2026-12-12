@@ -697,8 +697,8 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 .bodyb h2{font-size:clamp(42px,6.6vw,92px);line-height:1.1;letter-spacing:-.03em}
 /* v33 영어 제목 'Seungmuwon Jusa'는 두 단(821px 이상)에서 왼쪽 단보다 길어 단어 중간에서 줄이 바뀌었다(실제 브라우저 1024, 1280, 1920에서 확인).
    글씨 크기를 왼쪽 단 너비에서 계산해 'Seungmuwon'이 늘 한 줄에 들어가게 한다(제목은 Seungmuwon / Jusa 두 줄).
-   왼쪽 단 = (min(화면,1240) - 좌우 여백 10vw - 단 사이 간격) / 2, 낱말 너비는 글씨 크기의 약 6.4배라 6.7배로 넉넉히 나눔 */
-@media(min-width:821px){html[data-lang=en] .bodyb h2{font-size:clamp(36px,calc((min(100vw,1240px) - 10vw - clamp(24px,6vw,96px)) / 13.4),68px);letter-spacing:-.02em}}
+   왼쪽 단 = (min(화면,1240) - 좌우 여백 10vw - 단 사이 간격) / 2, 낱말 너비는 글씨 크기의 약 6.4배라 7.1배로 넉넉히 나눔(스크롤바 너비와 글꼴 차이를 견디게 7%쯤 여유) */
+@media(min-width:821px){html[data-lang=en] .bodyb h2{font-size:clamp(36px,calc((min(100vw,1240px) - 10vw - clamp(24px,6vw,96px)) / 14.2),68px);letter-spacing:-.02em}}
 .reg{margin-top:20px;color:var(--champ);font-size:14.5px;max-width:26em}
 .areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:26px 0 22px;border-top:1px solid var(--line2)}
 .areas li{padding:13px 0 12px;border-bottom:1px solid var(--line);font-family:var(--ks);font-size:16px;color:var(--ink);line-height:1.5}
