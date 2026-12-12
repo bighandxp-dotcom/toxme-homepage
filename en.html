@@ -531,7 +531,8 @@ html[data-lang=en] .who .role{letter-spacing:.22em}
 /* v28 누적 건수는 큰 숫자 네 칸 대신 작은 글씨로(원장님 2026-12-12 07:21). 대표 시술인 필러를 맨 앞에 둠.
    오른쪽 단이 좁아 네 칸이 한 줄에 다 들어가지 않으므로 두 칸씩 두 줄로 고정한다(줄바꿈 자리가 화면마다 달라지지 않게).
    칸 너비는 글 길이에 맞추고(auto + justify-content:start), 칸이 모자라면(큰 글씨 설정 등) 칸 안에서 글이 줄을 바꾼다.
-   글이 긴 영어는 1150px 이하, 중국어는 900px 이하, 한국어는 350px 이하에서 한 칸씩 내려 쓴다 */
+   글이 긴 영어는 늘 한 칸씩 내려 쓴다(v33: 화면이 1800px쯤부터 넓어지면 오른쪽 단이 다시 좁아져 넷째 항목이 두 줄로 갈렸음).
+   중국어는 900px 이하, 한국어는 350px 이하에서 한 칸씩 내려 쓴다 */
 .num .nl{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;gap:6px clamp(24px,4vw,48px);margin-top:14px}
 .num .nl li{color:var(--mute);font-size:14px;line-height:1.6}
 .num .nl b{font-family:"Marcellus",serif;font-weight:400;font-size:16px;line-height:1;color:var(--champ);letter-spacing:.03em;white-space:nowrap;font-variant-numeric:lining-nums;margin-left:9px}
@@ -544,7 +545,7 @@ html[data-lang=en] .who .role{letter-spacing:.22em}
 .hy h3{font-family:var(--ks);font-weight:500;font-size:19px;line-height:1.5}
 .hy p:not(.eng){color:var(--mute);margin-top:4px}
 .hy div>.eng~.eng{margin-top:22px}
-@media(max-width:1150px){html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}}
+html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 @media(max-width:900px){html[data-lang="zh"] .num .nl{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.num .nl{column-gap:16px}.num .nl li{font-size:13.5px}.num .nl b{font-size:15px;margin-left:8px}}
 @media(max-width:350px){.num .nl{grid-template-columns:minmax(0,1fr)}}
@@ -693,6 +694,10 @@ html[data-lang=en] .who .role{letter-spacing:.22em}
 .bodyb{background:radial-gradient(70% 110% at 100% 0,rgba(197,160,89,.13),transparent 62%),var(--lac)}
 .bg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(24px,6vw,96px);align-items:center}
 .bodyb h2{font-size:clamp(42px,6.6vw,92px);line-height:1.1;letter-spacing:-.03em}
+/* v33 영어 제목 'Seungmuwon Jusa'는 두 단(821px 이상)에서 왼쪽 단보다 길어 단어 중간에서 줄이 바뀌었다(실제 브라우저 1024, 1280, 1920에서 확인).
+   글씨 크기를 왼쪽 단 너비에서 계산해 'Seungmuwon'이 늘 한 줄에 들어가게 한다(제목은 Seungmuwon / Jusa 두 줄).
+   왼쪽 단 = (min(화면,1240) - 좌우 여백 10vw - 단 사이 간격) / 2, 낱말 너비는 글씨 크기의 약 6.4배라 6.7배로 넉넉히 나눔 */
+@media(min-width:821px){html[data-lang=en] .bodyb h2{font-size:clamp(36px,calc((min(100vw,1240px) - 10vw - clamp(24px,6vw,96px)) / 13.4),68px);letter-spacing:-.02em}}
 .reg{margin-top:20px;color:var(--champ);font-size:14.5px;max-width:26em}
 .areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:26px 0 22px;border-top:1px solid var(--line2)}
 .areas li{padding:13px 0 12px;border-bottom:1px solid var(--line);font-family:var(--ks);font-size:16px;color:var(--ink);line-height:1.5}
