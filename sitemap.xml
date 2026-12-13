@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/zh.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/en.html"/>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/en.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/en.html"/>
@@ -225,6 +225,102 @@
       <video:description>A 26-second film of TOXME CLINIC on the 5th floor by Gangnam Station, where each patient is seen one to one.</video:description>
       <video:content_loc>https://toxme.co.kr/brand-ko.mp4</video:content_loc>
       <video:duration>26</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/first-visit.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/first-visit.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/first-visit-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/first-visit-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/first-visit.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/way-poster.jpg</video:thumbnail_loc>
+      <video:title>처음 오시는 날, 흐름 그대로</video:title>
+      <video:description>5층 508호 앞 TOXME 톡스미의원 간판에서 출입문으로 다가가는 영상</video:description>
+      <video:content_loc>https://toxme.co.kr/way.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/first-visit-zh.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/first-visit.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/first-visit-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/first-visit-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/first-visit.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/way-poster.jpg</video:thumbnail_loc>
+      <video:title>初次到访，一步一步</video:title>
+      <video:description>从5楼508室门前的 TOXME 托斯美诊所灯箱走向入口的影片</video:description>
+      <video:content_loc>https://toxme.co.kr/way.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/first-visit-en.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/first-visit.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/first-visit-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/first-visit-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/first-visit.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/way-poster.jpg</video:thumbnail_loc>
+      <video:title>Your First Visit, Step by Step</video:title>
+      <video:description>Film approaching the lit TOXME CLINIC sign and entrance of Room 508 on the 5th floor</video:description>
+      <video:content_loc>https://toxme.co.kr/way.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skin-toxin.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-toxin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-toxin-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-toxin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-toxin.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/open-poster.jpg</video:thumbnail_loc>
+      <video:title>피부 결을 위한 보톡스, 스킨톡스</video:title>
+      <video:description>장갑 낀 손이 새 제품 상자를 개봉하는 영상</video:description>
+      <video:content_loc>https://toxme.co.kr/open.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skin-toxin-zh.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-toxin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-toxin-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-toxin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-toxin.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/open-poster.jpg</video:thumbnail_loc>
+      <video:title>为肌肤纹理而做：微滴肉毒</video:title>
+      <video:description>戴手套的手开封全新产品包装的影片</video:description>
+      <video:content_loc>https://toxme.co.kr/open.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skin-toxin-en.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-toxin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-toxin-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-toxin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-toxin.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/open-poster.jpg</video:thumbnail_loc>
+      <video:title>For Skin Texture: Skin Toxin</video:title>
+      <video:description>Gloved hands opening a new product box</video:description>
+      <video:content_loc>https://toxme.co.kr/open.mp4</video:content_loc>
+      <video:duration>12</video:duration>
       <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
     </video:video>
   </url>
