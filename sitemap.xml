@@ -284,11 +284,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-toxin-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-toxin.html"/>
     <video:video>
-      <video:thumbnail_loc>https://toxme.co.kr/open-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://toxme.co.kr/glove-poster.jpg</video:thumbnail_loc>
       <video:title>피부 결을 위한 보톡스, 스킨톡스</video:title>
-      <video:description>장갑 낀 손이 새 제품 상자를 개봉하는 영상</video:description>
-      <video:content_loc>https://toxme.co.kr/open.mp4</video:content_loc>
-      <video:duration>12</video:duration>
+      <video:description>시술 전에 새 장갑을 준비하는 손</video:description>
+      <video:content_loc>https://toxme.co.kr/glove.mp4</video:content_loc>
+      <video:duration>10</video:duration>
       <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
     </video:video>
   </url>
@@ -300,11 +300,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-toxin-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-toxin.html"/>
     <video:video>
-      <video:thumbnail_loc>https://toxme.co.kr/open-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://toxme.co.kr/glove-poster.jpg</video:thumbnail_loc>
       <video:title>为肌肤纹理而做：微滴肉毒</video:title>
-      <video:description>戴手套的手开封全新产品包装的影片</video:description>
-      <video:content_loc>https://toxme.co.kr/open.mp4</video:content_loc>
-      <video:duration>12</video:duration>
+      <video:description>治疗前准备全新手套的手</video:description>
+      <video:content_loc>https://toxme.co.kr/glove.mp4</video:content_loc>
+      <video:duration>10</video:duration>
       <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
     </video:video>
   </url>
@@ -316,11 +316,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-toxin-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-toxin.html"/>
     <video:video>
-      <video:thumbnail_loc>https://toxme.co.kr/open-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://toxme.co.kr/glove-poster.jpg</video:thumbnail_loc>
       <video:title>For Skin Texture: Skin Toxin</video:title>
-      <video:description>Gloved hands opening a new product box</video:description>
-      <video:content_loc>https://toxme.co.kr/open.mp4</video:content_loc>
-      <video:duration>12</video:duration>
+      <video:description>Hands preparing a new pair of gloves before treatment</video:description>
+      <video:content_loc>https://toxme.co.kr/glove.mp4</video:content_loc>
+      <video:duration>10</video:duration>
       <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
     </video:video>
   </url>
