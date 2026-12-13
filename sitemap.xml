@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://toxme.co.kr/</loc>
     <lastmod>2026-12-12</lastmod>
@@ -7,6 +7,10 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/"/>
+    <image:image><image:loc>https://toxme.co.kr/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/lounge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/body.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://toxme.co.kr/zh.html</loc>
@@ -15,6 +19,10 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/"/>
+    <image:image><image:loc>https://toxme.co.kr/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/lounge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/body.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://toxme.co.kr/en.html</loc>
@@ -23,6 +31,10 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/"/>
+    <image:image><image:loc>https://toxme.co.kr/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/lounge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://toxme.co.kr/body.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/</loc>
@@ -175,6 +187,14 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/brand-film-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/brand-film-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/brand-film.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/brand-ko-poster.jpg</video:thumbnail_loc>
+      <video:title>한 분께, 온전히. 26초로 보는 톡스미의원</video:title>
+      <video:description>강남역 5층, 한 분씩 1:1로 진료하는 톡스미의원을 26초 영상에 담았습니다.</video:description>
+      <video:content_loc>https://toxme.co.kr/brand-ko.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/brand-film-zh.html</loc>
@@ -183,6 +203,14 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/brand-film-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/brand-film-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/brand-film.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/brand-ko-poster.jpg</video:thumbnail_loc>
+      <video:title>为您一人，全心以待。26秒看托斯美诊所</video:title>
+      <video:description>江南站5楼，一次只为一位客人一对一诊疗的托斯美诊所，浓缩在26秒影片中。</video:description>
+      <video:content_loc>https://toxme.co.kr/brand-ko.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/brand-film-en.html</loc>
@@ -191,5 +219,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/brand-film-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/brand-film-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/brand-film.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/brand-ko-poster.jpg</video:thumbnail_loc>
+      <video:title>Wholly for One. TOXME CLINIC in 26 Seconds</video:title>
+      <video:description>A 26-second film of TOXME CLINIC on the 5th floor by Gangnam Station, where each patient is seen one to one.</video:description>
+      <video:content_loc>https://toxme.co.kr/brand-ko.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-13T09:00:00+09:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
