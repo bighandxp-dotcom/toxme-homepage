@@ -78,6 +78,14 @@ h1{font-family:var(--ks);font-weight:500;font-size:clamp(29px,4.3vw,56px);line-h
 .jump a{color:var(--silver);border-bottom:1px solid var(--line2);padding-bottom:2px}
 .jump a:hover{color:var(--champ);border-color:var(--brass)}
 </style>
+<style>
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:6px 30px;border:1px solid var(--gold);color:var(--champ);font:inherit;font-size:15px;font-weight:400;letter-spacing:.03em;line-height:1.4;background:transparent;cursor:pointer;transition:background .25s,color .25s;text-align:center}
+.btn:hover{background:rgba(197,160,89,.16)}
+.btn.fill{background:var(--gold);color:#000;font-weight:500}.btn.fill:hover{background:var(--champ)}
+.bk{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.bk.end2{margin-top:clamp(30px,4vw,48px)}
+@media(max-width:560px){.bk .btn{flex:1 1 100%}}
+@media print{.bk{display:none!important}}
+</style>
 <header class="top">
   <p class="eng" lang="en">FEE NOTICE</p>
   <h1 data-i="x_h">비급여 진료비용 · 제증명수수료</h1>
@@ -87,6 +95,11 @@ h1{font-family:var(--ks);font-weight:500;font-size:clamp(29px,4.3vw,56px);line-h
     <div><dt data-i="m2">금액</dt><dd data-i="m2v">원 · 부가가치세 포함</dd></div>
   </dl>
   <nav class="jump" aria-label="이 화면에서 이동"><a href="#fee" data-i="j1">비급여 진료비용</a><a href="#cert" data-i="j2">제증명수수료</a></nav>
+  <div class="bk">
+    <a class="btn fill" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="k_nv">네이버 예약</a>
+    <button type="button" class="btn" data-only="zh" data-wx="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
+  </div>
 </header>
 
 <style>
@@ -225,6 +238,11 @@ html[data-lang=zh] .won .ex+.in::before{content:"含VAT ";font-family:var(--sans
     <li data-i="n3">시술 가능 여부와 용량은 대표원장 상담 후 결정합니다.</li>
     <li data-i="n4">금액이 바뀌면 변경일과 함께 이 화면에 다시 알려 드립니다.</li>
   </ul>
+  <div class="bk end2">
+    <a class="btn fill" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="k_nv">네이버 예약</a>
+    <button type="button" class="btn" data-only="zh" data-wx="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
+  </div>
 </section>
 
 <section class="sec" id="cert">
@@ -291,6 +309,11 @@ html[data-lang=zh] .won .ex+.in::before{content:"含VAT ";font-family:var(--sans
 {
 /* 값: [중국어, 영어, (선택) 중국어의 한국어 뜻 — 한국어 원문과 다를 때만] */
 const T={
+"k_ask":["通过 KakaoTalk 预约 · 咨询","Book or ask on KakaoTalk","카카오톡으로 예약 · 상담"],
+"k_nv":["NAVER 预约","Book on Naver"],
+"k_wx":["微信咨询 · 复制微信号","Ask on WeChat · copy ID","위챗 상담 · 아이디 복사"],
+"k_ok":["已复制微信号 toxmeclinic，请在微信中添加好友。","WeChat ID toxmeclinic copied. Add us in WeChat.","위챗 아이디 toxmeclinic 을 복사했습니다."],
+"k_no":["请在微信中搜索微信号 toxmeclinic 添加好友。","Search for toxmeclinic in WeChat to add us.","위챗에서 toxmeclinic 을 검색해 주세요."],
 "c_s":["皮肤套餐", "Skin sets"],
 "s1":["基础款 3项", "Set of 3"],
 "s1d":["全脸微滴肉毒 + 韩式水光针 + 三文鱼水光（PDRN）2cc", "Full-face skin toxin + water-glow injection + salmon PDRN 2cc"],
@@ -460,6 +483,8 @@ let first=location.hash.slice(1);
 if(!ok(first)){first=null;try{first=localStorage.getItem('toxme-lang')}catch(_){}}
 if(!ok(first))first=(navigator.language||'').toLowerCase().startsWith('zh')?'zh':'ko';
 apply(first);
+/* 위챗 버튼(중국어 화면): 아이디를 복사하고 버튼 글자로 알려 준다 */
+$$('[data-wx]').forEach(b=>b.addEventListener('click',async()=>{let done=false;try{await navigator.clipboard.writeText(b.dataset.wx);done=true}catch(_){}const t=T[done?'k_ok':'k_no'],ix=lang==='zh'?0:1;b.textContent=lang==='ko'?t[2]:t[ix];setTimeout(()=>apply(lang),4000)}));
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(ok(h)){apply(h);save(h)}});
 }
 </script>
