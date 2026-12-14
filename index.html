@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#000000">
-<script>/* 언어: 주소 끝의 #zh · #en, 저장된 선택, 브라우저 언어(중국어만 자동) 순서로 그 언어의 주소로 보낸다. #ko 는 한국어를 고른 것이라 보내지 않는다 */(function(){try{var h=location.hash.slice(1),ok=function(l){return l==='ko'||l==='zh'||l==='en'},f=ok(h)?h:null;if(!f){try{f=localStorage.getItem('toxme-lang')}catch(_){}}if(!ok(f))f=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'ko';if(f!=='ko'){window.__txgo=1;location.replace(f+'.html'+(h&&!ok(h)?'#'+h:''))}}catch(_){}})()</script>
+<script>/* 언어: 주소 끝의 #zh · #en · #tw · #ja, 저장된 선택, 브라우저 언어(중국어만 자동) 순서로 그 언어의 주소로 보낸다. #ko 는 한국어를 고른 것이라 보내지 않는다 */(function(){try{var h=location.hash.slice(1),ok=function(l){return l==='ko'||l==='zh'||l==='en'||l==='tw'||l==='ja'},f=ok(h)?h:null;if(!f){try{f=localStorage.getItem('toxme-lang')}catch(_){}}if(!ok(f)){var n=(navigator.language||'').toLowerCase();f=n.indexOf('zh')===0?(/^zh-(tw|hk|mo|hant)/.test(n)?'tw':'zh'):'ko'}if(f!=='ko'){window.__txgo=1;location.replace(f+'.html'+(h&&!ok(h)?'#'+h:''))}}catch(_){}})()</script>
 <title>톡스미의원 TOXME CLINIC | 강남역 · 과하지 않게, 필요한 만큼만</title>
 <meta name="description" content="ONE DOCTOR, ONE PATIENT. 강남역 5번 출구 프라이빗 클리닉 톡스미의원. 상담부터 시술까지 대표원장이 1:1로 직접 진료합니다. 이마 필러 · 볼륨입꼬리 · 스킨부스터.">
 <meta name="naver-site-verification" content="def64c7a5c80aa290503a658ea2233e23cf9c7a8" />
 <link rel="canonical" href="https://toxme.co.kr/">
 <link rel="alternate" hreflang="ko" href="https://toxme.co.kr/">
 <link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/tw.html">
+<link rel="alternate" hreflang="ja" href="https://toxme.co.kr/ja.html">
 <link rel="alternate" hreflang="en" href="https://toxme.co.kr/en.html">
 <link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/">
 <link rel="alternate" type="application/rss+xml" title="톡스미의원 저널" href="https://toxme.co.kr/rss.xml">
@@ -160,6 +162,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
   <div class="lang" role="group" aria-label="Language">
     <a data-l="ko" aria-current="true">KO</a>
     <a href="zh.html" data-l="zh" hreflang="zh-Hans">中文</a>
+    <a href="tw.html" data-l="tw" hreflang="zh-Hant" lang="zh-TW">繁中</a>
+    <a href="ja.html" data-l="ja" hreflang="ja" lang="ja">日本語</a>
     <a href="en.html" data-l="en" hreflang="en">EN</a>
   </div>
   <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="b_book">예약</a>

@@ -29,5 +29,7 @@
 ## 페이지 / Pages
 - [한국어 홈페이지](https://toxme.co.kr/)
 - [中文主页](https://toxme.co.kr/zh.html)
+- [繁體中文主頁 托斯美診所](https://toxme.co.kr/tw.html)
+- [日本語ホーム トクスミクリニック](https://toxme.co.kr/ja.html)
 - [English homepage](https://toxme.co.kr/en.html)
 - [저널 Journal](https://toxme.co.kr/journal/)

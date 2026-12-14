@@ -8,7 +8,7 @@ root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 items = []
 for path in glob.glob(os.path.join(root, "journal", "*.html")):
     name = os.path.basename(path)
-    if name in ("index.html", "zh.html", "en.html") or name.endswith(("-zh.html", "-en.html")):
+    if name in ("index.html", "zh.html", "en.html", "tw.html", "ja.html") or name.endswith(("-zh.html", "-en.html", "-tw.html", "-ja.html")):
         continue
     text = open(path, encoding="utf-8").read()
     if re.search(r'<meta name="robots" content="[^"]*noindex', text):
