@@ -434,4 +434,28 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-set.html"/>
     <image:image><image:loc>https://toxme.co.kr/lounge.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/salmon-pdrn.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/salmon-pdrn.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/salmon-pdrn-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/salmon-pdrn-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/salmon-pdrn.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/salmon-pdrn-zh.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/salmon-pdrn.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/salmon-pdrn-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/salmon-pdrn-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/salmon-pdrn.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/salmon-pdrn-en.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/salmon-pdrn.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/salmon-pdrn-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/salmon-pdrn-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/salmon-pdrn.html"/>
+  </url>
 </urlset>
