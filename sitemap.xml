@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/tw.html"/>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/zh.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/tw.html"/>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/en.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/tw.html"/>
@@ -457,5 +457,53 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/salmon-pdrn-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/salmon-pdrn-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/salmon-pdrn.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/rejuran.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/rejuran.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/rejuran-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/rejuran-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/rejuran.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/rejuran-zh.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/rejuran.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/rejuran-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/rejuran-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/rejuran.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/rejuran-en.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/rejuran.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/rejuran-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/rejuran-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/rejuran.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/wrinkle-and-skin-toxin-zh.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/wrinkle-and-skin-toxin-en.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html"/>
   </url>
 </urlset>
