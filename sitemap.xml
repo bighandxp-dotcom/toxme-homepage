@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/tw.html"/>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/zh.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/tw.html"/>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/en.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/tw.html"/>
@@ -521,5 +521,61 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/wrinkle-and-skin-toxin.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/square-jaw.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/square-jaw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/square-jaw-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/square-jaw-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/square-jaw.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://toxme.co.kr/media/2612/note-jaw-poster.jpg</video:thumbnail_loc>
+      <video:title>사각턱, 살일까요 근육일까요?</video:title>
+      <video:description>이를 꽉 물어 보면 첫 단서가 보입니다. 원인을 찾고 방법을 고릅니다.</video:description>
+      <video:content_loc>https://toxme.co.kr/media/2612/note-jaw.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-16T06:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/square-jaw-zh.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/square-jaw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/square-jaw-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/square-jaw-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/square-jaw.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/square-jaw-en.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/square-jaw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/square-jaw-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/square-jaw-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/square-jaw.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/re2o.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/re2o.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/re2o-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/re2o-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/re2o.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/re2o-zh.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/re2o.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/re2o-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/re2o-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/re2o.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/re2o-en.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/re2o.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/re2o-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/re2o-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/re2o.html"/>
   </url>
 </urlset>
