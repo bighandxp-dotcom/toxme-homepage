@@ -10,7 +10,10 @@
 - Address: #508, 5F Solatium City, 12 Gangnam-daero 53-gil, Seocho-gu, Seoul (2 min walk from Gangnam Station Exit 5)
 - 2014년 강남에서 문을 열었고, 2025년 2월 강남역 9번 출구 아라타워에서 지금 자리로 옮겼습니다. 대표원장과 진료 방식은 같습니다.
 - 홈페이지는 한국어, 중국어, 영어로 볼 수 있습니다.
-- 진료시간, 예약 가능한 시간, 금액은 네이버 예약에서 확인할 수 있습니다. 모든 시술은 1회 단위로 진료합니다.
+- 진료시간: 월요일~금요일 10:00~15:30. 토요일, 일요일, 공휴일은 휴진입니다. 예약제로 운영합니다.
+- Hours: Monday to Friday, 10:00 to 15:30. Closed on Saturday, Sunday and Korean public holidays. By appointment only.
+- 주차: 건물 주차장 이용 가능, 시간 제한 없음.
+- 예약 가능한 시간과 금액은 네이버 예약에서 확인할 수 있습니다. 모든 시술은 1회 단위로 진료합니다.
 
 ## 예약과 상담 / Booking and contact
 - 네이버 예약 (Naver booking): https://naver.me/GvWGALz5
