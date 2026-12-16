@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#000000">
-<script>/* 언어: 주소 끝의 #zh · #en · #tw · #ja, 저장된 선택, 브라우저 언어(중국어·일본어만 자동) 순서로 그 언어의 주소로 보낸다. #ko 는 한국어를 고른 것이라 보내지 않는다 */(function(){try{var h=location.hash.slice(1),ok=function(l){return l==='ko'||l==='zh'||l==='en'||l==='tw'||l==='ja'},f=ok(h)?h:null;if(!f){try{f=localStorage.getItem('toxme-lang')}catch(_){}}if(!ok(f)){var n=(navigator.language||'').toLowerCase();f=n.indexOf('zh')===0?(/^zh-(tw|hk|mo|hant)/.test(n)?'tw':'zh'):n.indexOf('ja')===0?'ja':'ko'}if(f!=='ko'){window.__txgo=1;location.replace(f+'.html'+(h&&!ok(h)?'#'+h:''))}}catch(_){}})()</script>
+<script>/* 언어: 주소 끝의 #zh · #en · #tw · #ja, 저장된 선택, 브라우저 언어(중국어·일본어만 자동) 순서로 그 언어의 주소로 보낸다. #ko 는 한국어를 고른 것이라 보내지 않는다 */(function(){try{var h=location.hash.slice(1),ok=function(l){return l==='ko'||l==='zh'||l==='en'||l==='tw'||l==='ja'},f=ok(h)?h:null;if(!f){try{f=localStorage.getItem('toxme-lang')}catch(_){}}if(!ok(f)){var n=(navigator.language||'').toLowerCase();f=n.indexOf('zh')===0?(/^zh-(tw|hk|mo|hant)/.test(n)?'tw':'zh'):n.indexOf('ja')===0?'ja':'ko'}if(f!=='ko'){window.__txgo=1;location.replace(f+'.html'+location.search+(h&&!ok(h)?'#'+h:''))}}catch(_){}})()</script>
 <title>톡스미의원 TOXME CLINIC | 강남역 · 과하지 않게, 필요한 만큼만</title>
 <meta name="description" content="ONE DOCTOR, ONE PATIENT. 강남역 5번 출구 프라이빗 클리닉 톡스미의원. 상담부터 시술까지 대표원장이 1:1로 직접 진료합니다. 이마 필러 · 볼륨입꼬리 · 스킨부스터.">
 <meta name="naver-site-verification" content="def64c7a5c80aa290503a658ea2233e23cf9c7a8" />
@@ -1340,6 +1340,13 @@ var d=new Date(Date.now()+324e5),f=function(x){return x.toISOString().slice(0,10
 var lg=document.documentElement.getAttribute('data-lang');if(lg!=='zh'&&lg!=='en')lg='ko';
 if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('total')}
 if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
+/* 어디서 왔는지: 주소의 ?from= 이름표(유튜브·인스타 등)나, 없으면 들어오기 전 사이트로 나눠 기기마다 하루 한 번 센다. 네이버 예약 버튼 누름도 출처별로 센다 */
+var S=['yt','ig','th','fb','gmap','kakao','wechat','xhs','clip','blog','line','cafe'],qm=location.search.match(/[?&]from=([a-z]+)/),q=qm?qm[1]:'',src=S.indexOf(q)>=0?q:'';
+if(!src){var rf='';try{rf=document.referrer?new URL(document.referrer).hostname:''}catch(_){rf=''}
+if(rf&&rf.indexOf('toxme.co.kr')<0){src=/youtube|youtu\.be/.test(rf)?'yt':/instagram/.test(rf)?'ig':/threads/.test(rf)?'th':/facebook|fb\.com/.test(rf)?'fb':/google/.test(rf)?'google':/naver/.test(rf)?'naver':/kakao|daum/.test(rf)?'kakao':/xiaohongshu|xhslink/.test(rf)?'xhs':/weixin|qq\.com/.test(rf)?'wechat':/bing/.test(rf)?'bing':'etc'}}
+if(src){L.setItem('tx_src',src);if(L.getItem('tx_sd_'+src)!==day){L.setItem('tx_sd_'+src,day);hit('s-'+wk+'-'+src)}}
+if(q&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(_){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="naver.me/GvWGALz5"],a[href*="booking.naver.com"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_bd')!==day+'-'+s){L.setItem('tx_bd',day+'-'+s);hit('b-'+wk+'-'+s)}},true);
 }catch(_){}})();
 </script>
 </body>
