@@ -9,7 +9,7 @@
 <script>
 /* 새 홈페이지에 없는 주소(예전 홈페이지의 세부 주소, 잘못 친 주소)로 들어오면 첫 화면으로 보냄. /zh, /cn 으로 시작하면 중국어, /en 으로 시작하면 영어 화면으로. 이 화면 자체(/404.html)를 열었을 때는 그대로 둠 */
 /* 예전 홈페이지 세부 주소(/sub-2/index.asp 등)는 같은 내용을 다루는 새 화면으로 보냄 */
-(function(){var p=location.pathname,m={'2':'/journal/seungmuwon.html','3':'/journal/seungmuwon.html','4':'/journal/seungmuwon.html','9':'/fees.html'},s=p.match(/^\/sub-(\d+)(\/|$)/i),t=s?(m[s[1]]||'/'):/^\/(zh|cn)(\/|\.|$)/i.test(p)?'/zh.html':/^\/en(\/|\.|$)/i.test(p)?'/en.html':'/';if(p!=='/404.html')location.replace(t);})();
+(function(){var p=location.pathname,m={'1':'/#doctor','2':'/journal/seungmuwon.html','3':'/journal/seungmuwon.html','4':'/journal/seungmuwon.html','5':'/#program','6':'/#program','7':'/#program','8':'/#program','9':'/fees.html','10':'/#visit'},s=p.match(/^\/sub-(\d+)(\/|$)/i),t=s?(m[s[1]]||'/'):/^\/(zh|cn)(\/|\.|$)/i.test(p)?'/zh.html':/^\/en(\/|\.|$)/i.test(p)?'/en.html':'/';if(p!=='/404.html')location.replace(t);})();
 </script>
 <noscript><meta http-equiv="refresh" content="2;url=/"></noscript>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
