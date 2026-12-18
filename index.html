@@ -214,7 +214,7 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
       <li><b data-i="su_p3">+ V라인 리프팅</b><small data-i="su_p3s">턱라인 보톡스 · 윤곽주사</small><span class="w"><s>220,000원</s><em>45%</em><span class="n">+121,000</span>원</span></li>
       <li><b data-i="su_p4">스킨 쿠튀르</b><small data-i="su_p4s">얼굴과 목선까지, 코어톡스 업그레이드 400유닛 포함</small><span class="w"><s>2,451,900원</s><em>46%</em><span class="n">1,320,000</span>원</span></li>
     </ul>
-    <p class="per" data-i="su_per">할인 기간: [기간 확인 중] · 부가세 포함 금액 · 시술과 용량은 대표원장 상담 후 결정합니다.</p>
+    <p class="per" data-i="su_per">할인 기간: <span data-sumul-end>2027년 1월 31일</span>까지 · 부가세 포함 금액 · 시술과 용량은 대표원장 상담 후 결정합니다.</p>
     <div class="row" data-only="ko en">
       <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="su_book">스물연기 예약</a>
       <a class="tl" href="fees.html" data-i="su_fees">전체 진료비용 보기</a>
@@ -225,6 +225,16 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
     </div>
   </div>
 </div></section>
+<script>
+/* 2026-12-18 원장 결정: 스물연기 할인 기간은 2027-01-31까지, 그 뒤 한 달씩 자동 연장(그달 말일까지로 표시) */
+(function(){var el=document.querySelectorAll('[data-sumul-end]');if(!el.length)return;
+var k=new Date(Date.now()+9*3600e3),y=k.getUTCFullYear(),m=k.getUTCMonth()+1;
+if(y<2027||(y===2027&&m<=1)){y=2027;m=1}
+var d=new Date(Date.UTC(y,m,0)).getUTCDate(),L=document.documentElement.lang||'ko';
+var t=L.indexOf('zh')===0?y+'年'+m+'月'+d+'日':L.indexOf('en')===0?['January','February','March','April','May','June','July','August','September','October','November','December'][m-1]+' '+d+', '+y:y+'년 '+m+'월 '+d+'일';
+el.forEach(function(e){e.textContent=t})})();
+</script>
+
 
 <style>
 /* 첫 화면 영상: 검은 수면 위의 골드 빛. 빛은 영상의 위쪽 1/4에 있고 그 아래는 검정이라 글자는 어두운 곳에 놓인다.

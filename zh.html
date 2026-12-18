@@ -211,13 +211,23 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
       <li><b>+ V脸提升</b><small>下颌线肉毒 · 轮廓针</small><span class="w"><s>200,000</s><em>45%</em><span class="n">+110,000</span></span></li>
       <li><b>SKIN COUTURE</b><small>面部与颈线，含 Coretox 升级 400单位</small><span class="w"><s>2,229,000</s><em>46%</em><span class="n">1,200,000</span></span></li>
     </ul>
-    <p class="per">优惠期间：[确认中] · 不含VAT · 韩国人与中国人同一价格 · 项目与用量由院长面诊后决定。</p>
+    <p class="per">优惠期间：至 <span data-sumul-end>2027年1月31日</span> · 不含VAT · 韩国人与中国人同一价格 · 项目与用量由院长面诊后决定。</p>
     <div class="row" data-only="zh">
       <button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx2">微信咨询</button>
       <a class="tl" href="fees.html">查看全部价格</a>
     </div>
   </div>
 </div></section>
+<script>
+/* 2026-12-18 원장 결정: 스물연기 할인 기간은 2027-01-31까지, 그 뒤 한 달씩 자동 연장(그달 말일까지로 표시) */
+(function(){var el=document.querySelectorAll('[data-sumul-end]');if(!el.length)return;
+var k=new Date(Date.now()+9*3600e3),y=k.getUTCFullYear(),m=k.getUTCMonth()+1;
+if(y<2027||(y===2027&&m<=1)){y=2027;m=1}
+var d=new Date(Date.UTC(y,m,0)).getUTCDate(),L=document.documentElement.lang||'ko';
+var t=L.indexOf('zh')===0?y+'年'+m+'月'+d+'日':L.indexOf('en')===0?['January','February','March','April','May','June','July','August','September','October','November','December'][m-1]+' '+d+', '+y:y+'년 '+m+'월 '+d+'일';
+el.forEach(function(e){e.textContent=t})})();
+</script>
+
 
 <style>
 /* 첫 화면 영상: 검은 수면 위의 골드 빛. 빛은 영상의 위쪽 1/4에 있고 그 아래는 검정이라 글자는 어두운 곳에 놓인다.
