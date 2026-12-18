@@ -148,8 +148,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 <header class="hd"><div class="in">
   <a class="logo" href="#top" aria-label="TOXME CLINIC"><svg viewBox="0 0 3079 742" aria-hidden="true"><use href="#lg-w"/></svg></a>
   <nav class="nav" aria-label="主导航">
+    <a href="#sumul" data-i="n_set">演绎二十</a>
     <a href="#signature" class="nx2" data-i="n_lip">额头高定·微笑唇</a>
-    <a href="#set" data-i="n_set">皮肤套餐</a>
     <a href="#concern" data-i="n_con">按困扰选择</a>
     <a href="#body" data-i="n_body">身体溶脂针</a>
     <a href="#program" data-i="n_prog">全部项目</a>
@@ -168,8 +168,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
   <button type="button" class="btn fill" data-only="zh" data-copy="toxmeclinic" data-i="b_ask">微信咨询</button>
 </div></header>
 <nav class="qnav" aria-label="快捷导航">
+  <a href="#sumul" data-i="n_set">演绎二十</a>
   <a href="#signature" data-i="n_lip">额头高定·微笑唇</a>
-  <a href="#set" data-i="n_set">皮肤套餐</a>
   <a href="#concern" data-i="n_con">按困扰选择</a>
   <a href="#body" data-i="n_body">身体溶脂针</a>
   <a href="#program" data-i="n_prog">全部项目</a>
@@ -179,6 +179,45 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 </nav>
 
 <main id="top">
+<style>
+/* 2026-12-18 스물연기: 원장 뜻대로 들어가자마자 보이는 맨 위 자리. 영상과 금액을 한 화면에 */
+.sumul{padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,72px);border-top:0;background:radial-gradient(80% 90% at 50% 0,rgba(197,160,89,.10),transparent 65%),var(--bg)}
+.sumul .sg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px clamp(28px,4vw,64px);align-items:center}
+.sumul .sv{position:relative;background:#000;border:1px solid var(--line)}
+.sumul .sv video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
+.sumul h2{font-family:var(--ks);font-weight:500;font-size:clamp(30px,3.4vw,44px);color:var(--champ);letter-spacing:.12em;margin:10px 0 4px}
+.sumul .one{color:var(--silver);font-size:15.5px;margin-bottom:18px}
+.sumul .pr li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.sumul .pr li:first-child{border-top:1px solid var(--line2)}
+.sumul .pr b{font-family:var(--ks);font-weight:500;font-size:17px;color:var(--ink)}
+.sumul .pr small{grid-column:1;color:var(--mute);font-size:13px}
+.sumul .pr .w{grid-row:1 / span 2;grid-column:2;text-align:right;white-space:nowrap}
+.sumul .pr s{display:block;color:var(--dim);font-size:13px;text-decoration-color:var(--gold2)}
+.sumul .pr em{font-style:normal;color:var(--gold2);font-size:12.5px;margin-right:6px}
+.sumul .pr .n{font-family:"Marcellus",serif;color:var(--gold);font-size:22px}
+.sumul .per{margin-top:14px;color:var(--mute);font-size:13px;line-height:1.7}
+.sumul .row{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+@media(max-width:820px){.sumul .sg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sumul" id="sumul"><div class="wrap sg">
+  <div class="sv"><video id="sumulfilm" muted playsinline controls preload="metadata" poster="sumul-poster.jpg" aria-label="演绎二十 介绍视频"><source src="sumul.mp4" type="video/mp4"></video></div>
+  <div>
+    <p class="eng">SEUMUL YEONGI</p>
+    <h2>演绎二十 <small style="font-size:.45em;letter-spacing:.05em;color:var(--mute)">스물연기</small></h2>
+    <p class="one">肤质 · 水润 · 弹力 · 肤色，一次完成。院长1对1亲自操作。</p>
+    <ul class="pr">
+      <li><b>演绎二十</b><small>微滴肉毒 · 水光针 · 三文鱼水光（PDRN）· 淡斑肤色护理</small><span class="w"><s>539,000</s><em>49%</em><span class="n">270,000</span></span></li>
+      <li><b>+ 再生单品 任选一种</b><small>丽珠兰 · 人源胶原水光 · GOURI · CellREDM 任选一种，以 CellREDM 为准</small><span class="w"><s>530,000</s><em>49%</em><span class="n">+270,000</span></span></li>
+      <li><b>+ V脸提升</b><small>下颌线肉毒 · 轮廓针</small><span class="w"><s>200,000</s><em>45%</em><span class="n">+110,000</span></span></li>
+      <li><b>SKIN COUTURE</b><small>面部与颈线，含 Coretox 升级 400单位</small><span class="w"><s>2,229,000</s><em>46%</em><span class="n">1,200,000</span></span></li>
+    </ul>
+    <p class="per">优惠期间：[确认中] · 不含VAT · 韩国人与中国人同一价格 · 项目与用量由院长面诊后决定。</p>
+    <div class="row" data-only="zh">
+      <button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx2">微信咨询</button>
+      <a class="tl" href="fees.html">查看全部价格</a>
+    </div>
+  </div>
+</div></section>
 
 <style>
 /* 첫 화면 영상: 검은 수면 위의 골드 빛. 빛은 영상의 위쪽 1/4에 있고 그 아래는 검정이라 글자는 어두운 곳에 놓인다.
@@ -646,68 +685,71 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 .tier .more>summary{margin-top:0;min-height:52px}
 }
 </style>
+<style>#set .tiers{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:980px){#set .tiers{grid-template-columns:minmax(0,1fr)}}.tier.one>h3{margin-left:0}.tier.one>.for{margin-left:0}.tier h3 .pl{font-family:"Marcellus",serif;color:var(--gold);margin-right:8px}</style>
 <section class="band sets" id="set"><div class="wrap">
   <div class="head">
-    <div><p class="eng">SKIN SET</p><h2 data-i="s_h">皮肤套餐</h2></div>
-    <p class="lead" data-i="s_lead">微滴肉毒、水光针、三文鱼水光（PDRN）一天内一起完成，减少来院次数；再按皮肤状态加选再生单品。因为是整个面部注射的组合，采用三重麻醉和33G细针。</p>
+    <div><p class="eng">SEUMUL YEONGI</p><h2>演绎二十 组成</h2></div>
+    <p class="lead">TOXME 打造的四个字。微滴肉毒 · 水光针 · 三文鱼水光（PDRN）· 淡斑肤色护理，一天内一起完成，再按皮肤状态加选再生单品与V脸提升。因为是整个面部注射的组合，采用三重麻醉和33G细针。</p>
   </div>
   <div class="tiers">
-    <article class="tier">
-      <div class="tt"><span class="n">3</span></div>
-      <h3 data-i="t3">基础款 3项</h3>
-      <p class="for" data-i="t3f">第一次做 · 轻护理</p>
-      <details class="more ms" open><summary><span data-i="mo_t3">查看基础款 3项的内容</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier rec one">
+      <span class="tag">基础组成</span>
+      <h3>演绎二十</h3>
+      <p class="for">肤质 · 水润 · 弹力 · 肤色</p>
+      <details class="more ms" open data-keep><summary><span>查看组成</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">全脸微滴肉毒</span><small data-i="r_sts">含全脸除皱针</small></div></li>
-        <li><div data-i="r_aq">韩式水光针</div></li>
-        <li><div data-i="r_pd">三文鱼水光（PDRN）3cc</div></li>
+        <li><div><span>스 · 微滴肉毒</span><small>肤质</small></div></li>
+        <li><div><span>面部肉毒</span><small>微滴肉毒附加的特别活动</small></div></li>
+        <li><div><span>물 · 水光针</span><small>水润</small></div></li>
+        <li><div><span>연 · 三文鱼水光（PDRN）</span><small>弹力</small></div></li>
+        <li><div><span>기 · 淡斑肤色护理</span><small>肤色</small></div></li>
+        <li><div><span>术后护理</span></div></li>
       </ol>
       </div></details>
-      <div class="end"><p class="cx" data-i="t3c">干燥 · 暗沉 · 毛孔 · 肤质</p></div>
+      <div class="end"><p class="cx">四种，一次完成</p></div>
     </article>
-    <article class="tier rec">
-      <span class="tag" data-i="t4tag">招牌</span>
-      <div class="tt"><span class="n">4</span></div>
-      <h3 data-i="t4">人气款 4项</h3>
-      <p class="for" data-i="t4f">按皮肤困扰，再加选1种再生单品</p>
-      <details class="more ms" open data-keep><summary><span data-i="mo_t4">查看人气款 4项的内容</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier one">
+      <h3><span class="pl">+</span>再生单品 任选一种</h3>
+      <p class="for">按皮肤状态选择一种</p>
+      <details class="more ms" open><summary><span>查看再生单品</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">全脸微滴肉毒</span><small data-i="r_sts">含全脸除皱针</small></div></li>
-        <li><div data-i="r_aq">韩式水光针</div></li>
-        <li><div data-i="r_pd">三文鱼水光（PDRN）3cc</div></li>
-        <li><div><span data-i="r_b1">再生单品 任选1种</span>
-          <dl class="opt">
-            <div><dt data-i="og1">细纹再生 · 保湿</dt><dd data-i="og1v">丽珠兰 HB+ 2cc · 丽珠兰 Black 2cc · PN 再生针</dd></div>
-            <div><dt data-i="og2">松弛 · 紧致 · 皮肤薄</dt><dd data-i="og2v">RE2O 人源胶原水光 6cc · GOURI 液态PCL · CellREDM</dd></div>
-            <div><dt data-i="og3">毛孔 · 痘坑</dt><dd data-i="og3v">JUVELOOK</dd></div>
-          </dl></div></li>
+        <li><div>丽珠兰</div></li>
+        <li><div>人源胶原水光</div></li>
+        <li><div>GOURI</div></li>
+        <li><div>CellREDM</div></li>
       </ol>
       </div></details>
-      <div class="end"></div>
+      <div class="end"><p class="cx">当面开封</p></div>
     </article>
-    <article class="tier">
-      <div class="tt"><span class="n">5</span></div>
-      <h3 data-i="t5">尊享款 5项</h3>
-      <p class="for" data-i="t5f">再生 + 紧致 一次完成</p>
-      <details class="more ms" open><summary><span data-i="mo_t5">查看尊享款 5项的内容</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier one">
+      <h3><span class="pl">+</span>V脸提升</h3>
+      <p class="for">下颌线 · 面部轮廓</p>
+      <details class="more ms" open><summary><span>查看组成</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">全脸微滴肉毒</span><small data-i="r_sts">含全脸除皱针</small></div></li>
-        <li><div data-i="r_aq">韩式水光针</div></li>
-        <li><div data-i="r_pd">三文鱼水光（PDRN）3cc</div></li>
-        <li><div><span data-i="r_hb">丽珠兰 HB+ 2cc</span><small data-i="r_hbs">再生 · 保湿</small></div></li>
-        <li><div><span data-i="r_re">RE2O 人源胶原水光 6cc</span><small data-i="r_res">紧致 · 饱满</small></div></li>
+        <li><div>下颌线肉毒</div></li>
+        <li><div>轮廓针</div></li>
       </ol>
       </div></details>
-      <div class="end"><p class="cx" data-i="t5c">人气款（丽珠兰 HB+）再加 RE2O 的组合</p></div>
+      <div class="end"><p class="cx">加在演绎二十上的组合</p></div>
+    </article>
+    <article class="tier one">
+      <h3>SKIN COUTURE</h3>
+      <p class="for">重要的日子之前 · 颈线也是皮肤</p>
+      <details class="more ms" open><summary><span>查看组成</span><i class="fx"></i></summary><div class="mb">
+      <ol>
+        <li><div>面部 演绎二十 + 丽珠兰 HB+ 2cc</div></li>
+        <li><div>颈部 演绎二十 + 丽珠兰 HB+ 2cc</div></li>
+        <li><div>下颌线英式提升 · 下颌线深层轮廓</div></li>
+        <li><div>颈线 · 斜方肌肉毒</div></li>
+      </ol>
+      </div></details>
+      <div class="end"><p class="cx">含 Coretox 升级 400单位</p></div>
     </article>
   </div>
-  <p class="snote" data-i="s_note">套餐与单品价格请通过微信咨询。项目和用量以院长面诊为准。</p>
-  <div class="row" data-only="ko en">
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="t4btn">查看套餐价格</a>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq2">KakaoTalk 咨询</a>
-  </div>
+  <p class="snote">价格请看本页最上方与非医保诊疗费用说明。项目与用量由院长面诊后决定。</p>
   <div class="row" data-only="zh">
-    <button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx2">微信咨询套餐价格</button>
+    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx2">微信咨询</button>
+    <a class="tl" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">预约 演绎二十</a>
   </div>
 </div></section>
 

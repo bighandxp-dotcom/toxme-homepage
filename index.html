@@ -151,8 +151,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 <header class="hd"><div class="in">
   <a class="logo" href="#top" aria-label="TOXME CLINIC"><svg viewBox="0 0 3079 742" aria-hidden="true"><use href="#lg-w"/></svg></a>
   <nav class="nav" aria-label="주요 메뉴">
+    <a href="#sumul" data-i="n_set">스물연기</a>
     <a href="#signature" class="nx2" data-i="n_lip">이마 쿠튀르 · 볼륨입꼬리</a>
-    <a href="#set" data-i="n_set">스킨 세트</a>
     <a href="#concern" data-i="n_con">고민별 추천</a>
     <a href="#body" data-i="n_body">승무원주사</a>
     <a href="#program" data-i="n_prog">전체 시술</a>
@@ -171,8 +171,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
   <button type="button" class="btn fill" data-only="zh" data-copy="toxmeclinic" data-i="b_ask">위챗 상담</button>
 </div></header>
 <nav class="qnav" aria-label="바로 가기">
+  <a href="#sumul" data-i="n_set">스물연기</a>
   <a href="#signature" data-i="n_lip">이마 쿠튀르 · 볼륨입꼬리</a>
-  <a href="#set" data-i="n_set">스킨 세트</a>
   <a href="#concern" data-i="n_con">고민별 추천</a>
   <a href="#body" data-i="n_body">승무원주사</a>
   <a href="#program" data-i="n_prog">전체 시술</a>
@@ -182,6 +182,49 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 </nav>
 
 <main id="top">
+<style>
+/* 2026-12-18 스물연기: 원장 뜻대로 들어가자마자 보이는 맨 위 자리. 영상과 금액을 한 화면에 */
+.sumul{padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,72px);border-top:0;background:radial-gradient(80% 90% at 50% 0,rgba(197,160,89,.10),transparent 65%),var(--bg)}
+.sumul .sg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px clamp(28px,4vw,64px);align-items:center}
+.sumul .sv{position:relative;background:#000;border:1px solid var(--line)}
+.sumul .sv video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
+.sumul h2{font-family:var(--ks);font-weight:500;font-size:clamp(30px,3.4vw,44px);color:var(--champ);letter-spacing:.12em;margin:10px 0 4px}
+.sumul .one{color:var(--silver);font-size:15.5px;margin-bottom:18px}
+.sumul .pr li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.sumul .pr li:first-child{border-top:1px solid var(--line2)}
+.sumul .pr b{font-family:var(--ks);font-weight:500;font-size:17px;color:var(--ink)}
+.sumul .pr small{grid-column:1;color:var(--mute);font-size:13px}
+.sumul .pr .w{grid-row:1 / span 2;grid-column:2;text-align:right;white-space:nowrap}
+.sumul .pr s{display:block;color:var(--dim);font-size:13px;text-decoration-color:var(--gold2)}
+.sumul .pr em{font-style:normal;color:var(--gold2);font-size:12.5px;margin-right:6px}
+.sumul .pr .n{font-family:"Marcellus",serif;color:var(--gold);font-size:22px}
+.sumul .per{margin-top:14px;color:var(--mute);font-size:13px;line-height:1.7}
+.sumul .row{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+@media(max-width:820px){.sumul .sg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sumul" id="sumul"><div class="wrap sg">
+  <div class="sv"><video id="sumulfilm" muted playsinline controls preload="metadata" poster="sumul-poster.jpg" aria-label="스물연기 소개 영상"><source src="sumul.mp4" type="video/mp4"></video></div>
+  <div>
+    <p class="eng">SEUMUL YEONGI</p>
+    <h2 data-i="su_h">스물연기</h2>
+    <p class="one" data-i="su_one">결 · 수분 · 탄력 · 톤을 한 번에. 대표원장이 1:1로 직접 시술합니다.</p>
+    <ul class="pr">
+      <li><b data-i="su_p1">스물연기</b><small data-i="su_p1s">스킨톡스 · 물광주사 · 연어주사 · 기미 톤 케어</small><span class="w"><s>592,900원</s><em>49%</em><span class="n">297,000</span>원</span></li>
+      <li><b data-i="su_p2">+ 스킨부스터 선택</b><small data-i="su_p2s">리쥬란 · 리투오 · 고우리 · 셀르디엠 중 하나, 셀르디엠 기준</small><span class="w"><s>583,000원</s><em>49%</em><span class="n">+297,000</span>원</span></li>
+      <li><b data-i="su_p3">+ V라인 리프팅</b><small data-i="su_p3s">턱라인 보톡스 · 윤곽주사</small><span class="w"><s>220,000원</s><em>45%</em><span class="n">+121,000</span>원</span></li>
+      <li><b data-i="su_p4">스킨 쿠튀르</b><small data-i="su_p4s">얼굴과 목선까지, 코어톡스 업그레이드 400유닛 포함</small><span class="w"><s>2,451,900원</s><em>46%</em><span class="n">1,320,000</span>원</span></li>
+    </ul>
+    <p class="per" data-i="su_per">할인 기간: [기간 확인 중] · 부가세 포함 금액 · 시술과 용량은 대표원장 상담 후 결정합니다.</p>
+    <div class="row" data-only="ko en">
+      <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="su_book">스물연기 예약</a>
+      <a class="tl" href="fees.html" data-i="su_fees">전체 진료비용 보기</a>
+    </div>
+    <div class="row" data-only="zh">
+      <button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx2">위챗 상담</button>
+      <a class="tl" href="fees.html" data-i="su_fees">전체 진료비용 보기</a>
+    </div>
+  </div>
+</div></section>
 
 <style>
 /* 첫 화면 영상: 검은 수면 위의 골드 빛. 빛은 영상의 위쪽 1/4에 있고 그 아래는 검정이라 글자는 어두운 곳에 놓인다.
@@ -649,69 +692,75 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 .tier .more>summary{margin-top:0;min-height:52px}
 }
 </style>
+<style>#set .tiers{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:980px){#set .tiers{grid-template-columns:minmax(0,1fr)}}.tier.one>h3{margin-left:0}.tier.one>.for{margin-left:0}.tier h3 .pl{font-family:"Marcellus",serif;color:var(--gold);margin-right:8px}</style>
 <section class="band sets" id="set"><div class="wrap">
   <div class="head">
-    <div><p class="eng">SKIN SET</p><h2 data-i="s_h">스킨 세트</h2></div>
-    <p class="lead" data-i="s_lead">스킨톡스 · 물광주사 · 연어주사(PDRN)를 하루에 함께 받는 구성입니다. 내원 부담을 줄이고, 스킨부스터를 더해 피부 상태에 맞춥니다. 얼굴 전체에 주사하는 구성이라 3단계 마취와 33G 가는 바늘로 합니다.</p>
+    <div><p class="eng">SEUMUL YEONGI</p><h2 data-i="s_h">스물연기 구성</h2></div>
+    <p class="lead" data-i="s_lead">톡스미가 만든 네 글자. 스킨톡스 · 물광주사 · 연어주사 · 기미 톤 케어를 하루에 함께 받는 구성입니다. 피부 상태에 맞춰 스킨부스터와 V라인 리프팅을 더합니다. 얼굴 전체에 주사하는 구성이라 3단계 마취와 33G 가는 바늘로 합니다.</p>
   </div>
   <div class="tiers">
-    <article class="tier">
-      <div class="tt"><span class="n">3</span></div>
-      <h3 data-i="t3">스킨 3종 세트</h3>
-      <p class="for" data-i="t3f">처음 받는 분 · 가볍게 관리</p>
-      <details class="more ms" open><summary><span data-i="mo_t3">3종 구성 보기</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier rec one">
+      <span class="tag" data-i="t4tag">기본 구성</span>
+      <h3 data-i="t3">스물연기</h3>
+      <p class="for" data-i="t3f">결 · 수분 · 탄력 · 톤</p>
+      <details class="more ms" open data-keep><summary><span data-i="mo_t3">스물연기 구성 보기</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">페이스 스킨톡스</span><small data-i="r_sts">얼굴 주름 보톡스 전체 포함</small></div></li>
-        <li><div data-i="r_aq">물광주사</div></li>
-        <li><div data-i="r_pd">연어주사 (PDRN) 3cc</div></li>
+        <li><div><span data-i="r_st">스 · 스킨톡스</span><small data-i="r_sts">결</small></div></li>
+        <li><div><span data-i="r_bo">얼굴 보톡스</span><small data-i="r_bos">스킨톡스에 더하는 특별 이벤트</small></div></li>
+        <li><div><span data-i="r_aq">물 · 물광주사</span><small data-i="r_aqs">수분</small></div></li>
+        <li><div><span data-i="r_pd">연 · 연어주사 (PDRN)</span><small data-i="r_pds">탄력</small></div></li>
+        <li><div><span data-i="r_tn">기 · 기미 톤 케어</span><small data-i="r_tns">톤</small></div></li>
+        <li><div><span data-i="r_af">애프터케어</span></div></li>
       </ol>
       </div></details>
-      <div class="end"><p class="cx" data-i="t3c">건조 · 푸석함 · 모공 · 피부결</p></div>
+      <div class="end"><p class="cx" data-i="t3c">네 가지를, 한 번에</p></div>
     </article>
-    <article class="tier rec">
-      <span class="tag" data-i="t4tag">대표 구성</span>
-      <div class="tt"><span class="n">4</span></div>
-      <h3 data-i="t4">스킨 4종 세트</h3>
-      <p class="for" data-i="t4f">피부 고민에 맞춰 스킨부스터 1종을 더합니다</p>
-      <details class="more ms" open data-keep><summary><span data-i="mo_t4">4종 구성 보기</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier one">
+      <h3 data-i="t4"><span class="pl">+</span>스킨부스터 선택</h3>
+      <p class="for" data-i="t4f">피부 상태에 맞춰 하나를 고릅니다</p>
+      <details class="more ms" open><summary><span data-i="mo_t4">스킨부스터 보기</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">페이스 스킨톡스</span><small data-i="r_sts">얼굴 주름 보톡스 전체 포함</small></div></li>
-        <li><div data-i="r_aq">물광주사</div></li>
-        <li><div data-i="r_pd">연어주사 (PDRN) 3cc</div></li>
-        <li><div><span data-i="r_b1">스킨부스터 1종 선택</span>
-          <dl class="opt">
-            <div><dt data-i="og1">잔주름 · 재생 · 보습</dt><dd data-i="og1v">리쥬란 HB+ 2cc · 리쥬란 블랙 2cc · PN 재생부스터</dd></div>
-            <div><dt data-i="og2">처짐 · 탄력 · 얇은 피부</dt><dd data-i="og2v">리투오 6cc · 고우리 · 셀르디엠</dd></div>
-            <div><dt data-i="og3">모공 · 여드름 흉터</dt><dd data-i="og3v">쥬베룩</dd></div>
-          </dl></div></li>
+        <li><div data-i="r_b1">리쥬란</div></li>
+        <li><div data-i="r_b2">리투오</div></li>
+        <li><div data-i="r_b3">고우리</div></li>
+        <li><div data-i="r_b4">셀르디엠</div></li>
       </ol>
       </div></details>
-      <div class="end"></div>
+      <div class="end"><p class="cx" data-i="t4c">눈앞에서 개봉합니다</p></div>
     </article>
-    <article class="tier">
-      <div class="tt"><span class="n">5</span></div>
-      <h3 data-i="t5">스킨 5종 세트</h3>
-      <p class="for" data-i="t5f">재생과 탄력을 한 번에</p>
-      <details class="more ms" open><summary><span data-i="mo_t5">5종 구성 보기</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier one">
+      <h3 data-i="t5"><span class="pl">+</span>V라인 리프팅</h3>
+      <p class="for" data-i="t5f">턱선 · 얼굴 윤곽</p>
+      <details class="more ms" open><summary><span data-i="mo_t5">V라인 리프팅 구성 보기</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">페이스 스킨톡스</span><small data-i="r_sts">얼굴 주름 보톡스 전체 포함</small></div></li>
-        <li><div data-i="r_aq">물광주사</div></li>
-        <li><div data-i="r_pd">연어주사 (PDRN) 3cc</div></li>
-        <li><div><span data-i="r_hb">리쥬란 HB+ 2cc</span><small data-i="r_hbs">재생 · 보습</small></div></li>
-        <li><div><span data-i="r_re">리투오 6cc</span><small data-i="r_res">탄력 · 볼륨</small></div></li>
+        <li><div data-i="r_jl">턱라인 보톡스</div></li>
+        <li><div data-i="r_co">윤곽주사</div></li>
       </ol>
       </div></details>
-      <div class="end"><p class="cx" data-i="t5c">4종(리쥬란 HB+)에 리투오를 더한 구성</p></div>
+      <div class="end"><p class="cx" data-i="t5c">스물연기에 더하는 구성입니다</p></div>
+    </article>
+    <article class="tier one">
+      <h3 data-i="t6">스킨 쿠튀르</h3>
+      <p class="for" data-i="t6f">중요한 날을 앞두고 · 목선까지가 피부입니다</p>
+      <details class="more ms" open><summary><span data-i="mo_t6">스킨 쿠튀르 구성 보기</span><i class="fx"></i></summary><div class="mb">
+      <ol>
+        <li><div data-i="r_c1">얼굴 스물연기 + 리쥬란 HB+ 2cc</div></li>
+        <li><div data-i="r_c2">목 스물연기 + 리쥬란 HB+ 2cc</div></li>
+        <li><div data-i="r_c3">턱라인 브리티쉬 리프팅 · 턱라인 심부볼 윤곽</div></li>
+        <li><div data-i="r_c4">목선 · 승모근 보톡스</div></li>
+      </ol>
+      </div></details>
+      <div class="end"><p class="cx" data-i="t6c">코어톡스 업그레이드 400유닛 포함</p></div>
     </article>
   </div>
-  <p class="snote" data-i="s_note">세트와 단품 금액은 네이버 예약에서 확인하실 수 있습니다. 시술과 용량은 대표원장 상담 후 결정합니다.</p>
+  <p class="snote" data-i="s_note">금액은 이 화면 맨 위 스물연기 안내와 비급여 진료비용 안내에서 확인하실 수 있습니다. 시술과 용량은 대표원장 상담 후 결정합니다.</p>
   <div class="row" data-only="ko en">
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="t4btn">스킨 세트 예약</a>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq2">어떤 세트가 맞을지 카카오톡으로 문의하기</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="t4btn">스물연기 예약</a>
+    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq2">어떤 구성이 맞을지 카카오톡으로 문의하기</a>
   </div>
   <div class="row" data-only="zh">
-    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx2">위챗으로 세트 문의</button>
-    <a class="tl" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="t4btn">스킨 세트 예약</a>
+    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx2">위챗으로 문의</button>
+    <a class="tl" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="t4btn">스물연기 예약</a>
   </div>
 </div></section>
 

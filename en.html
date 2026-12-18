@@ -148,8 +148,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 <header class="hd"><div class="in">
   <a class="logo" href="#top" aria-label="TOXME CLINIC"><svg viewBox="0 0 3079 742" aria-hidden="true"><use href="#lg-w"/></svg></a>
   <nav class="nav" aria-label="Main menu">
+    <a href="#sumul" data-i="n_set">Seumul Yeongi</a>
     <a href="#signature" class="nx2" data-i="n_lip">Forehead Couture & lips</a>
-    <a href="#set" data-i="n_set">Skin sets</a>
     <a href="#concern" data-i="n_con">By concern</a>
     <a href="#body" data-i="n_body">Body</a>
     <a href="#program" data-i="n_prog">Treatments</a>
@@ -168,8 +168,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
   <button type="button" class="btn fill" data-only="zh" data-copy="toxmeclinic" data-i="b_ask">Inquire</button>
 </div></header>
 <nav class="qnav" aria-label="Quick links">
+  <a href="#sumul" data-i="n_set">Seumul Yeongi</a>
   <a href="#signature" data-i="n_lip">Forehead Couture & lips</a>
-  <a href="#set" data-i="n_set">Skin sets</a>
   <a href="#concern" data-i="n_con">By concern</a>
   <a href="#body" data-i="n_body">Body</a>
   <a href="#program" data-i="n_prog">Treatments</a>
@@ -179,6 +179,45 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 </nav>
 
 <main id="top">
+<style>
+/* 2026-12-18 스물연기: 원장 뜻대로 들어가자마자 보이는 맨 위 자리. 영상과 금액을 한 화면에 */
+.sumul{padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,72px);border-top:0;background:radial-gradient(80% 90% at 50% 0,rgba(197,160,89,.10),transparent 65%),var(--bg)}
+.sumul .sg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px clamp(28px,4vw,64px);align-items:center}
+.sumul .sv{position:relative;background:#000;border:1px solid var(--line)}
+.sumul .sv video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
+.sumul h2{font-family:var(--ks);font-weight:500;font-size:clamp(30px,3.4vw,44px);color:var(--champ);letter-spacing:.12em;margin:10px 0 4px}
+.sumul .one{color:var(--silver);font-size:15.5px;margin-bottom:18px}
+.sumul .pr li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.sumul .pr li:first-child{border-top:1px solid var(--line2)}
+.sumul .pr b{font-family:var(--ks);font-weight:500;font-size:17px;color:var(--ink)}
+.sumul .pr small{grid-column:1;color:var(--mute);font-size:13px}
+.sumul .pr .w{grid-row:1 / span 2;grid-column:2;text-align:right;white-space:nowrap}
+.sumul .pr s{display:block;color:var(--dim);font-size:13px;text-decoration-color:var(--gold2)}
+.sumul .pr em{font-style:normal;color:var(--gold2);font-size:12.5px;margin-right:6px}
+.sumul .pr .n{font-family:"Marcellus",serif;color:var(--gold);font-size:22px}
+.sumul .per{margin-top:14px;color:var(--mute);font-size:13px;line-height:1.7}
+.sumul .row{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+@media(max-width:820px){.sumul .sg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sumul" id="sumul"><div class="wrap sg">
+  <div class="sv"><video id="sumulfilm" muted playsinline controls preload="metadata" poster="sumul-poster.jpg" aria-label="Seumul Yeongi introduction video"><source src="sumul.mp4" type="video/mp4"></video></div>
+  <div>
+    <p class="eng">SEUMUL YEONGI</p>
+    <h2>Seumul Yeongi</h2>
+    <p class="one">Texture · hydration · firmness · tone, in one visit. Treated one-to-one by the head doctor.</p>
+    <ul class="pr">
+      <li><b>Seumul Yeongi</b><small>Skin toxin · water-glow · salmon PDRN · melasma tone care</small><span class="w"><s>592,900</s><em>49%</em><span class="n">297,000</span></span></li>
+      <li><b>+ Skin booster of choice</b><small>One of Rejuran · Re2O · GOURI · CellREDM, priced on CellREDM</small><span class="w"><s>583,000</s><em>49%</em><span class="n">+297,000</span></span></li>
+      <li><b>+ V-line lifting</b><small>Jawline toxin · contour injection</small><span class="w"><s>220,000</s><em>45%</em><span class="n">+121,000</span></span></li>
+      <li><b>Skin Couture</b><small>Face and neckline, with a Coretox upgrade of 400 units</small><span class="w"><s>2,451,900</s><em>46%</em><span class="n">1,320,000</span></span></li>
+    </ul>
+    <p class="per">Offer period: [to be confirmed] · VAT included · Treatment and dosage are decided after consultation with the head doctor.</p>
+    <div class="row" data-only="ko en">
+      <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">Book Seumul Yeongi</a>
+      <a class="tl" href="fees.html">See all fees</a>
+    </div>
+  </div>
+</div></section>
 
 <style>
 /* 첫 화면 영상: 검은 수면 위의 골드 빛. 빛은 영상의 위쪽 1/4에 있고 그 아래는 검정이라 글자는 어두운 곳에 놓인다.
@@ -646,69 +685,71 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 .tier .more>summary{margin-top:0;min-height:52px}
 }
 </style>
+<style>#set .tiers{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:980px){#set .tiers{grid-template-columns:minmax(0,1fr)}}.tier.one>h3{margin-left:0}.tier.one>.for{margin-left:0}.tier h3 .pl{font-family:"Marcellus",serif;color:var(--gold);margin-right:8px}</style>
 <section class="band sets" id="set"><div class="wrap">
   <div class="head">
-    <div><p class="eng">SKIN SET</p><h2 data-i="s_h">Skin sets</h2></div>
-    <p class="lead" data-i="s_lead">Skin toxin, a water-glow injection and salmon PDRN in a single visit, so there are fewer trips to the clinic. Add a skin booster to suit your skin. Because these cover the whole face, they are given with three-step anesthesia and a fine 33-gauge needle.</p>
+    <div><p class="eng">SEUMUL YEONGI</p><h2>What is in Seumul Yeongi</h2></div>
+    <p class="lead">Four letters, made by TOXME. Skin toxin, water-glow, salmon PDRN and melasma tone care in a single visit. Add a skin booster and V-line lifting to suit your skin. As these cover the whole face, they are given with three-step anesthesia and a fine 33-gauge needle.</p>
   </div>
   <div class="tiers">
-    <article class="tier">
-      <div class="tt"><span class="n">3</span></div>
-      <h3 data-i="t3">Set of 3</h3>
-      <p class="for" data-i="t3f">For a first visit · light upkeep</p>
-      <details class="more ms" open><summary><span data-i="mo_t3">What the Set of 3 includes</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier rec one">
+      <span class="tag">Base</span>
+      <h3>Seumul Yeongi</h3>
+      <p class="for">Texture · hydration · firmness · tone</p>
+      <details class="more ms" open data-keep><summary><span>See what is included</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">Full-face skin toxin</span><small data-i="r_sts">includes full-face wrinkle toxin</small></div></li>
-        <li><div data-i="r_aq">Water-glow injection</div></li>
-        <li><div data-i="r_pd">Salmon PDRN 3cc</div></li>
+        <li><div><span>Seu · Skin toxin</span><small>Texture</small></div></li>
+        <li><div><span>Face toxin</span><small>A special offer added to the skin toxin</small></div></li>
+        <li><div><span>Mul · Water-glow injection</span><small>Hydration</small></div></li>
+        <li><div><span>Yeon · Salmon PDRN</span><small>Firmness</small></div></li>
+        <li><div><span>Gi · Melasma tone care</span><small>Tone</small></div></li>
+        <li><div><span>Aftercare</span></div></li>
       </ol>
       </div></details>
-      <div class="end"><p class="cx" data-i="t3c">Dryness · dullness · pores · texture</p></div>
+      <div class="end"><p class="cx">Four things, at once</p></div>
     </article>
-    <article class="tier rec">
-      <span class="tag" data-i="t4tag">Flagship</span>
-      <div class="tt"><span class="n">4</span></div>
-      <h3 data-i="t4">Set of 4</h3>
-      <p class="for" data-i="t4f">One skin booster added to suit your concern</p>
-      <details class="more ms" open data-keep><summary><span data-i="mo_t4">What the Set of 4 includes</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier one">
+      <h3><span class="pl">+</span>Skin booster of choice</h3>
+      <p class="for">Choose one to suit your skin</p>
+      <details class="more ms" open><summary><span>See boosters</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">Full-face skin toxin</span><small data-i="r_sts">includes full-face wrinkle toxin</small></div></li>
-        <li><div data-i="r_aq">Water-glow injection</div></li>
-        <li><div data-i="r_pd">Salmon PDRN 3cc</div></li>
-        <li><div><span data-i="r_b1">One skin booster of your choice</span>
-          <dl class="opt">
-            <div><dt data-i="og1">Fine lines · renewal · hydration</dt><dd data-i="og1v">Rejuran HB+ 2cc · Rejuran Black 2cc · PN booster</dd></div>
-            <div><dt data-i="og2">Sagging · firmness · thin skin</dt><dd data-i="og2v">Re2O 6cc · GOURI · CellREDM</dd></div>
-            <div><dt data-i="og3">Pores · acne scars</dt><dd data-i="og3v">Juvelook</dd></div>
-          </dl></div></li>
+        <li><div>Rejuran</div></li>
+        <li><div>Re2O</div></li>
+        <li><div>GOURI</div></li>
+        <li><div>CellREDM</div></li>
       </ol>
       </div></details>
-      <div class="end"></div>
+      <div class="end"><p class="cx">Opened in front of you</p></div>
     </article>
-    <article class="tier">
-      <div class="tt"><span class="n">5</span></div>
-      <h3 data-i="t5">Set of 5</h3>
-      <p class="for" data-i="t5f">Renewal and firmness in one visit</p>
-      <details class="more ms" open><summary><span data-i="mo_t5">What the Set of 5 includes</span><i class="fx"></i></summary><div class="mb">
+    <article class="tier one">
+      <h3><span class="pl">+</span>V-line lifting</h3>
+      <p class="for">Jawline · facial contour</p>
+      <details class="more ms" open><summary><span>See what is included</span><i class="fx"></i></summary><div class="mb">
       <ol>
-        <li><div><span data-i="r_st">Full-face skin toxin</span><small data-i="r_sts">includes full-face wrinkle toxin</small></div></li>
-        <li><div data-i="r_aq">Water-glow injection</div></li>
-        <li><div data-i="r_pd">Salmon PDRN 3cc</div></li>
-        <li><div><span data-i="r_hb">Rejuran HB+ 2cc</span><small data-i="r_hbs">renewal · hydration</small></div></li>
-        <li><div><span data-i="r_re">Re2O 6cc</span><small data-i="r_res">firmness · volume</small></div></li>
+        <li><div>Jawline toxin</div></li>
+        <li><div>Contour injection</div></li>
       </ol>
       </div></details>
-      <div class="end"><p class="cx" data-i="t5c">The Set of 4 with Rejuran HB+, plus Re2O</p></div>
+      <div class="end"><p class="cx">Added to Seumul Yeongi</p></div>
+    </article>
+    <article class="tier one">
+      <h3>Skin Couture</h3>
+      <p class="for">Before an important day · the neckline is skin too</p>
+      <details class="more ms" open><summary><span>See what is included</span><i class="fx"></i></summary><div class="mb">
+      <ol>
+        <li><div>Face Seumul Yeongi + Rejuran HB+ 2cc</div></li>
+        <li><div>Neck Seumul Yeongi + Rejuran HB+ 2cc</div></li>
+        <li><div>Jawline British lifting · jawline deep-cheek contour</div></li>
+        <li><div>Neckline · trapezius toxin</div></li>
+      </ol>
+      </div></details>
+      <div class="end"><p class="cx">Includes a Coretox upgrade of 400 units</p></div>
     </article>
   </div>
-  <p class="snote" data-i="s_note">Set and single-treatment prices are on our Naver booking page. Treatments and dosage are decided after consultation with the head doctor.</p>
+  <p class="snote">Prices are at the top of this page and in the non-covered fees list. Treatment and dosage are decided after consultation with the head doctor.</p>
   <div class="row" data-only="ko en">
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="t4btn">Book a skin set</a>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq2">Not sure which set? Ask on KakaoTalk</a>
-  </div>
-  <div class="row" data-only="zh">
-    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx2">Ask about sets on WeChat</button>
-    <a class="tl" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="t4btn">Book a skin set</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">Book Seumul Yeongi</a>
+    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">Ask on KakaoTalk which option suits you</a>
   </div>
 </div></section>
 
