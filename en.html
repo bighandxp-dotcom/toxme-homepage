@@ -1407,5 +1407,16 @@ function op(){var h=location.hash.slice(1);if(!h)return;var t=document.getElemen
 addEventListener('hashchange',op);op();
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0)},true)})();
 </script>
+<script>
+/* 2026-12-19: 카카오 메뉴 등에서 #signature · #sumul 같은 구역 주소로 들어오면, 위쪽 영상·사진이 늦게 불러와져 자리가 밀려도
+   그 구역 제목이 위 메뉴줄 바로 아래에 오도록 몇 번 다시 맞춘다. 사용자가 화면을 만지거나 굴리면 바로 멈춘다 */
+(function(){var h=location.hash.slice(1);if(!h||/^(ko|zh|en|tw|ja|fees|wechat)$/.test(h))return;var t=document.getElementById(h);if(!t||t.tagName!=='SECTION')return;
+try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(_){}
+var stop=false,end=function(){stop=true};['touchstart','wheel','keydown','mousedown'].forEach(function(e){addEventListener(e,end,{passive:true,once:true})});
+function go(){if(stop)return;var hd=document.querySelector('.hd'),q=document.querySelector('.qnav'),off=(hd?hd.getBoundingClientRect().height:0);
+if(q&&getComputedStyle(q).position==='sticky')off+=q.getBoundingClientRect().height;
+var y=t.getBoundingClientRect().top+pageYOffset-off;if(Math.abs(pageYOffset-y)>2)scrollTo(0,y)}
+go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventListener('load',function(){go();setTimeout(go,400)})})();
+</script>
 </body>
 </html>
