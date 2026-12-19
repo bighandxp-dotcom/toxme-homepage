@@ -255,10 +255,12 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
     <div class="row" data-only="ko en">
       <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="su_book">스물연기 예약</a>
       <a class="tl" href="fees.html" data-i="su_fees">전체 진료비용 보기</a>
+      <button type="button" class="shr" data-share="sumul" aria-label="공유하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8.2 7.3 12 3.5l3.8 3.8"/><path d="M8 10.5H5.5v10h13v-10H16"/></svg></button>
     </div>
     <div class="row" data-only="zh">
       <button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx2">위챗 상담</button>
       <a class="tl" href="fees.html" data-i="su_fees">전체 진료비용 보기</a>
+      <button type="button" class="shr" data-share="sumul" aria-label="공유하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8.2 7.3 12 3.5l3.8 3.8"/><path d="M8 10.5H5.5v10h13v-10H16"/></svg></button>
     </div>
   </div>
 </div></section>
@@ -444,10 +446,12 @@ el.forEach(function(e){e.textContent=t})})();
   <div class="row" data-only="ko en">
     <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sg_bk">이마 쿠튀르 · 볼륨입꼬리 예약</a>
     <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq">카카오톡으로 문의하기</a>
+    <button type="button" class="shr" data-share="signature" aria-label="공유하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8.2 7.3 12 3.5l3.8 3.8"/><path d="M8 10.5H5.5v10h13v-10H16"/></svg></button>
   </div>
   <div class="row" data-only="zh">
     <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx">위챗 상담</button>
     <a class="tl" href="fees.html#zh" data-i="b_price">가격표 보기</a>
+    <button type="button" class="shr" data-share="signature" aria-label="공유하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8.2 7.3 12 3.5l3.8 3.8"/><path d="M8 10.5H5.5v10h13v-10H16"/></svg></button>
   </div>
 </div></section>
 
@@ -1202,9 +1206,10 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 html.fee-on{overflow:hidden}
 #rv{margin-top:18px;border:1px solid var(--line2);background:none;color:var(--mute);font-size:12.5px;padding:7px 14px;cursor:pointer}
 #rv[aria-pressed=true]{border-color:var(--gold);color:var(--champ)}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:1.25fr 1fr 1fr;gap:1px;background:var(--line2);border-top:1px solid var(--brass)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:1.25fr 1fr 1fr 54px;gap:1px;background:var(--line2);border-top:1px solid var(--brass)}
 .bar>*{min-height:56px;background:#0a0908;color:var(--ink);font-size:14.5px;display:flex;align-items:center;justify-content:center;border:0;cursor:pointer;padding:4px 6px;text-align:center;line-height:1.3}
 .bar .p{color:var(--gold);font-weight:500}
+.shr{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;flex:none;padding:0;border:1px solid var(--line2);background:none;color:var(--gold);cursor:pointer;transition:border-color .25s,color .25s}.shr:hover,.shr:focus-visible{border-color:var(--gold);color:var(--champ)}.shr svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.bar .shr{width:auto;height:auto;border:0;background:#0a0908}.bar .shr svg{width:20px;height:20px}
 .toast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,16px);opacity:0;pointer-events:none;background:#17140e;border:1px solid var(--brass);color:var(--ink);padding:12px 20px;font-size:14px;line-height:1.5;transition:opacity .3s,transform .3s;z-index:60;width:max-content;max-width:calc(100vw - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media(max-width:720px){.bar{display:grid}body{padding-bottom:57px}}
@@ -1224,16 +1229,19 @@ html.fee-on{overflow:hidden}
   <a class="p" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">네이버 예약</a>
   <a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">카카오톡</a>
   <a href="#visit">오시는 길</a>
+  <button type="button" class="shr" data-share="top" aria-label="공유하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8.2 7.3 12 3.5l3.8 3.8"/><path d="M8 10.5H5.5v10h13v-10H16"/></svg></button>
 </nav>
 <nav class="bar" data-only="zh" aria-label="预约">
   <button type="button" class="p" data-copy="toxmeclinic" data-i="bbz1">위챗 상담</button>
   <a href="fees.html#zh" data-i="bbz2">가격표</a>
   <a href="#visit" data-i="bbz3">오시는 길</a>
+  <button type="button" class="shr" data-share="top" aria-label="공유하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8.2 7.3 12 3.5l3.8 3.8"/><path d="M8 10.5H5.5v10h13v-10H16"/></svg></button>
 </nav>
 <nav class="bar" data-only="en" aria-label="Booking">
   <a class="p" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">Book</a>
   <a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">KakaoTalk</a>
   <a href="#visit">Location</a>
+  <button type="button" class="shr" data-share="top" aria-label="공유하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8.2 7.3 12 3.5l3.8 3.8"/><path d="M8 10.5H5.5v10h13v-10H16"/></svg></button>
 </nav>
 <style>
 .wx{border:1px solid var(--brass);background:var(--lac);color:var(--ink);padding:0;width:min(780px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto}
@@ -1301,6 +1309,10 @@ const save=l=>{try{localStorage.setItem('toxme-lang',l)}catch(_){}};
 $$('.lang a[href]').forEach(a=>a.addEventListener('click',()=>save(a.dataset.l)));
 const MSG={ok:{ko:'위챗 아이디 toxmeclinic 을 복사했습니다. 위챗에서 친구 추가해 주세요.',zh:'已复制微信号 toxmeclinic，请在微信中添加好友。',en:'WeChat ID toxmeclinic copied. Add us in WeChat.'},no:{ko:'복사하지 못했습니다. 위챗 아이디는 toxmeclinic 입니다.',zh:'复制失败。微信号：toxmeclinic',en:'Could not copy. Our WeChat ID is toxmeclinic.'}};
 const say=m=>{if(wx&&wx.open){wxst.textContent=m;return}toast.textContent=m;toast.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove('on'),3400)};
+/* 2026-12-19 공유 화살표: 휴대폰 공유 창(카톡·문자 등)을 띄우고, 안 되는 브라우저에서는 주소를 복사한다. 공유로 들어온 방문은 ?from=share 로 센다 */
+{const SH={ko:['공유하기','주소를 복사했습니다','주소를 복사하지 못했습니다'],en:['Share','Link copied','Could not copy the link'],zh:['分享','链接已复制','无法复制链接']},sh=SH[lang]||SH.ko,pg=lang==='ko'?'':lang+'.html';
+document.querySelectorAll('.shr').forEach(b=>{b.setAttribute('aria-label',sh[0]);b.title=sh[0];b.addEventListener('click',async()=>{const k=b.dataset.share,url='https://toxme.co.kr/'+pg+'?from=share&c='+k+(k==='top'?'':'#'+k),sec=k==='top'?null:document.getElementById(k),hh=sec&&sec.querySelector('h2'),t=(hh?hh.textContent.trim()+' · ':'')+(lang==='zh'?'托斯美诊所 TOXME CLINIC':lang==='en'?'TOXME CLINIC':'톡스미의원 TOXME CLINIC');
+if(navigator.share){try{await navigator.share({title:t,url:url})}catch(_){}return}let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch(_){}say(sh[ok?1:2])})})}
 /* 위챗 상담 창: 위챗 버튼을 누르면 아이디를 복사하면서 QR · 아이디 · 보낼 내용 양식을 보여 준다.
    위챗 안에서 열렸으면(MicroMessenger) QR 코드를 길게 누르라고 안내한다. 창이 열려 있을 때의 알림은 창 안에 쓴다. */
 if(/MicroMessenger/i.test(navigator.userAgent))root.classList.add('in-wx');
@@ -1398,7 +1410,7 @@ var lg=document.documentElement.getAttribute('data-lang');if(lg!=='zh'&&lg!=='en
 if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('total')}
 if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
 /* 어디서 왔는지: 주소의 ?from= 이름표(유튜브·인스타 등)나, 없으면 들어오기 전 사이트로 나눠 기기마다 하루 한 번 센다. 네이버 예약 버튼 누름도 출처별로 센다 */
-var S=['yt','ig','th','fb','gmap','kakao','wechat','xhs','clip','blog','line','cafe'],qm=location.search.match(/[?&]from=([a-z]+)/),q=qm?qm[1]:'',src=S.indexOf(q)>=0?q:'';
+var S=['share','yt','ig','th','fb','gmap','kakao','wechat','xhs','clip','blog','line','cafe'],qm=location.search.match(/[?&]from=([a-z]+)/),q=qm?qm[1]:'',src=S.indexOf(q)>=0?q:'';
 if(!src){var rf='';try{rf=document.referrer?new URL(document.referrer).hostname:''}catch(_){rf=''}
 if(rf&&rf.indexOf('toxme.co.kr')<0){src=/youtube|youtu\.be/.test(rf)?'yt':/instagram/.test(rf)?'ig':/threads/.test(rf)?'th':/facebook|fb\.com/.test(rf)?'fb':/google/.test(rf)?'google':/naver/.test(rf)?'naver':/kakao|daum/.test(rf)?'kakao':/xiaohongshu|xhslink/.test(rf)?'xhs':/weixin|qq\.com/.test(rf)?'wechat':/bing/.test(rf)?'bing':'etc'}}
 if(src){L.setItem('tx_src',src);if(L.getItem('tx_sd_'+src)!==day){L.setItem('tx_sd_'+src,day);hit('s-'+wk+'-'+src)}var cm=location.search.match(/[?&]c=([a-z0-9]{1,12})/);if(q&&cm){var ck=src+'-'+cm[1];L.setItem('tx_src',ck);if(L.getItem('tx_cd_'+ck)!==day){L.setItem('tx_cd_'+ck,day);hit('c-'+wk+'-'+ck)}}}
