@@ -207,6 +207,25 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 .sumul .sp .pr li:first-child{border-top:0}
 @media(max-width:820px){.sumul .sg{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+/* 2026-12-19 금액 한 줄: 시술마다 대표 금액 하나만 조용히 */
+.pz{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-top:14px;color:var(--silver)}
+.pz b{font-family:"Marcellus",serif;font-weight:400;font-size:22px;color:var(--gold);letter-spacing:.02em}
+.pz small{flex-basis:100%;color:var(--mute);font-size:13px}
+.pz .u{font-size:14px;color:var(--champ)}
+.sumul .pv li{border-top:1px solid var(--line2)!important}
+.sumul .pv s{font-size:20px;color:var(--champ)}
+.sumul .pv .n{font-size:24px}
+.stx{padding-block:clamp(36px,5vw,64px);background:var(--bg)}
+.stx .sx{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px clamp(28px,4vw,64px);align-items:end}
+.stx h2{font-family:var(--ks);font-weight:500;font-size:clamp(24px,2.8vw,34px);color:var(--ink);margin:8px 0 10px}
+.stx .one{color:var(--silver);font-size:16px}
+.stx .one b{color:var(--gold);font-weight:400}
+.stx .row{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+@media(max-width:820px){.stx .sx{grid-template-columns:minmax(0,1fr)}}
+.more.pf>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:56px;margin-top:26px;padding:12px 0;border-block:1px solid var(--line2);cursor:pointer;list-style:none;color:var(--champ);font-size:15px;letter-spacing:.02em;line-height:1.5}
+.more.pf>summary::-webkit-details-marker{display:none}
+</style>
 <section class="band sumul" id="sumul"><div class="wrap sg">
   <div class="sv"><video id="sumulfilm" class="pvid" muted loop playsinline controls preload="metadata" poster="sumul-poster.jpg" width="1920" height="1080" disablepictureinpicture disableremoteplayback aria-label="Seumul Yeongi film"><source src="sumul-m.mp4" media="(max-width:820px)" type="video/mp4"><source src="sumul.mp4" type="video/mp4"></video></div>
   <div>
@@ -214,14 +233,16 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
     <h2>Seumul Yeongi</h2>
     <p class="one">Texture · hydration · firmness · tone, in one visit. Treated one-to-one by the head doctor.</p>
     <p class="four" data-i="su_four"><span><b>스</b>Skin toxin</span><span><b>물</b>Water-glow</span><span><b>연</b>Salmon PDRN</span><span><b>기</b>Melasma tone care</span></p>
-    <details class="sp"><summary data-i="su_more">See prices</summary>
-    <ul class="pr">
+    <ul class="pr pv">
       <li><b>Seumul Yeongi</b><small>Skin toxin · water-glow · salmon PDRN · melasma tone care</small><span class="w"><s>592,900</s><em>49%</em><span class="n">297,000</span></span></li>
+    </ul>
+    <p class="per">Offer period: until <span data-sumul-end>January 31, 2027</span> · VAT included · Treatment and dosage are decided after consultation with the head doctor.</p>
+    <details class="sp"><summary data-i="su_more">Add-on prices</summary>
+    <ul class="pr">
       <li><b>+ Skin booster of choice</b><small>One of Rejuran · Re2O · GOURI · CellREDM, priced on CellREDM</small><span class="w"><s>583,000</s><em>49%</em><span class="n">+297,000</span></span></li>
       <li><b>+ V-line lifting</b><small>Jawline toxin · contour injection</small><span class="w"><s>220,000</s><em>45%</em><span class="n">+121,000</span></span></li>
       <li><b>Skin Couture</b><small>Face and neckline, with a Coretox upgrade of 400 units</small><span class="w"><s>2,451,900</s><em>46%</em><span class="n">1,320,000</span></span></li>
     </ul>
-    <p class="per">Offer period: until <span data-sumul-end>January 31, 2027</span> · VAT included · Treatment and dosage are decided after consultation with the head doctor.</p>
     </details>
     <div class="row" data-only="ko en">
       <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">Book Seumul Yeongi</a>
@@ -320,6 +341,19 @@ el.forEach(function(e){e.textContent=t})})();
     <li><span class="eng">SINCE 2014</span><p data-i="p_since">Opened in 2014<br>Seungmuwon Jusa, trademarked</p></li>
   </ul></div></div>
 </section>
+
+<section class="band stx" id="skintox"><div class="wrap sx">
+  <div>
+    <p class="eng">SKIN TOXIN</p>
+    <h2 data-i="sx_h">Only had face toxin before?</h2>
+    <p class="one" data-i="sx_one">Add KRW 78,100 to move up to skin toxin, with full-face toxin still included.</p>
+  </div>
+  <div>
+    <p class="pz"><span data-i="sx_n">Face skin toxin</span><b>165,000</b><span class="u">KRW</span><small data-i="sx_s">Full-face toxin KRW 86,900 · VAT included</small></p>
+    <div class="row" data-only="ko en"><a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sx_bk">Book skin toxin</a><a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="sx_q">Ask on KakaoTalk</a></div>
+    <div class="row" data-only="zh"><button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx">WeChat</button></div>
+  </div>
+</div></section>
 
 <style>
 .pg{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:36px clamp(28px,6vw,100px)}
@@ -478,6 +512,7 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
       <p class="sn" lang="en">Forehead Couture</p>
       <h3 class="sk" data-i="sg_fh">Forehead Couture</h3>
       <p class="sgl" data-i="fh_l">一人一手 · One person, one pair of hands</p>
+<p class="pz"><b>396,000</b><span class="u">KRW</span><small>Forehead filler 2cc, forehead and frown-line toxin and forehead skin toxin included</small></p>
       <details class="more ms" open><summary><span data-i="mo_fh">Forehead Couture in detail</span><i class="fx"></i></summary><div class="mb">
       <ol class="an">
         <li><b>01</b><div><h3 data-i="fh1t">Shape before volume</h3><p data-i="fh1">The forehead is a wide surface, so even small differences show in its shape. Rather than putting in a lot at once, it is placed little by little along the curve.</p></div></li>
@@ -491,6 +526,7 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
       <p class="sn" lang="en">Lips</p>
       <h3 class="sk" data-i="sg_lp">Lip volume and corners</h3>
       <p class="sgl" data-i="lp_h">Lip volume and mouth corners, together</p>
+<p class="pz"><b>319,000</b><span class="u">KRW</span><small>Lip volume, corner filler and corner toxin included</small></p>
       <details class="more ms" open><summary><span data-i="mo_lp">Lip volume and corners in detail</span><i class="fx"></i></summary><div class="mb">
       <ol class="an">
         <li><b>01</b><div><h3 data-i="lp1t">Volume across the whole lip</h3><p data-i="lp1">You are asked first how much you would like; filler is then placed with the proportion of upper to lower lip and the lip line in view. If the amount could be too much for the lips, you are told why, along with a suitable range.</p></div></li>
@@ -538,7 +574,7 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
       <p class="st" data-i="an_s">To reduce pain, we anesthetize in three steps. From before the first needle to the last injection, the head doctor who consulted you does it all in person.</p>
     </div>
     <div>
-      <details class="more" open><summary><span data-i="mo_an">The three steps in detail</span><i class="fx"></i></summary><div class="mb">
+      <details class="more pf"><summary><span data-i="mo_an">The three steps in detail</span><i class="fx"></i></summary><div class="mb">
       <ol class="an">
         <li><b>01</b><div><h3 data-i="an1t">Numbing cream</h3><p data-i="an1">The surface of the skin is numbed first, and thoroughly.</p></div></li>
         <li><b>02</b><div><h3 data-i="an2t">Local injection</h3><p data-i="an2">A fine needle adds local anesthesia where you will be treated. The anesthetic contains a vasoconstrictor to reduce bruising.</p></div></li>
@@ -584,7 +620,7 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
     <h2 data-i="rc_h">The doctor who remembers last time</h2>
     <p data-i="rc_s">Because the same head doctor treats you every time, your last dose and how it felt afterwards become the starting point for the next. Toxin and contour injections alike are adjusted area by area.</p>
   </div>
-  <details class="more" open><summary><span data-i="mo_rc">How doses are adjusted</span><i class="fx"></i></summary><div class="mb">
+  <details class="more pf"><summary><span data-i="mo_rc">How doses are adjusted</span><i class="fx"></i></summary><div class="mb">
   <div class="led">
     <p class="lh"><span class="eng">LAST VISIT</span><span class="eng">NEXT VISIT</span></p>
     <ul>
@@ -653,7 +689,7 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
         </ul>
         <p class="nn" data-i="hn_note">Based on TOXME CLINIC treatment records since our opening in 2014; each area and each session is counted once.</p>
       </div>
-      <details class="more" open><summary><span data-i="mo_hy">Our history, year by year</span><i class="fx"></i></summary><div class="mb">
+      <details class="more pf"><summary><span data-i="mo_hy">Our history, year by year</span><i class="fx"></i></summary><div class="mb">
       <ol class="hy">
         <li><b>2014</b><div><p class="eng">TOXME CLINIC</p><h3 data-i="h14t">Opening in Gangnam</h3><p data-i="h14">Toxin, fillers and contour injections: the three treatments we began with, refining a face through small changes.</p></div></li>
         <li><b>2015</b><div><p class="eng">BODY CONTOURING</p><h3 data-i="h15t">Beyond the face, to the body line</h3><p data-i="h15">Seungmuwon Jusa is introduced.</p></div></li>
@@ -706,73 +742,6 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 .tier .more>summary{margin-top:0;min-height:52px}
 }
 </style>
-<style>#set .tiers{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:980px){#set .tiers{grid-template-columns:minmax(0,1fr)}}.tier.one>h3{margin-left:0}.tier.one>.for{margin-left:0}.tier h3 .pl{font-family:"Marcellus",serif;color:var(--gold);margin-right:8px}</style>
-<section class="band sets" id="set"><div class="wrap">
-  <div class="head">
-    <div><p class="eng">SEUMUL YEONGI</p><h2>What is in Seumul Yeongi</h2></div>
-    <p class="lead">Four letters, made by TOXME. Skin toxin, water-glow, salmon PDRN and melasma tone care in a single visit. Add a skin booster and V-line lifting to suit your skin. As these cover the whole face, they are given with three-step anesthesia and a fine 33-gauge needle.</p>
-  </div>
-  <div class="tiers">
-    <article class="tier rec one">
-      <span class="tag">Base</span>
-      <h3>Seumul Yeongi</h3>
-      <p class="for">Texture · hydration · firmness · tone</p>
-      <details class="more ms" open data-keep><summary><span>See what is included</span><i class="fx"></i></summary><div class="mb">
-      <ol>
-        <li><div><span>Seu · Skin toxin</span><small>Texture</small></div></li>
-        <li><div><span>Face toxin</span><small>A special offer added to the skin toxin</small></div></li>
-        <li><div><span>Mul · Water-glow injection</span><small>Hydration</small></div></li>
-        <li><div><span>Yeon · Salmon PDRN</span><small>Firmness</small></div></li>
-        <li><div><span>Gi · Melasma tone care</span><small>Tone</small></div></li>
-        <li><div><span>Aftercare</span></div></li>
-      </ol>
-      </div></details>
-      <div class="end"><p class="cx">Four things, at once</p></div>
-    </article>
-    <article class="tier one">
-      <h3><span class="pl">+</span>Skin booster of choice</h3>
-      <p class="for">Choose one to suit your skin</p>
-      <details class="more ms" open><summary><span>See boosters</span><i class="fx"></i></summary><div class="mb">
-      <ol>
-        <li><div>Rejuran</div></li>
-        <li><div>Re2O</div></li>
-        <li><div>GOURI</div></li>
-        <li><div>CellREDM</div></li>
-      </ol>
-      </div></details>
-      <div class="end"><p class="cx">Opened in front of you</p></div>
-    </article>
-    <article class="tier one">
-      <h3><span class="pl">+</span>V-line lifting</h3>
-      <p class="for">Jawline · facial contour</p>
-      <details class="more ms" open><summary><span>See what is included</span><i class="fx"></i></summary><div class="mb">
-      <ol>
-        <li><div>Jawline toxin</div></li>
-        <li><div>Contour injection</div></li>
-      </ol>
-      </div></details>
-      <div class="end"><p class="cx">Added to Seumul Yeongi</p></div>
-    </article>
-    <article class="tier one">
-      <h3>Skin Couture</h3>
-      <p class="for">Before an important day · the neckline is skin too</p>
-      <details class="more ms" open><summary><span>See what is included</span><i class="fx"></i></summary><div class="mb">
-      <ol>
-        <li><div>Face Seumul Yeongi + Rejuran HB+ 2cc</div></li>
-        <li><div>Neck Seumul Yeongi + Rejuran HB+ 2cc</div></li>
-        <li><div>Jawline British lifting · jawline deep-cheek contour</div></li>
-        <li><div>Neckline · trapezius toxin</div></li>
-      </ol>
-      </div></details>
-      <div class="end"><p class="cx">Includes a Coretox upgrade of 400 units</p></div>
-    </article>
-  </div>
-  <p class="snote">Prices are at the top of this page and in the non-covered fees list. Treatment and dosage are decided after consultation with the head doctor.</p>
-  <div class="row" data-only="ko en">
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">Book Seumul Yeongi</a>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">Ask on KakaoTalk which option suits you</a>
-  </div>
-</div></section>
 
 
 
@@ -807,6 +776,7 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
   <div>
     <p class="lead" data-i="b_lead">A body injection for the lines of the arms, thighs, bra-line, belly and upper back. Knee and ankle treatments include 100 units of toxin.</p>
     <p class="bdoc" data-i="b_doc">The head doctor personally checks the thickness and distribution of the fat under the skin, looks at the line of the whole body, and decides where and how much to inject for each area. From the consultation to the last injection, the head doctor does it personally.</p>
+<p class="pz"><b>121,000</b><span class="u">KRW</span><small>Per area · knees and ankles KRW 143,000 with 100u toxin</small></p>
     <details class="more" open><summary><span data-i="mo_bd">Areas treated</span><i class="fx"></i></summary><div class="mb">
     <ul class="areas"><li data-i="ar1">Arms<small>front and back</small></li><li data-i="ar2">Thighs<small>inner · outer · beside the knee</small></li><li data-i="ar3">Bra-line<small>the whole back · along the bra-line</small></li><li data-i="ar4">Belly<small>front · sides · back of the waist, 360° with the love handles</small></li><li data-i="ar5">Upper back</li><li data-i="ar6">Knees · ankles<small>with 100 units of toxin</small></li></ul>
     <p class="also" data-i="b_also">Calf and trapezius toxin are also available for body lines.</p>
@@ -938,7 +908,7 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
     <div class="cat"><h3><span data-i="c_bst">Skin boosters</span><em class="eng">SKIN BOOSTER</em></h3><ul>
       <li><b data-i="i_k1">Rejuran HB+ (2cc · 1cc)</b><small data-i="d_k1">Renewal · hydration</small></li>
       <li><b data-i="i_k2">Rejuran Black 2cc</b><small data-i="d_k2">For damaged or aging skin</small></li>
-      <li><b data-i="i_k3">PN booster (Lilied K) 2cc</b><small data-i="d_k3">The same PN ingredient family as Rejuran</small></li>
+      <li><b data-i="i_k3">PN booster (Lilied K) 4cc</b><small data-i="d_k3">The same PN ingredient family as Rejuran</small></li>
       <li><b data-i="i_k4">Re2O 6cc</b><small data-i="d_k4">Human-derived collagen · firmness · volume</small></li>
       <li><b data-i="i_k5">GOURI</b><small data-i="d_k5">Liquid PCL · firmness</small></li>
       <li><b data-i="i_k6">CellREDM</b><small data-i="d_k6">Extracellular matrix · renewal · thickness</small></li>
@@ -1354,7 +1324,7 @@ const mq=matchMedia('(max-width:820px)'),mores=$$('details.more');
 if(mq.matches){$$('.care details').forEach(d=>d.removeAttribute('open'));mores.forEach(d=>{if(!d.hasAttribute('data-keep'))d.removeAttribute('open')})}
 /* v26: 휴대폰에서 접어 둔 줄(details.more)은 PC 폭에서는 줄이 보이지 않으므로, 화면이 넓어지면 모두 펼친다
    v30: 시그니처 · 스킨 세트의 줄(.more.ms)은 한눈에 보이게 하려는 것이라 메뉴로 와도 저절로 펼치지 않는다. data-keep(스킨 4종)은 휴대폰에서도 펼쳐 둔다 */
-const mqf=e=>{if(!e.matches)mores.forEach(d=>{d.open=true})};
+const mqf=e=>{if(!e.matches)mores.forEach(d=>{if(!d.classList.contains('pf'))d.open=true})};
 if(mq.addEventListener)mq.addEventListener('change',mqf);else if(mq.addListener)mq.addListener(mqf);
 /* 접어 둔 구역: 메뉴를 누르거나 주소 끝(#program 등)으로 오면 그 구역을 펼친다 */
 const unfold=h=>{if(!h||h.length<2||h==='#fees'||ok(h.slice(1)))return;let t=null;try{t=document.getElementById(decodeURIComponent(h.slice(1)))}catch(_){}
