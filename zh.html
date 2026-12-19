@@ -206,6 +206,18 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 .sumul .sp>summary::after{content:"";width:9px;height:9px;border-right:1px solid var(--gold2);border-bottom:1px solid var(--gold2);transform:rotate(45deg) translateY(-3px);transition:transform .3s}
 .sumul .sp[open]>summary::after{transform:rotate(225deg) translateY(-1px)}
 .sumul .sp .pr li:first-child{border-top:0}
+.sumul .wh{margin:22px 0 0;padding-top:14px;border-top:1px solid var(--line2);color:var(--silver);font-size:14.5px}
+.sumul .wh span{display:block;font-family:"Marcellus",serif;color:var(--gold);font-size:12px;letter-spacing:.28em;margin-bottom:6px}
+.sumul .wh+.pr li:first-child{border-top:0}
+.sumul .cou{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:26px;border:1px solid var(--line2);background:#000}
+.sumul .cou-ph{margin:0}.sumul .cou-ph img{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:16/10;object-position:30% 25%}
+.sumul .cou-ph figcaption{padding:8px 14px 0;font-size:11px;color:var(--dim)}
+.sumul .cou-tx{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:center}
+.sumul .cou-en{font-family:"Marcellus",serif;font-weight:400;color:var(--gold);font-size:clamp(28px,3vw,40px);letter-spacing:.08em;line-height:1.1;margin:0}
+.sumul .cou-ko{font-family:var(--ks);font-weight:400;color:var(--silver);font-size:15px;letter-spacing:.12em;margin:8px 0 0}
+.sumul .cou-sl{font-family:var(--ks);color:var(--champ);font-size:clamp(15.5px,1.5vw,17.5px);margin:16px 0 14px;padding-top:14px;border-top:1px solid var(--line2)}
+.sumul .cou-li{list-style:none;margin:0 0 16px;padding:0;color:var(--silver);font-size:14px;line-height:1.95}.sumul .cou-li li::before{content:"·";color:var(--gold2);margin-right:9px}
+.sumul .cou-pr{margin:0;padding-top:12px;border-top:1px solid var(--line);text-align:right}.sumul .cou-pr s{color:var(--dim);font-size:13px;margin-right:8px;text-decoration-color:var(--gold2)}.sumul .cou-pr em{font-style:normal;color:var(--gold2);font-size:12.5px;margin-right:8px}.sumul .cou-pr .n{font-family:"Marcellus",serif;color:var(--gold);font-size:26px}
 @media(max-width:820px){.sumul .sg{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
@@ -240,15 +252,23 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
     <p class="four" data-i="su_four"><span><b>스</b>微滴肉毒</span><span><b>물</b>水光针</span><span><b>연</b>三文鱼水光</span><span><b>기</b>淡斑提亮</span></p>
     <ul class="pr pv">
       <li><b>演绎二十</b><small>微滴肉毒 · 水光针 · 三文鱼水光（PDRN）· 淡斑肤色护理 · 含全脸肉毒14部位</small><span class="w"><s>539,000</s><em>49%</em><span class="n">270,000</span></span></li>
-      <li><b>+ 再生单品 任选一种</b><small>丽珠兰 HB+ 2cc · 人源胶原水光 · GOURI · CellREDM 任选一种，以 CellREDM 为准</small><span class="w"><s>530,000</s><em>49%</em><span class="n">+270,000</span></span></li>
-      <li><b>+ V脸提拉</b><small>下颌线肉毒 · 轮廓针</small><span class="w"><s>200,000</s><em>45%</em><span class="n">+110,000</span></span></li>
+    </ul>
+    <p class="wh"><span>WITH SUMUL</span>可与演绎二十一同搭配的项目</p>
+    <ul class="pr pv">
+      <li><b>再生单品</b><small>丽珠兰 HB+ 2cc · 人源胶原水光 · GOURI · CellREDM 任选一种，同一价格</small><span class="w"><span class="n">270,000</span></span></li>
+      <li><b>V脸提拉</b><small>下颌线肉毒 · 轮廓针</small><span class="w"><s>200,000</s><em>45%</em><span class="n">110,000</span></span></li>
     </ul>
     <p class="per">优惠期间：至 <span data-sumul-end>2027年1月31日</span> · 不含VAT · 韩国人与中国人同一价格 · 项目与用量由院长面诊后决定。</p>
-    <details class="sp"><summary data-i="su_more">查看肌肤高定 SKIN COUTURE</summary>
-    <ul class="pr">
-      <li><b>SKIN COUTURE</b><small>面部与颈线，含 Coretox 升级 400单位</small><span class="w"><s>2,229,000</s><em>46%</em><span class="n">1,200,000</span></span></li>
-    </ul>
-    </details>
+    <div class="cou">
+      <figure class="cou-ph"><img src="media/couture.jpg" alt="佩戴珍珠项链的女性侧颜与颈线" loading="lazy" width="1020" height="1080"><figcaption>示意图片，与治疗效果无关。</figcaption></figure>
+      <div class="cou-tx">
+        <p class="cou-en" lang="en">SKIN COUTURE</p>
+        <h3 class="cou-ko">肌肤高定</h3>
+        <p class="cou-sl">从面部到颈线，依您的肌理量身裁制的一件。</p>
+        <ul class="cou-li"><li>面部演绎二十 + 丽珠兰 HB+ 2cc</li><li>颈部演绎二十 + 丽珠兰 HB+ 2cc</li><li>下颌线英式提拉 · 下颌深层轮廓</li><li>颈线 · 斜方肌肉毒</li><li>肉毒升级 400单位</li></ul>
+        <p class="cou-pr"><s>2,229,000</s><em>46%</em><span class="n">1,200,000</span></p>
+      </div>
+    </div>
     <div class="row" data-only="zh">
       <button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx2">微信咨询</button>
       <a class="tl" href="fees.html">查看全部价格</a>
@@ -363,10 +383,10 @@ el.forEach(function(e){e.textContent=t})})();
   <div>
     <p class="eng">SKIN TOXIN</p>
     <h2 data-i="sx_h">只做过全脸肉毒吗？</h2>
-    <p class="one" data-i="sx_one">只需再加 71,000 韩元，即可升级为微滴肉毒，全脸肉毒照样包含。</p>
+    <p class="one" data-i="sx_one">全脸肉毒14部位照样包含，再加上微滴肉毒，连肌理一起照顾。</p>
   </div>
   <div>
-    <p class="pz"><span data-i="sx_n">全脸微滴肉毒</span><b>150,000</b><span class="u">韩元</span><small data-i="sx_s">全脸肉毒14部位 79,000 韩元 · 不含VAT</small></p>
+    <p class="pz"><span data-i="sx_n">全脸微滴肉毒</span><b>150,000</b><span class="u">韩元</span><small data-i="sx_s">含全脸肉毒14部位 · 不含VAT</small></p>
     <div class="row" data-only="ko en"><a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sx_bk">预约</a><a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="sx_q">KakaoTalk 咨询</a></div>
     <div class="row" data-only="zh"><button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx">微信咨询</button></div>
   </div>
