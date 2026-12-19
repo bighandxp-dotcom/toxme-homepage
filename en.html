@@ -1298,6 +1298,8 @@ const say=m=>{if(wx&&wx.open){wxst.textContent=m;return}toast.textContent=m;toas
    위챗 안에서 열렸으면(MicroMessenger) QR 코드를 길게 누르라고 안내한다. 창이 열려 있을 때의 알림은 창 안에 쓴다. */
 if(/MicroMessenger/i.test(navigator.userAgent))root.classList.add('in-wx');
 const wxOpen=()=>{if(!wx||wx.open)return;wxst.textContent='';if(wx.showModal)wx.showModal();else wx.setAttribute('open','');root.classList.add('wx-on')};
+/* 2026-12-19: 카카오 등에서 #wechat 으로 들어오면 위챗 QR 창을 바로 연다 */
+if(location.hash==='#wechat')setTimeout(wxOpen,300);
 const wxClose=()=>{if(wx.close)wx.close();else wx.removeAttribute('open');root.classList.remove('wx-on')};
 if(wx){wx.addEventListener('close',()=>root.classList.remove('wx-on'));
   wx.addEventListener('click',e=>{if(e.target===wx)wxClose()});
