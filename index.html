@@ -220,6 +220,8 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 .sumul .pv s{font-size:20px;color:var(--champ)}
 .sumul .pv .n{font-size:24px}
 .stx{padding-block:clamp(36px,5vw,64px);background:var(--bg)}
+/* 스물연기 칸이 맨 위로 오면서, 첫 화면이 머리줄 밑으로 올라가던 겹침(margin-top 음수)을 없앰. 없으면 스물연기 칸 아래 글자가 가려짐 */
+.sumul~.hero .stage{margin-top:0!important}
 .stx .sx{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px clamp(28px,4vw,64px);align-items:end}
 .stx h2{font-family:var(--ks);font-weight:500;font-size:clamp(24px,2.8vw,34px);color:var(--ink);margin:8px 0 10px}
 .stx .one{color:var(--silver);font-size:16px}
