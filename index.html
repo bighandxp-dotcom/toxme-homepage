@@ -1428,6 +1428,9 @@ var d=new Date(Date.now()+324e5),f=function(x){return x.toISOString().slice(0,10
 var lg=document.documentElement.getAttribute('data-lang');if(lg!=='zh'&&lg!=='en')lg='ko';
 if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('total')}
 if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
+/* 2026-12-19: 언어 화면별 방문 기기 수(한 주에 그 언어 화면을 본 기기마다 한 번), 위챗 상담 누름(기기마다 하루 한 번, 언어별) */
+if(L.getItem('tx_vl_'+lg)!==wk){L.setItem('tx_vl_'+lg,wk);hit('v-'+wk+'-'+lg)}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-copy="toxmeclinic"],a[href^="weixin:"]');if(!a)return;if(L.getItem('tx_wd')!==day+'-'+lg){L.setItem('tx_wd',day+'-'+lg);hit('w-'+wk+'-'+lg)}},true);
 /* 어디서 왔는지: 주소의 ?from= 이름표(유튜브·인스타 등)나, 없으면 들어오기 전 사이트로 나눠 기기마다 하루 한 번 센다. 네이버 예약 버튼 누름도 출처별로 센다 */
 var S=['share','naver','yt','ig','th','fb','gmap','kakao','wechat','xhs','clip','blog','line','cafe'],qm=location.search.match(/[?&]from=([a-z]+)/),q=qm?qm[1]:'',src=S.indexOf(q)>=0?q:'';
 if(!src){var rf='';try{rf=document.referrer?new URL(document.referrer).hostname:''}catch(_){rf=''}
