@@ -342,6 +342,17 @@ el.forEach(function(e){e.textContent=t})})();
   </ul></div></div>
 </section>
 
+<style>
+/* 2026-12-19 휴대폰에서는 포인트만: 아래 칸들은 제목 한 줄만 보이고 누르면 펼친다 (PC는 그대로) */
+.mbar{display:none}
+@media(max-width:820px){
+.mfold:not(.open){padding-block:0!important;min-height:0!important}
+.mfold:not(.open)>.wrap{display:none}
+.mbar{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;padding:22px clamp(20px,5vw,40px);background:none;border:0;border-top:1px solid var(--line);color:var(--silver);font:inherit;font-size:18px;text-align:left;cursor:pointer}
+.mbar::after{content:"+";color:var(--gold2);font-size:22px;line-height:1}
+.mfold.open>.mbar{color:var(--ink)}.mfold.open>.mbar::after{content:"\2212"}
+}
+</style>
 <section class="band stx" id="skintox"><div class="wrap sx">
   <div>
     <p class="eng">SKIN TOXIN</p>
@@ -566,7 +577,7 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
 .an-nt{margin-top:14px;color:var(--dim);font-size:13.5px;line-height:1.75}
 @media(max-width:480px){.an-dl>div{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band anes" id="anesthesia"><div class="wrap">
+<section class="band anes mfold" id="anesthesia" data-mt="三重麻醉"><div class="wrap">
   <div class="pg">
     <div>
       <p class="big" lang="en">THREE-STEP<br>ANESTHESIA</p>
@@ -614,7 +625,7 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
 .rec .rn+.rn{margin-top:8px}
 @media(max-width:560px){.led .lh{display:none}.led li{grid-template-columns:minmax(0,1fr);padding:18px 0}}
 </style>
-<section class="band rec" id="record"><div class="wrap">
+<section class="band rec mfold" id="record" data-mt="记得您上一次的医生"><div class="wrap">
   <div class="rh">
     <p class="eng">BESPOKE DOSING</p>
     <h2 data-i="rc_h">记得您上一次的医生</h2>
@@ -670,7 +681,7 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 @media(max-width:480px){.num .nl{column-gap:16px}.num .nl li{font-size:13.5px}.num .nl b{font-size:15px;margin-left:8px}}
 @media(max-width:380px){.num .nl{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band hist" id="history"><div class="wrap">
+<section class="band hist mfold" id="history" data-mt="发展历程"><div class="wrap">
   <div class="pg">
     <div>
       <p class="eng">HISTORY</p>
@@ -820,7 +831,7 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 @media(max-width:820px){.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}}
 @media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr);row-gap:22px}}
 </style>
-<section class="band first" id="first"><div class="wrap">
+<section class="band first mfold" id="first" data-mt="初次来院流程"><div class="wrap">
   <div class="fh">
     <p class="eng">ONE DOCTOR, START TO FINISH</p>
     <h2 data-i="f_h">初次来院流程</h2>
@@ -1378,6 +1389,14 @@ if(src){L.setItem('tx_src',src);if(L.getItem('tx_sd_'+src)!==day){L.setItem('tx_
 if(q&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(_){}}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="naver.me/GvWGALz5"],a[href*="booking.naver.com"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_bd')!==day+'-'+s){L.setItem('tx_bd',day+'-'+s);hit('b-'+wk+'-'+s)}},true);
 }catch(_){}})();
+</script>
+<script>
+/* 휴대폰 접는 칸: 제목 줄을 누르면 펼치고, 메뉴나 주소(#anesthesia 등)로 오면 펼친다 */
+(function(){document.querySelectorAll('section.mfold').forEach(function(s){var b=document.createElement('button');b.type='button';b.className='mbar';b.textContent=s.getAttribute('data-mt');b.setAttribute('aria-expanded','false');
+b.addEventListener('click',function(){var o=s.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});s.insertBefore(b,s.firstChild)});
+function op(){var h=location.hash.slice(1);if(!h)return;var t=document.getElementById(h);var s=t&&(t.classList.contains('mfold')?t:t.closest('section.mfold'));if(s){s.classList.add('open');var b=s.querySelector('.mbar');if(b)b.setAttribute('aria-expanded','true')}}
+addEventListener('hashchange',op);op();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0)},true)})();
 </script>
 </body>
 </html>
