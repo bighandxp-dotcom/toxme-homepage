@@ -490,6 +490,15 @@ addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(ok(h)){appl
 }
 </script>
 <script>
+/* 2026-12-19 원장 결정: 카카오 '비용안내'로 들어오면 위 안내문 말고 스물연기 줄부터 보이게 (?at=sumul, ?from=kakao, #sumul) */
+(function(){var q=location.search,h=location.hash;
+if(!/[?&](at=sumul|from=kakao)(&|$)/.test(q)&&h!=='#sumul')return;
+function go(){var t=document.getElementById('h_s');if(!t)return;var hd=document.querySelector('.hd');
+var y=t.getBoundingClientRect().top+window.pageYOffset-(hd?hd.offsetHeight:0)-12;window.scrollTo(0,Math.max(0,y))}
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+go();addEventListener('load',go);setTimeout(go,400)})();
+</script>
+<script>
 /* 2026-12-18 원장 결정: 스물연기 할인은 매달 자동 연장, 그달 말일까지로 표시 (index와 같은 규칙) */
 (function(){var el=document.querySelectorAll('[data-sumul-end]');if(!el.length)return;
 var k=new Date(Date.now()+9*3600e3),y=k.getUTCFullYear(),m=k.getUTCMonth()+1;
