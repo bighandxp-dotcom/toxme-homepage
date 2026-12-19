@@ -1265,6 +1265,9 @@ html.fee-on{overflow:hidden}
 .wxq img{display:block;width:100%;height:auto;image-rendering:pixelated}
 .wxq .cap{margin-top:12px;font-size:13.5px;line-height:1.65;color:var(--mute)}
 .wxq .cap .in,html.in-wx .wxq .cap .out{display:none}html.in-wx .wxq .cap .in{display:inline}
+.wxsv{margin-top:12px;text-align:center;font-size:13px;color:var(--mute);line-height:1.6}.wxsv .tl{display:inline-block;background:none;border:0;border-bottom:1px solid var(--brass);padding:0 0 1px;font-size:14px;color:var(--champ)}.wxsv span{display:block;margin-top:4px}
+.wxt .wxop{margin-top:10px}
+.in-wx .wxsv,.in-wx .wxop{display:none}
 .wxt h2{font-size:clamp(24px,2.6vw,32px);margin:10px 0 18px}
 .idr{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:14px 0;border-block:1px solid var(--line2);font-size:14.5px;color:var(--mute)}
 .idr b{font-family:var(--eng);font-weight:400;font-size:20px;letter-spacing:.06em;color:var(--champ)}
@@ -1282,6 +1285,7 @@ html.wx-on{overflow:hidden}
   <div class="wxq">
     <div class="plate"><img src="wechat-qr.png" width="574" height="574" alt="托斯美诊所微信二维码"></div>
     <p class="cap"><span class="in" data-i="wx_c1">长按二维码，识别后添加好友</span><span class="out" data-i="wx_c2">请用微信「扫一扫」添加，或复制微信号搜索</span></p>
+    <p class="wxsv"><a class="tl" href="wechat-qr.png" download="TOXME-wechat-qr.png">保存二维码到相册</a><span>保存后在微信「扫一扫」中选择相册即可添加</span></p>
   </div>
   <div class="wxt">
     <p class="eng" lang="en">WECHAT</p>
@@ -1289,12 +1293,14 @@ html.wx-on{overflow:hidden}
     <p class="idr"><span data-i="wx_id">微信号</span><b>toxmeclinic</b><button type="button" class="tl" data-copy="toxmeclinic" data-i="wx_cp">复制微信号</button></p>
     <ol class="wxs">
       <li data-i="wx_s1">扫码或搜索微信号，添加好友。</li>
-      <li data-i="wx_s2">发送以下内容，我们会在诊疗时间内依次回复。</li>
+      <li data-i="wx_s2">发送以下内容，如方便可附一张正面照片，我们会在诊疗时间内依次回复。</li>
     </ol>
     <pre class="tpl" data-i="wx_tpl">姓名：
 想咨询的项目：
+来韩日期：
 想了解的问题：</pre>
     <button type="button" class="btn fill" id="wx-tc" data-i="wx_tc">复制咨询内容</button>
+    <a class="btn wxop" href="weixin://" data-copy="toxmeclinic">复制微信号并打开微信</a>
     <p class="wxst" id="wx-st" role="status" aria-live="polite"></p>
   </div>
 </div></dialog>
