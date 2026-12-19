@@ -83,6 +83,22 @@ ol.st li{position:relative;padding:0 0 18px 44px;color:#cbcac5;counter-increment
 ol.st li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:1px;font:400 13px/1.9 "Marcellus",Georgia,serif;letter-spacing:.12em;color:#c5a059}
 ol.st b{display:block;color:#f1ebe0;font-weight:400}
 .note{margin-top:28px;color:#7d776d;font-size:13.5px;line-height:1.85}
+
+/* 대표원장 칸 (2026-12-20). 이름은 검색에 걸리지 않게 글자 대신 CSS로 그림 */
+#doctor{scroll-margin-top:20px}
+.drw{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:680px){.drw{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}}
+.drw .role{margin:0;font-size:14px;letter-spacing:.3em;color:#a59f93}
+.drw .nm{margin:8px 0 0;font:400 clamp(30px,4.4vw,40px)/1.2 "Marcellus",Georgia,serif;letter-spacing:.04em;color:#f1ebe0;white-space:nowrap}
+.drw .nm::before{content:"\00004B\00006F\000020\000053\000061\00006E\000067\000020\000048\000079\000075\00006E"}
+.drw .md{display:block;margin-top:6px;font:italic 500 20px/1.2 Georgia,serif;color:#ecdcb2}
+.drw .md::before{content:"\00004D\00002E\000044\00002E"}
+.drw figure{margin:20px 0 0;max-width:340px}
+.drw figure img{background:#0b0a09}
+.drw .say{margin:0 0 18px;font:500 clamp(23px,3vw,28px)/1.45 "Noto Serif JP","Noto Serif KR","Noto Serif CJK KR",Georgia,serif;color:#ecdcb2}
+.drw .tx p{color:#cbcac5}
+.drw .sgn{display:block;width:140px;height:auto;margin-top:6px}
+.drw dl{margin-top:26px;padding-top:6px;border-top:1px solid #24211d;font-size:14.5px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MedicalClinic","@id":"https://toxme.co.kr/#clinic","name":"TOXME CLINIC","alternateName":["托斯美診所","톡스미의원"],"url":"https://toxme.co.kr/tw.html","image":"https://toxme.co.kr/og.jpg","telephone":"+82-2-556-0248","address":{"@type":"PostalAddress","streetAddress":"강남대로53길 12, 솔라티움시티 5층 508호","addressLocality":"서초구","addressRegion":"서울특별시","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"15:30"}],"isAcceptingNewPatients":true,"hasMap":"https://www.google.com/maps/search/?api=1&query=TOXME+CLINIC+%ED%86%A1%EC%8A%A4%EB%AF%B8%EC%9D%98%EC%9B%90&query_place_id=ChIJIc7JA7OhfDURqDbOYQzmags","sameAs":["https://pf.kakao.com/_USqrl","https://www.instagram.com/toxme","https://www.youtube.com/@toxme_clinic","https://lin.ee/zazsvAF"]},{"@type":"WebPage","@id":"https://toxme.co.kr/tw.html","url":"https://toxme.co.kr/tw.html","name":"托斯美診所 TOXME CLINIC｜首爾江南站醫美診所・院長一對一","inLanguage":"zh-TW","about":{"@id":"https://toxme.co.kr/#clinic"}},{"@type":"FAQPage","inLanguage":"zh-TW","mainEntity":[{"@type":"Question","name":"在哪裡看價格？","acceptedAnswer":{"@type":"Answer","text":"請在官網的價目表頁面查看價目表，三段式麻醉已包含在價格中。"}},{"@type":"Question","name":"誰來面診和施打？","acceptedAnswer":{"@type":"Answer","text":"從報到、面診、施打、結帳到術後回覆，全程都是代表院長本人，護理師在旁協助。"}},{"@type":"Question","name":"需要預約嗎？","acceptedAnswer":{"@type":"Answer","text":"本院採預約制。看診時間為週一至週五 10:00~15:30，週六、週日及韓國國定假日休診。可預約時段請在 NAVER 查看。"}},{"@type":"Question","name":"和以前的 TOXME 是同一家嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。2025年2月由江南站9號出口 Ara Tower 遷至5號出口 Solatium City，代表院長與看診方式不變。"}}]}]}</script>
 </head>
@@ -115,6 +131,14 @@ ol.st b{display:block;color:#f1ebe0;font-weight:400}
 <dt>價格公開，麻醉已包含</dt><dd>價目表可在官網的價目表頁面查看，三段式麻醉已包含在告知的價格中。</dd>
 <dt>一律單次收費</dt><dd>不推銷預付多次的療程卡；套組也是當天完成的單次組合。</dd>
 </dl>
+<section id="doctor">
+<h2>代表院長</h2>
+<div class="drw">
+<div><p class="role">代表院長</p><p class="nm"></p><span class="md" lang="en"></span>
+<figure><img src="doctor.jpg" width="1200" height="1800" loading="lazy" decoding="async" alt="托斯美診所 代表院長"></figure></div>
+<div><p class="say">不過度，<br>恰到好處。</p><div class="tx"><p>美的標準，已從一眼可見的變化，轉向保留本來氣質的自然。</p><p>所以，我不會把醫師的標準放在前面。先充分傾聽每一位想要的樣子，再由面診的我從頭到尾親自完成施打。</p><p>這是 TOXME 自2014年開業以來一直堅持的方式。</p></div><img class="sgn" src="signature.png" width="440" height="329" loading="lazy" decoding="async" alt="代表院長的親筆簽名"><dl><dt>學歷</dt><dd>韓國中央大學 醫學院</dd><dt>進修</dt><dd><span lang="en">International Congress of Cosmetic Surgery (ICCS)、Slim Korea Academy of Lipoplasty</span></dd><dt>學會會員</dt><dd>韓國美容整形學會、韓國美容外科醫學會、大韓填充劑學會、大韓美容整形雷射醫學會、大韓雷射皮膚毛髮學會、韓國皮膚肥胖整形學會、大韓肥胖美容體型學會、大韓肥胖研究醫師會、大韓抗衰老學會</dd></dl></div>
+</div>
+</section>
 <h2>麻醉也由院長親手完成</h2>
 <p>為了減輕疼痛，麻醉分三個步驟：先敷麻藥膏，再以細針做局部注射麻醉，需要的部位再加上神經阻斷麻醉。全臉多點施打的水光類療程、微滴肉毒（皮膚肉毒）與水光針，三個步驟全部進行，並使用33G細針。感受因人與部位而異。</p>
 <h2>主要項目</h2>
