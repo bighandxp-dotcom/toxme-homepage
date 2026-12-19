@@ -776,4 +776,28 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/afternoon-on-the-5th-floor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/afternoon-on-the-5th-floor.html"/>
   </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skintox-upgrade.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skintox-upgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skintox-upgrade-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skintox-upgrade-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skintox-upgrade.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skintox-upgrade-zh.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skintox-upgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skintox-upgrade-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skintox-upgrade-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skintox-upgrade.html"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skintox-upgrade-en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skintox-upgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skintox-upgrade-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skintox-upgrade-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skintox-upgrade.html"/>
+  </url>
 </urlset>
