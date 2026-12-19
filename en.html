@@ -149,12 +149,12 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
   <a class="logo" href="#top" aria-label="TOXME CLINIC"><svg viewBox="0 0 3079 742" aria-hidden="true"><use href="#lg-w"/></svg></a>
   <nav class="nav" aria-label="Main menu">
     <a href="#sumul" data-i="n_set">Seumul Yeongi</a>
+    <a href="#skintox" data-i="n_stx">Skin toxin</a>
     <a href="#signature" class="nx2" data-i="n_lip">Forehead Couture & lips</a>
     <a href="#concern" data-i="n_con">By concern</a>
     <a href="#body" data-i="n_body">Body</a>
     <a href="#program" data-i="n_prog">Treatments</a>
     <a href="#doctor" class="nx" data-i="n_doc">Doctor</a>
-    <a href="#anesthesia" class="nx" data-i="n_anes">Anesthesia</a>
     <a href="#visit" data-i="n_visit">Location</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
@@ -169,12 +169,12 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 </div></header>
 <nav class="qnav" aria-label="Quick links">
   <a href="#sumul" data-i="n_set">Seumul Yeongi</a>
+  <a href="#skintox" data-i="n_stx">Skin toxin</a>
   <a href="#signature" data-i="n_lip">Forehead Couture & lips</a>
   <a href="#concern" data-i="n_con">By concern</a>
   <a href="#body" data-i="n_body">Body</a>
   <a href="#program" data-i="n_prog">Treatments</a>
   <a href="#doctor" data-i="n_doc">Doctor</a>
-  <a href="#anesthesia" data-i="n_anes">Anesthesia</a>
   <a href="#visit" data-i="n_visit">Location</a>
 </nav>
 
@@ -370,6 +370,201 @@ el.forEach(function(e){e.textContent=t})})();
 </div></section>
 
 <style>
+/* v26: 입술 칸의 이름을 병원 시그니처 "볼륨입꼬리"로(원장님 2026-12-11 23:17) — 입술 전체 볼륨 + 입꼬리 모양 + 입꼬리 보톡스를 함께 하는 구성,
+   웃을 때 잇몸이 많이 보이면 상담에서 보톡스 자리를 더할지 정함. 결과 약속 없이 과정만, 보톡스 주의 문장을 함께 둠 */
+/* v24 SIGNATURE(원장님 2026-12-11 21:46) — 대표 시술 두 가지, 이마 필러 · 입술 필러를 한 구역에 두 칸으로.
+   대표원장 바로 다음에 둠(손 → 그 손의 대표 시술 → 마취 · 기록). 평판 · 최상급('유명한 · 제일'), 결과 약속('매끈하게 · 자연스럽게') 없이 과정만.
+   입술 마취는 크림 + 주사, 필러에 리도카인. 맞춤 용량 구역에 있던 FILLER 줄과 필러 주의는 여기로 합침
+   v25: 구역 이름 .sig → .sgn, 두 칸 .sg → .sgg (대표원장 구역의 span.sig · div.sg와 이름이 겹쳐 있었음). 끝에 예약 줄(.row) */
+.sgn{background:radial-gradient(70% 55% at 50% 0,rgba(197,160,89,.12),transparent 66%),var(--bg)}
+.sgn .sh{max-width:46em}
+.sgn .sh .big i{display:block;font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:.62em;letter-spacing:.01em;color:var(--champ);margin-top:.28em}
+.sgn .sh h2{font-size:clamp(22px,2.4vw,30px);color:var(--silver);font-weight:400}
+.sgn .sh .st{color:var(--mute);margin-top:16px;max-width:34em}
+.sgg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,72px) clamp(28px,5vw,80px);margin-top:clamp(44px,5.5vw,80px)}
+.sgg>article{border-top:1px solid var(--gold2);padding-top:28px}
+.sgg .sn{font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:clamp(36px,3.8vw,52px);line-height:1;color:var(--champ)}
+.sgg .sk{font-family:var(--ks);font-weight:500;font-size:19px;line-height:1.5;color:var(--ink);margin-top:14px}
+.sgg .sgl{font-family:var(--ks);font-size:17px;color:var(--silver);margin-top:4px}
+.sgg .an{margin-top:24px}
+.sgn .an-dl{margin-top:clamp(40px,5vw,64px)}
+.sgn .row{margin-top:clamp(26px,3vw,36px)}
+@media(max-width:900px){.sgg{grid-template-columns:minmax(0,1fr)}}
+/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 두 시그니처의 이름과 한 줄 소개만 보이고, 세부 설명(01~03)은 한 줄로 접어 둠. 마취 안내 · 주의 문장 · 예약 줄은 접지 않음 */
+@media(max-width:820px){.sgg .more>summary{margin-top:20px}}
+</style>
+<section class="band sgn" id="signature"><div class="wrap">
+  <div class="sh">
+    <p class="big" lang="en">SIGNATURE<i>Forehead &amp; Lips</i></p>
+    <h2 data-i="sg_h">Forehead Couture, lip volume and corners</h2>
+    <p class="st" data-i="sg_s">With filler, shape matters more than volume. The amount and shape you want are agreed in the consultation, and the head doctor shapes it by hand with the lines of your whole face in view.</p>
+  </div>
+  <div class="sgg">
+    <article>
+      <p class="sn" lang="en">Forehead Couture</p>
+      <h3 class="sk" data-i="sg_fh">Forehead Couture</h3>
+      <p class="sgl" data-i="fh_l">一人一手 · One person, one pair of hands</p>
+<p class="pz"><b>396,000</b><span class="u">KRW</span><small>Forehead filler 2cc, forehead and frown-line toxin and forehead skin toxin included</small></p>
+      <details class="more ms" open><summary><span data-i="mo_fh">Forehead Couture in detail</span><i class="fx"></i></summary><div class="mb">
+      <ol class="an">
+        <li><b>01</b><div><h3 data-i="fh1t">Shape before volume</h3><p data-i="fh1">The forehead is a wide surface, so even small differences show in its shape. Rather than putting in a lot at once, it is placed little by little along the curve.</p></div></li>
+        <li><b>02</b><div><h3 data-i="fh2t">Down to the surface</h3><p data-i="fh2">Afterwards the surface is checked by fingertip and smoothed evenly so that no edge stands out.</p></div></li>
+        <li><b>03</b><div><h3 data-i="fh3t">Guided by your own line</h3><p data-i="fh3">How much to fill is decided by the curve that already runs from above the brows to the sides of the forehead.</p></div></li>
+        <li><b>04</b><div><h3 data-i="fh4t">Lines and texture, too</h3><p data-i="fh4">Forehead Couture includes forehead and frown-line toxin and forehead skin toxin. The filler sets the shape, and the toxin and skin toxin refine the lines and skin texture alongside it.</p></div></li>
+      </ol>
+      </div></details>
+    </article>
+    <article>
+      <p class="sn" lang="en">Lips</p>
+      <h3 class="sk" data-i="sg_lp">Lip volume and corners</h3>
+      <p class="sgl" data-i="lp_h">Lip volume and mouth corners, together</p>
+<p class="pz"><b>319,000</b><span class="u">KRW</span><small>Lip volume, corner filler and corner toxin included</small></p>
+      <details class="more ms" open><summary><span data-i="mo_lp">Lip volume and corners in detail</span><i class="fx"></i></summary><div class="mb">
+      <ol class="an">
+        <li><b>01</b><div><h3 data-i="lp1t">Volume across the whole lip</h3><p data-i="lp1">You are asked first how much you would like; filler is then placed with the proportion of upper to lower lip and the lip line in view. If the amount could be too much for the lips, you are told why, along with a suitable range.</p></div></li>
+        <li><b>02</b><div><h3 data-i="lp2t">The shape of the corners</h3><p data-i="lp2">The corners are shaped with filler, and toxin is placed in the muscle that pulls them down.</p></div></li>
+        <li><b>03</b><div><h3 data-i="lp3t">How the mouth moves when you smile</h3><p data-i="lp3">If your gums show a good deal when you smile, we decide together in the consultation whether to add a toxin point.</p></div></li>
+      </ol>
+      </div></details>
+    </article>
+  </div>
+  <dl class="an-dl">
+    <div><dt class="eng">ANESTHESIA</dt><dd data-i="lp_an">The lips are sensitive, so to reduce pain they are numbed with cream and a local injection, and the filler used contains an anesthetic (lidocaine).</dd></div>
+  </dl>
+  <p class="an-nt" data-i="lp_ct">Filler can cause swelling or bruising, and in rare cases a complication in which a blood vessel is blocked. The lips swell and bruise especially easily, and if you have ever had cold sores (herpes) on your lips, please mention it at the consultation. After toxin at the mouth corners, expressions may feel unfamiliar for a while. The head doctor explains all this in person before treatment.</p>
+  <div class="row" data-only="ko en">
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sg_bk">Book Forehead Couture or a lip treatment</a>
+    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq">Ask on KakaoTalk</a>
+  </div>
+  <div class="row" data-only="zh">
+    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx">Consult on WeChat</button>
+    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_price">See the price list</a>
+  </div>
+</div></section>
+
+
+<style>
+.sets{background:var(--lac)}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.tier{position:relative;border:1px solid var(--line2);background:linear-gradient(180deg,var(--panel),#0a0908);padding:32px 28px 28px;display:flex;flex-direction:column}
+.tt{display:flex;justify-content:space-between;align-items:flex-start}
+.tt .n{font-family:"Marcellus",serif;font-size:clamp(88px,9.5vw,132px);line-height:.8;color:var(--champ)}
+.tier h3{font-family:var(--ks);font-weight:500;font-size:23px;margin-top:22px;line-height:1.3}
+.tier .for{color:var(--mute);font-size:14.5px;margin-top:4px}
+.tier ol{margin-top:22px;border-top:1px solid var(--line2);counter-reset:r}
+.tier ol>li{counter-increment:r;display:grid;grid-template-columns:28px minmax(0,1fr);padding:13px 0;border-bottom:1px solid var(--line)}
+.tier ol>li::before{content:counter(r);font-family:"Marcellus",serif;color:var(--gold2);font-size:17px;line-height:1.7}
+.tier small{display:block;color:var(--mute);font-size:13.5px;line-height:1.6}
+.opt{margin-top:12px;display:grid;gap:10px}
+.opt dt{font-size:12.5px;color:var(--gold2);line-height:1.5}
+.opt dd{font-size:14.5px;color:var(--silver);line-height:1.6}
+.tier .end{margin-top:auto;padding-top:24px;display:grid;gap:18px}
+.row .tl{align-self:center;margin-left:10px;white-space:normal}
+@media(max-width:600px){.row .tl{margin-left:0}}
+.tier .cx{font-size:13.5px;color:var(--silver)}
+.tier .btn{width:100%}
+.tier.rec{border-color:var(--gold);background:linear-gradient(180deg,#1f1a11,#0c0b09);box-shadow:0 34px 90px -50px rgba(197,160,89,.3)}
+.tier .tag{position:absolute;top:0;right:24px;transform:translateY(-50%);background:#0e0c09;border:1px solid var(--gold);color:var(--gold);font-size:12.5px;font-weight:400;letter-spacing:.14em;padding:3px 14px;line-height:1.6}
+.snote{margin:32px 0 20px;color:var(--mute);font-size:14.5px;max-width:46em}
+@media(max-width:980px){.tiers{grid-template-columns:minmax(0,1fr)}}
+/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 3종 · 4종 · 5종이 한눈에 들어오게 — 숫자를 이름 왼쪽에 작게 두고 구성은 한 줄로 접어 둠. 대표 구성인 4종만 펼쳐 둠(data-keep) */
+@media(max-width:820px){
+.tier{display:block;padding:30px 22px 22px}
+.tier>.tt{position:absolute;left:22px;top:30px}
+.tier .tt .n{font-size:64px;line-height:.86}
+.tier>h3{margin:0 0 0 60px;font-size:21px}
+.tier>.for{margin:3px 0 0 60px;min-height:27px}
+.tier>.end{margin-top:0;padding-top:16px}
+.tier>.end:empty{display:none}
+.tier>.more{margin-top:18px}
+.tier .more>summary{margin-top:0;min-height:52px}
+}
+</style>
+
+
+
+<style>
+.bodyb{background:radial-gradient(70% 110% at 100% 0,rgba(197,160,89,.13),transparent 62%),var(--lac)}
+.bg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(24px,6vw,96px);align-items:center}
+.bodyb h2{font-size:clamp(42px,6.6vw,92px);line-height:1.1;letter-spacing:-.03em}
+/* v33 영어 제목 'Seungmuwon Jusa'는 두 단(821px 이상)에서 왼쪽 단보다 길어 단어 중간에서 줄이 바뀌었다(실제 브라우저 1024, 1280, 1920에서 확인).
+   글씨 크기를 왼쪽 단 너비에서 계산해 'Seungmuwon'이 늘 한 줄에 들어가게 한다(제목은 Seungmuwon / Jusa 두 줄).
+   왼쪽 단 = (min(화면,1240) - 좌우 여백(.wrap과 같은 값, v34부터 96px에서 멈춤) × 2 - 단 사이 간격) / 2, 낱말 너비는 글씨 크기의 약 6.4배라 7.1배로 넉넉히 나눔(스크롤바 너비와 글꼴 차이를 견디게 7%쯤 여유) */
+@media(min-width:821px){html[data-lang=en] .bodyb h2{font-size:clamp(36px,calc((min(100vw,1240px) - 2 * clamp(20px,5vw,96px) - clamp(24px,6vw,96px)) / 14.2),68px);letter-spacing:-.02em}}
+.reg{margin-top:20px;color:var(--champ);font-size:14.5px;max-width:26em}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:26px 0 22px;border-top:1px solid var(--line2)}
+.areas li{padding:13px 0 12px;border-bottom:1px solid var(--line);font-family:var(--ks);font-size:16px;color:var(--ink);line-height:1.5}
+.areas li small{display:block;margin-top:2px;font-family:var(--sans);font-size:13px;color:var(--mute)}
+@media(max-width:480px){.areas{grid-template-columns:minmax(0,1fr)}}
+.reg .rn{display:block;margin-top:8px;font-size:13px;letter-spacing:.08em;color:var(--brass)}
+.also{color:var(--mute);font-size:14.5px;margin-bottom:26px}
+/* 2026-12-15 대표원장이 직접 지방층을 보고 정한다는 문단 */
+.bdoc{margin-top:18px;padding-left:16px;border-left:1px solid var(--brass);color:var(--ink);font-size:15.5px;max-width:33em}
+.sil{margin:clamp(24px,3vw,40px) 0 0;max-width:400px}
+.sil img{display:block;width:100%;height:auto}
+.sil figcaption{margin-top:2px;color:var(--dim);font-size:12.5px;line-height:1.6;text-align:center}
+@media(max-width:820px){.bg2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bodyb" id="body"><div class="wrap bg2">
+  <div>
+    <h2 data-i="b_h">Seungmuwon Jusa</h2>
+    <p class="reg" data-i="b_reg">'Seungmuwon Jusa' (승무원주사) is TOXME's own brand and a registered trademark in Korea.<span class='rn'>Reg. No. 41-0361014</span></p>
+    <figure class="sil"><img src="body.jpg" width="1120" height="1400" loading="lazy" decoding="async" alt=""><figcaption data-i="b_cap">Styled image, not a treatment result.</figcaption></figure>
+  </div>
+  <div>
+    <p class="lead" data-i="b_lead">A body injection for the lines of the arms, thighs, bra-line, belly and upper back. Knee and ankle treatments include 100 units of toxin.</p>
+    <p class="bdoc" data-i="b_doc">The head doctor personally checks the thickness and distribution of the fat under the skin, looks at the line of the whole body, and decides where and how much to inject for each area. From the consultation to the last injection, the head doctor does it personally.</p>
+<p class="pz"><b>121,000</b><span class="u">KRW</span><small>Per area · knees and ankles KRW 143,000 with 100u toxin</small></p>
+    <details class="more" open><summary><span data-i="mo_bd">Areas treated</span><i class="fx"></i></summary><div class="mb">
+    <ul class="areas"><li data-i="ar1">Arms<small>front and back</small></li><li data-i="ar2">Thighs<small>inner · outer · beside the knee</small></li><li data-i="ar3">Bra-line<small>the whole back · along the bra-line</small></li><li data-i="ar4">Belly<small>front · sides · back of the waist, 360° with the love handles</small></li><li data-i="ar5">Upper back</li><li data-i="ar6">Knees · ankles<small>with 100 units of toxin</small></li></ul>
+    <p class="also" data-i="b_also">Calf and trapezius toxin are also available for body lines.</p>
+    </div></details>
+    <div class="row">
+      <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="b_cta">Book Seungmuwon Jusa</a>
+      <a class="btn" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-only="zh" data-i="b_price">See the price list</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="orn" aria-hidden="true"><svg viewBox="0 0 2954 444"><use href="#lg-f"/></svg></div>
+
+<style>
+.idx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,76px)}
+.idx h3{font-family:var(--ks);font-weight:500;font-size:15px;color:var(--gold2);padding-bottom:14px;border-bottom:1px solid var(--brass)}
+.idx li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.idx .q{font-family:var(--ks);font-weight:500;font-size:18px;line-height:1.5}
+.idx .a b{font-weight:500;color:var(--champ);display:block}
+.idx .a small{display:block;color:var(--mute);font-size:13.5px;line-height:1.65;margin-top:3px}
+@media(max-width:980px){.idx{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.idx li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fold" id="concern"><div class="wrap">
+ <details>
+  <summary><h2 data-i="q_h">Find by concern</h2><i class="fx" aria-hidden="true"></i></summary>
+  <div class="fb">
+   <p class="lead" data-i="q_lead">You don't need to know the treatment names. Tell us what bothers you and the head doctor will choose what fits.</p>
+  <div class="idx">
+    <div><h3 data-i="qc1">Skin</h3><ul>
+      <li><p class="q" data-i="q1">Dryness · dullness · pores · texture</p><p class="a"><b data-i="a1">SEUMUL YEONGI</b><small data-i="s1">Texture, hydration, firmness and tone in one visit</small></p></li>
+      <li><p class="q" data-i="q2">Fine lines · renewal · hydration</p><p class="a"><b data-i="a2">Seumul Yeongi + Rejuran HB+</b><small data-i="s2">or Rejuran Black · PN booster</small></p></li>
+      <li><p class="q" data-i="q3">Sagging · firmness · thin skin</p><p class="a"><b data-i="a3">Seumul Yeongi + Re2O</b><small data-i="s3">or GOURI · CellREDM</small></p></li>
+      <li><p class="q" data-i="q4">Pores · acne scars</p><p class="a"><b data-i="a4">Juvelook</b><small data-i="s4">ask about Seumul Yeongi for overall texture</small></p></li>
+      <li><p class="q" data-i="q5">Before an important day · down to the neckline</p><p class="a"><b data-i="a5">Skin Couture</b><small data-i="s5">Seumul Yeongi on face and neck, with boosters, lifting and contouring</small></p></li>
+    </ul></div>
+    <div><h3 data-i="qc2">Contour · body</h3><ul>
+      <li><p class="q" data-i="q6">Forehead, frown and eye lines</p><p class="a"><b data-i="a6">Full-face toxin, 12 areas</b><small data-i="s6">For pores and texture too, full-face skin toxin includes the wrinkle toxin</small></p></li>
+      <li><p class="q" data-i="q7">Square jaw · double chin · facial contour</p><p class="a"><b data-i="a7">Contour upgrade set</b><small data-i="s7">Full contour injection + jaw toxin + jawline lifting toxin</small></p></li>
+      <li><p class="q" data-i="q8">Fullness beside the mouth</p><p class="a"><b data-i="a8">Jowl lifting set</b><small data-i="s8">Sculpting shot + jawline lifting toxin · only if suitable after consultation</small></p></li>
+      <li><p class="q" data-i="q9">Horizontal neck lines</p><p class="a"><b data-i="a9">Swan-neck set</b><small data-i="s9">Neck skin toxin + neck water-glow</small></p></li>
+      <li><p class="q" data-i="q10">Arms · thighs · belly · upper back</p><p class="a"><b data-i="a10">Seungmuwon Jusa body injection</b><small data-i="s10">Also for the bra-line, knees and ankles</small></p></li>
+      <li><p class="q" data-i="q11">Calf muscle · shoulder line</p><p class="a"><b data-i="a11">Calf / trapezius toxin</b><small data-i="s11">200u · 300u · product chosen after consultation</small></p></li>
+    </ul></div>
+  </div>
+  </div>
+ </details>
+</div></section>
+
+<style>
 .pg{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:36px clamp(28px,6vw,100px)}
 .big{font-family:"Marcellus",serif;font-size:clamp(34px,5.4vw,70px);line-height:1.1;color:var(--gold);letter-spacing:.03em;margin-bottom:24px}
 .pg>div{align-self:start;position:sticky;top:112px}
@@ -489,79 +684,6 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
     </div>
   </div>
   </div></details>
-</div></section>
-
-<style>
-/* v26: 입술 칸의 이름을 병원 시그니처 "볼륨입꼬리"로(원장님 2026-12-11 23:17) — 입술 전체 볼륨 + 입꼬리 모양 + 입꼬리 보톡스를 함께 하는 구성,
-   웃을 때 잇몸이 많이 보이면 상담에서 보톡스 자리를 더할지 정함. 결과 약속 없이 과정만, 보톡스 주의 문장을 함께 둠 */
-/* v24 SIGNATURE(원장님 2026-12-11 21:46) — 대표 시술 두 가지, 이마 필러 · 입술 필러를 한 구역에 두 칸으로.
-   대표원장 바로 다음에 둠(손 → 그 손의 대표 시술 → 마취 · 기록). 평판 · 최상급('유명한 · 제일'), 결과 약속('매끈하게 · 자연스럽게') 없이 과정만.
-   입술 마취는 크림 + 주사, 필러에 리도카인. 맞춤 용량 구역에 있던 FILLER 줄과 필러 주의는 여기로 합침
-   v25: 구역 이름 .sig → .sgn, 두 칸 .sg → .sgg (대표원장 구역의 span.sig · div.sg와 이름이 겹쳐 있었음). 끝에 예약 줄(.row) */
-.sgn{background:radial-gradient(70% 55% at 50% 0,rgba(197,160,89,.12),transparent 66%),var(--bg)}
-.sgn .sh{max-width:46em}
-.sgn .sh .big i{display:block;font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:.62em;letter-spacing:.01em;color:var(--champ);margin-top:.28em}
-.sgn .sh h2{font-size:clamp(22px,2.4vw,30px);color:var(--silver);font-weight:400}
-.sgn .sh .st{color:var(--mute);margin-top:16px;max-width:34em}
-.sgg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,72px) clamp(28px,5vw,80px);margin-top:clamp(44px,5.5vw,80px)}
-.sgg>article{border-top:1px solid var(--gold2);padding-top:28px}
-.sgg .sn{font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:clamp(36px,3.8vw,52px);line-height:1;color:var(--champ)}
-.sgg .sk{font-family:var(--ks);font-weight:500;font-size:19px;line-height:1.5;color:var(--ink);margin-top:14px}
-.sgg .sgl{font-family:var(--ks);font-size:17px;color:var(--silver);margin-top:4px}
-.sgg .an{margin-top:24px}
-.sgn .an-dl{margin-top:clamp(40px,5vw,64px)}
-.sgn .row{margin-top:clamp(26px,3vw,36px)}
-@media(max-width:900px){.sgg{grid-template-columns:minmax(0,1fr)}}
-/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 두 시그니처의 이름과 한 줄 소개만 보이고, 세부 설명(01~03)은 한 줄로 접어 둠. 마취 안내 · 주의 문장 · 예약 줄은 접지 않음 */
-@media(max-width:820px){.sgg .more>summary{margin-top:20px}}
-</style>
-<section class="band sgn" id="signature"><div class="wrap">
-  <div class="sh">
-    <p class="big" lang="en">SIGNATURE<i>Forehead &amp; Lips</i></p>
-    <h2 data-i="sg_h">Forehead Couture, lip volume and corners</h2>
-    <p class="st" data-i="sg_s">With filler, shape matters more than volume. The amount and shape you want are agreed in the consultation, and the head doctor shapes it by hand with the lines of your whole face in view.</p>
-  </div>
-  <div class="sgg">
-    <article>
-      <p class="sn" lang="en">Forehead Couture</p>
-      <h3 class="sk" data-i="sg_fh">Forehead Couture</h3>
-      <p class="sgl" data-i="fh_l">一人一手 · One person, one pair of hands</p>
-<p class="pz"><b>396,000</b><span class="u">KRW</span><small>Forehead filler 2cc, forehead and frown-line toxin and forehead skin toxin included</small></p>
-      <details class="more ms" open><summary><span data-i="mo_fh">Forehead Couture in detail</span><i class="fx"></i></summary><div class="mb">
-      <ol class="an">
-        <li><b>01</b><div><h3 data-i="fh1t">Shape before volume</h3><p data-i="fh1">The forehead is a wide surface, so even small differences show in its shape. Rather than putting in a lot at once, it is placed little by little along the curve.</p></div></li>
-        <li><b>02</b><div><h3 data-i="fh2t">Down to the surface</h3><p data-i="fh2">Afterwards the surface is checked by fingertip and smoothed evenly so that no edge stands out.</p></div></li>
-        <li><b>03</b><div><h3 data-i="fh3t">Guided by your own line</h3><p data-i="fh3">How much to fill is decided by the curve that already runs from above the brows to the sides of the forehead.</p></div></li>
-        <li><b>04</b><div><h3 data-i="fh4t">Lines and texture, too</h3><p data-i="fh4">Forehead Couture includes forehead and frown-line toxin and forehead skin toxin. The filler sets the shape, and the toxin and skin toxin refine the lines and skin texture alongside it.</p></div></li>
-      </ol>
-      </div></details>
-    </article>
-    <article>
-      <p class="sn" lang="en">Lips</p>
-      <h3 class="sk" data-i="sg_lp">Lip volume and corners</h3>
-      <p class="sgl" data-i="lp_h">Lip volume and mouth corners, together</p>
-<p class="pz"><b>319,000</b><span class="u">KRW</span><small>Lip volume, corner filler and corner toxin included</small></p>
-      <details class="more ms" open><summary><span data-i="mo_lp">Lip volume and corners in detail</span><i class="fx"></i></summary><div class="mb">
-      <ol class="an">
-        <li><b>01</b><div><h3 data-i="lp1t">Volume across the whole lip</h3><p data-i="lp1">You are asked first how much you would like; filler is then placed with the proportion of upper to lower lip and the lip line in view. If the amount could be too much for the lips, you are told why, along with a suitable range.</p></div></li>
-        <li><b>02</b><div><h3 data-i="lp2t">The shape of the corners</h3><p data-i="lp2">The corners are shaped with filler, and toxin is placed in the muscle that pulls them down.</p></div></li>
-        <li><b>03</b><div><h3 data-i="lp3t">How the mouth moves when you smile</h3><p data-i="lp3">If your gums show a good deal when you smile, we decide together in the consultation whether to add a toxin point.</p></div></li>
-      </ol>
-      </div></details>
-    </article>
-  </div>
-  <dl class="an-dl">
-    <div><dt class="eng">ANESTHESIA</dt><dd data-i="lp_an">The lips are sensitive, so to reduce pain they are numbed with cream and a local injection, and the filler used contains an anesthetic (lidocaine).</dd></div>
-  </dl>
-  <p class="an-nt" data-i="lp_ct">Filler can cause swelling or bruising, and in rare cases a complication in which a blood vessel is blocked. The lips swell and bruise especially easily, and if you have ever had cold sores (herpes) on your lips, please mention it at the consultation. After toxin at the mouth corners, expressions may feel unfamiliar for a while. The head doctor explains all this in person before treatment.</p>
-  <div class="row" data-only="ko en">
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sg_bk">Book Forehead Couture or a lip treatment</a>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq">Ask on KakaoTalk</a>
-  </div>
-  <div class="row" data-only="zh">
-    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx">Consult on WeChat</button>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_price">See the price list</a>
-  </div>
 </div></section>
 
 <style>
@@ -719,90 +841,6 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 </div></section>
 
 
-<style>
-.sets{background:var(--lac)}
-.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
-.tier{position:relative;border:1px solid var(--line2);background:linear-gradient(180deg,var(--panel),#0a0908);padding:32px 28px 28px;display:flex;flex-direction:column}
-.tt{display:flex;justify-content:space-between;align-items:flex-start}
-.tt .n{font-family:"Marcellus",serif;font-size:clamp(88px,9.5vw,132px);line-height:.8;color:var(--champ)}
-.tier h3{font-family:var(--ks);font-weight:500;font-size:23px;margin-top:22px;line-height:1.3}
-.tier .for{color:var(--mute);font-size:14.5px;margin-top:4px}
-.tier ol{margin-top:22px;border-top:1px solid var(--line2);counter-reset:r}
-.tier ol>li{counter-increment:r;display:grid;grid-template-columns:28px minmax(0,1fr);padding:13px 0;border-bottom:1px solid var(--line)}
-.tier ol>li::before{content:counter(r);font-family:"Marcellus",serif;color:var(--gold2);font-size:17px;line-height:1.7}
-.tier small{display:block;color:var(--mute);font-size:13.5px;line-height:1.6}
-.opt{margin-top:12px;display:grid;gap:10px}
-.opt dt{font-size:12.5px;color:var(--gold2);line-height:1.5}
-.opt dd{font-size:14.5px;color:var(--silver);line-height:1.6}
-.tier .end{margin-top:auto;padding-top:24px;display:grid;gap:18px}
-.row .tl{align-self:center;margin-left:10px;white-space:normal}
-@media(max-width:600px){.row .tl{margin-left:0}}
-.tier .cx{font-size:13.5px;color:var(--silver)}
-.tier .btn{width:100%}
-.tier.rec{border-color:var(--gold);background:linear-gradient(180deg,#1f1a11,#0c0b09);box-shadow:0 34px 90px -50px rgba(197,160,89,.3)}
-.tier .tag{position:absolute;top:0;right:24px;transform:translateY(-50%);background:#0e0c09;border:1px solid var(--gold);color:var(--gold);font-size:12.5px;font-weight:400;letter-spacing:.14em;padding:3px 14px;line-height:1.6}
-.snote{margin:32px 0 20px;color:var(--mute);font-size:14.5px;max-width:46em}
-@media(max-width:980px){.tiers{grid-template-columns:minmax(0,1fr)}}
-/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 3종 · 4종 · 5종이 한눈에 들어오게 — 숫자를 이름 왼쪽에 작게 두고 구성은 한 줄로 접어 둠. 대표 구성인 4종만 펼쳐 둠(data-keep) */
-@media(max-width:820px){
-.tier{display:block;padding:30px 22px 22px}
-.tier>.tt{position:absolute;left:22px;top:30px}
-.tier .tt .n{font-size:64px;line-height:.86}
-.tier>h3{margin:0 0 0 60px;font-size:21px}
-.tier>.for{margin:3px 0 0 60px;min-height:27px}
-.tier>.end{margin-top:0;padding-top:16px}
-.tier>.end:empty{display:none}
-.tier>.more{margin-top:18px}
-.tier .more>summary{margin-top:0;min-height:52px}
-}
-</style>
-
-
-
-<style>
-.bodyb{background:radial-gradient(70% 110% at 100% 0,rgba(197,160,89,.13),transparent 62%),var(--lac)}
-.bg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(24px,6vw,96px);align-items:center}
-.bodyb h2{font-size:clamp(42px,6.6vw,92px);line-height:1.1;letter-spacing:-.03em}
-/* v33 영어 제목 'Seungmuwon Jusa'는 두 단(821px 이상)에서 왼쪽 단보다 길어 단어 중간에서 줄이 바뀌었다(실제 브라우저 1024, 1280, 1920에서 확인).
-   글씨 크기를 왼쪽 단 너비에서 계산해 'Seungmuwon'이 늘 한 줄에 들어가게 한다(제목은 Seungmuwon / Jusa 두 줄).
-   왼쪽 단 = (min(화면,1240) - 좌우 여백(.wrap과 같은 값, v34부터 96px에서 멈춤) × 2 - 단 사이 간격) / 2, 낱말 너비는 글씨 크기의 약 6.4배라 7.1배로 넉넉히 나눔(스크롤바 너비와 글꼴 차이를 견디게 7%쯤 여유) */
-@media(min-width:821px){html[data-lang=en] .bodyb h2{font-size:clamp(36px,calc((min(100vw,1240px) - 2 * clamp(20px,5vw,96px) - clamp(24px,6vw,96px)) / 14.2),68px);letter-spacing:-.02em}}
-.reg{margin-top:20px;color:var(--champ);font-size:14.5px;max-width:26em}
-.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:26px 0 22px;border-top:1px solid var(--line2)}
-.areas li{padding:13px 0 12px;border-bottom:1px solid var(--line);font-family:var(--ks);font-size:16px;color:var(--ink);line-height:1.5}
-.areas li small{display:block;margin-top:2px;font-family:var(--sans);font-size:13px;color:var(--mute)}
-@media(max-width:480px){.areas{grid-template-columns:minmax(0,1fr)}}
-.reg .rn{display:block;margin-top:8px;font-size:13px;letter-spacing:.08em;color:var(--brass)}
-.also{color:var(--mute);font-size:14.5px;margin-bottom:26px}
-/* 2026-12-15 대표원장이 직접 지방층을 보고 정한다는 문단 */
-.bdoc{margin-top:18px;padding-left:16px;border-left:1px solid var(--brass);color:var(--ink);font-size:15.5px;max-width:33em}
-.sil{margin:clamp(24px,3vw,40px) 0 0;max-width:400px}
-.sil img{display:block;width:100%;height:auto}
-.sil figcaption{margin-top:2px;color:var(--dim);font-size:12.5px;line-height:1.6;text-align:center}
-@media(max-width:820px){.bg2{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band bodyb" id="body"><div class="wrap bg2">
-  <div>
-    <h2 data-i="b_h">Seungmuwon Jusa</h2>
-    <p class="reg" data-i="b_reg">'Seungmuwon Jusa' (승무원주사) is TOXME's own brand and a registered trademark in Korea.<span class='rn'>Reg. No. 41-0361014</span></p>
-    <figure class="sil"><img src="body.jpg" width="1120" height="1400" loading="lazy" decoding="async" alt=""><figcaption data-i="b_cap">Styled image, not a treatment result.</figcaption></figure>
-  </div>
-  <div>
-    <p class="lead" data-i="b_lead">A body injection for the lines of the arms, thighs, bra-line, belly and upper back. Knee and ankle treatments include 100 units of toxin.</p>
-    <p class="bdoc" data-i="b_doc">The head doctor personally checks the thickness and distribution of the fat under the skin, looks at the line of the whole body, and decides where and how much to inject for each area. From the consultation to the last injection, the head doctor does it personally.</p>
-<p class="pz"><b>121,000</b><span class="u">KRW</span><small>Per area · knees and ankles KRW 143,000 with 100u toxin</small></p>
-    <details class="more" open><summary><span data-i="mo_bd">Areas treated</span><i class="fx"></i></summary><div class="mb">
-    <ul class="areas"><li data-i="ar1">Arms<small>front and back</small></li><li data-i="ar2">Thighs<small>inner · outer · beside the knee</small></li><li data-i="ar3">Bra-line<small>the whole back · along the bra-line</small></li><li data-i="ar4">Belly<small>front · sides · back of the waist, 360° with the love handles</small></li><li data-i="ar5">Upper back</li><li data-i="ar6">Knees · ankles<small>with 100 units of toxin</small></li></ul>
-    <p class="also" data-i="b_also">Calf and trapezius toxin are also available for body lines.</p>
-    </div></details>
-    <div class="row">
-      <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="b_cta">Book Seungmuwon Jusa</a>
-      <a class="btn" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-only="zh" data-i="b_price">See the price list</a>
-    </div>
-  </div>
-</div></section>
-
-
 
 <style>
 .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(34px,5vw,64px);border-top:1px solid var(--line2);counter-reset:f}
@@ -852,44 +890,6 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
     <li><span class="fw" data-i="f_by">Head doctor</span><b data-i="f4t">Payment · aftercare</b><p data-i="f4">You settle the quoted price with the head doctor in person (overseas cards such as UnionPay and Visa are accepted), and each aftercare point is explained to you one by one.</p></li>
     <li><b data-i="f6t">Next-day follow-up</b><p data-i="f6">The day after your treatment we send a message to ask how you are. If anything bothers you, reply on KakaoTalk or WeChat and the head doctor answers personally.</p></li>
   </ol>
-</div></section>
-
-<div class="orn" aria-hidden="true"><svg viewBox="0 0 2954 444"><use href="#lg-f"/></svg></div>
-
-<style>
-.idx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,76px)}
-.idx h3{font-family:var(--ks);font-weight:500;font-size:15px;color:var(--gold2);padding-bottom:14px;border-bottom:1px solid var(--brass)}
-.idx li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
-.idx .q{font-family:var(--ks);font-weight:500;font-size:18px;line-height:1.5}
-.idx .a b{font-weight:500;color:var(--champ);display:block}
-.idx .a small{display:block;color:var(--mute);font-size:13.5px;line-height:1.65;margin-top:3px}
-@media(max-width:980px){.idx{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.idx li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band fold" id="concern"><div class="wrap">
- <details>
-  <summary><h2 data-i="q_h">Find by concern</h2><i class="fx" aria-hidden="true"></i></summary>
-  <div class="fb">
-   <p class="lead" data-i="q_lead">You don't need to know the treatment names. Tell us what bothers you and the head doctor will choose what fits.</p>
-  <div class="idx">
-    <div><h3 data-i="qc1">Skin</h3><ul>
-      <li><p class="q" data-i="q1">Dryness · dullness · pores · texture</p><p class="a"><b data-i="a1">SEUMUL YEONGI</b><small data-i="s1">Texture, hydration, firmness and tone in one visit</small></p></li>
-      <li><p class="q" data-i="q2">Fine lines · renewal · hydration</p><p class="a"><b data-i="a2">Seumul Yeongi + Rejuran HB+</b><small data-i="s2">or Rejuran Black · PN booster</small></p></li>
-      <li><p class="q" data-i="q3">Sagging · firmness · thin skin</p><p class="a"><b data-i="a3">Seumul Yeongi + Re2O</b><small data-i="s3">or GOURI · CellREDM</small></p></li>
-      <li><p class="q" data-i="q4">Pores · acne scars</p><p class="a"><b data-i="a4">Juvelook</b><small data-i="s4">ask about Seumul Yeongi for overall texture</small></p></li>
-      <li><p class="q" data-i="q5">Before an important day · down to the neckline</p><p class="a"><b data-i="a5">Skin Couture</b><small data-i="s5">Seumul Yeongi on face and neck, with boosters, lifting and contouring</small></p></li>
-    </ul></div>
-    <div><h3 data-i="qc2">Contour · body</h3><ul>
-      <li><p class="q" data-i="q6">Forehead, frown and eye lines</p><p class="a"><b data-i="a6">Full-face toxin, 12 areas</b><small data-i="s6">For pores and texture too, full-face skin toxin includes the wrinkle toxin</small></p></li>
-      <li><p class="q" data-i="q7">Square jaw · double chin · facial contour</p><p class="a"><b data-i="a7">Contour upgrade set</b><small data-i="s7">Full contour injection + jaw toxin + jawline lifting toxin</small></p></li>
-      <li><p class="q" data-i="q8">Fullness beside the mouth</p><p class="a"><b data-i="a8">Jowl lifting set</b><small data-i="s8">Sculpting shot + jawline lifting toxin · only if suitable after consultation</small></p></li>
-      <li><p class="q" data-i="q9">Horizontal neck lines</p><p class="a"><b data-i="a9">Swan-neck set</b><small data-i="s9">Neck skin toxin + neck water-glow</small></p></li>
-      <li><p class="q" data-i="q10">Arms · thighs · belly · upper back</p><p class="a"><b data-i="a10">Seungmuwon Jusa body injection</b><small data-i="s10">Also for the bra-line, knees and ankles</small></p></li>
-      <li><p class="q" data-i="q11">Calf muscle · shoulder line</p><p class="a"><b data-i="a11">Calf / trapezius toxin</b><small data-i="s11">200u · 300u · product chosen after consultation</small></p></li>
-    </ul></div>
-  </div>
-  </div>
- </details>
 </div></section>
 
 <style>

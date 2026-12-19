@@ -152,12 +152,12 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
   <a class="logo" href="#top" aria-label="TOXME CLINIC"><svg viewBox="0 0 3079 742" aria-hidden="true"><use href="#lg-w"/></svg></a>
   <nav class="nav" aria-label="주요 메뉴">
     <a href="#sumul" data-i="n_set">스물연기</a>
+    <a href="#skintox" data-i="n_stx">스킨톡스</a>
     <a href="#signature" class="nx2" data-i="n_lip">이마 쿠튀르 · 볼륨입꼬리</a>
     <a href="#concern" data-i="n_con">고민별 추천</a>
     <a href="#body" data-i="n_body">승무원주사</a>
     <a href="#program" data-i="n_prog">전체 시술</a>
     <a href="#doctor" class="nx" data-i="n_doc">대표원장</a>
-    <a href="#anesthesia" class="nx" data-i="n_anes">3단계 마취</a>
     <a href="#visit" data-i="n_visit">오시는 길</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
@@ -172,12 +172,12 @@ html[data-lang=ko] [data-only]:not([data-only~=ko]),html[data-lang=zh] [data-onl
 </div></header>
 <nav class="qnav" aria-label="바로 가기">
   <a href="#sumul" data-i="n_set">스물연기</a>
+  <a href="#skintox" data-i="n_stx">스킨톡스</a>
   <a href="#signature" data-i="n_lip">이마 쿠튀르 · 볼륨입꼬리</a>
   <a href="#concern" data-i="n_con">고민별 추천</a>
   <a href="#body" data-i="n_body">승무원주사</a>
   <a href="#program" data-i="n_prog">전체 시술</a>
   <a href="#doctor" data-i="n_doc">대표원장</a>
-  <a href="#anesthesia" data-i="n_anes">3단계 마취</a>
   <a href="#visit" data-i="n_visit">오시는 길</a>
 </nav>
 
@@ -377,6 +377,201 @@ el.forEach(function(e){e.textContent=t})})();
 </div></section>
 
 <style>
+/* v26: 입술 칸의 이름을 병원 시그니처 "볼륨입꼬리"로(원장님 2026-12-11 23:17) — 입술 전체 볼륨 + 입꼬리 모양 + 입꼬리 보톡스를 함께 하는 구성,
+   웃을 때 잇몸이 많이 보이면 상담에서 보톡스 자리를 더할지 정함. 결과 약속 없이 과정만, 보톡스 주의 문장을 함께 둠 */
+/* v24 SIGNATURE(원장님 2026-12-11 21:46) — 대표 시술 두 가지, 이마 필러 · 입술 필러를 한 구역에 두 칸으로.
+   대표원장 바로 다음에 둠(손 → 그 손의 대표 시술 → 마취 · 기록). 평판 · 최상급('유명한 · 제일'), 결과 약속('매끈하게 · 자연스럽게') 없이 과정만.
+   입술 마취는 크림 + 주사, 필러에 리도카인. 맞춤 용량 구역에 있던 FILLER 줄과 필러 주의는 여기로 합침
+   v25: 구역 이름 .sig → .sgn, 두 칸 .sg → .sgg (대표원장 구역의 span.sig · div.sg와 이름이 겹쳐 있었음). 끝에 예약 줄(.row) */
+.sgn{background:radial-gradient(70% 55% at 50% 0,rgba(197,160,89,.12),transparent 66%),var(--bg)}
+.sgn .sh{max-width:46em}
+.sgn .sh .big i{display:block;font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:.62em;letter-spacing:.01em;color:var(--champ);margin-top:.28em}
+.sgn .sh h2{font-size:clamp(22px,2.4vw,30px);color:var(--silver);font-weight:400}
+.sgn .sh .st{color:var(--mute);margin-top:16px;max-width:34em}
+.sgg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,72px) clamp(28px,5vw,80px);margin-top:clamp(44px,5.5vw,80px)}
+.sgg>article{border-top:1px solid var(--gold2);padding-top:28px}
+.sgg .sn{font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:clamp(36px,3.8vw,52px);line-height:1;color:var(--champ)}
+.sgg .sk{font-family:var(--ks);font-weight:500;font-size:19px;line-height:1.5;color:var(--ink);margin-top:14px}
+.sgg .sgl{font-family:var(--ks);font-size:17px;color:var(--silver);margin-top:4px}
+.sgg .an{margin-top:24px}
+.sgn .an-dl{margin-top:clamp(40px,5vw,64px)}
+.sgn .row{margin-top:clamp(26px,3vw,36px)}
+@media(max-width:900px){.sgg{grid-template-columns:minmax(0,1fr)}}
+/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 두 시그니처의 이름과 한 줄 소개만 보이고, 세부 설명(01~03)은 한 줄로 접어 둠. 마취 안내 · 주의 문장 · 예약 줄은 접지 않음 */
+@media(max-width:820px){.sgg .more>summary{margin-top:20px}}
+</style>
+<section class="band sgn" id="signature"><div class="wrap">
+  <div class="sh">
+    <p class="big" lang="en">SIGNATURE<i>Forehead &amp; Lips</i></p>
+    <h2 data-i="sg_h">이마 쿠튀르와 볼륨입꼬리</h2>
+    <p class="st" data-i="sg_s">필러는 양보다 모양입니다. 원하시는 양과 모양을 상담에서 함께 정하고, 얼굴 전체의 선을 보며 대표원장이 직접 모양을 잡습니다.</p>
+  </div>
+  <div class="sgg">
+    <article>
+      <p class="sn" lang="en">Forehead Couture</p>
+      <h3 class="sk" data-i="sg_fh">이마 쿠튀르</h3>
+      <p class="sgl" data-i="fh_l">一人一手, 한 사람의 이마를 한 사람의 손으로 오롯이</p>
+<p class="pz"><b>396,000</b><span class="u">원</span><small>이마 필러 2cc · 이마 · 미간 보톡스 · 이마 스킨톡스 포함</small></p>
+      <details class="more ms" open><summary><span data-i="mo_fh">이마 쿠튀르 자세히 보기</span><i class="fx"></i></summary><div class="mb">
+      <ol class="an">
+        <li><b>01</b><div><h3 data-i="fh1t">용량보다 형태</h3><p data-i="fh1">이마는 넓은 면이라 작은 차이도 모양으로 드러납니다. 한 번에 많이 넣기보다, 곡선을 따라 조금씩 나누어 넣습니다.</p></div></li>
+        <li><b>02</b><div><h3 data-i="fh2t">표면의 결까지</h3><p data-i="fh2">넣은 뒤에는 손끝으로 표면을 살피며, 경계가 도드라지지 않도록 고르게 다듬습니다.</p></div></li>
+        <li><b>03</b><div><h3 data-i="fh3t">원래의 선을 기준으로</h3><p data-i="fh3">채우는 양은 눈썹 위에서 옆이마로 이어지는 원래의 곡선을 기준으로 정합니다.</p></div></li>
+        <li><b>04</b><div><h3 data-i="fh4t">주름과 결까지 함께</h3><p data-i="fh4">이마 쿠튀르에는 이마 · 미간 보톡스와 이마 스킨톡스가 포함되어 있습니다. 필러로 모양을 잡고, 주름과 피부 결은 보톡스와 스킨톡스로 함께 다듬습니다.</p></div></li>
+      </ol>
+      </div></details>
+    </article>
+    <article>
+      <p class="sn" lang="en">Lips</p>
+      <h3 class="sk" data-i="sg_lp">볼륨입꼬리</h3>
+      <p class="sgl" data-i="lp_h">입술 볼륨에서 입꼬리까지, 함께</p>
+<p class="pz"><b>319,000</b><span class="u">원</span><small>입술 볼륨 · 입꼬리 필러 · 입꼬리 보톡스 포함</small></p>
+      <details class="more ms" open><summary><span data-i="mo_lp">볼륨입꼬리 자세히 보기</span><i class="fx"></i></summary><div class="mb">
+      <ol class="an">
+        <li><b>01</b><div><h3 data-i="lp1t">입술 전체의 볼륨</h3><p data-i="lp1">얼마나 채우고 싶으신지 먼저 여쭙고, 윗입술과 아랫입술의 비율과 입술 선을 보며 필러로 볼륨을 잡습니다. 무리가 될 수 있는 양이라면 이유와 함께 알맞은 범위를 말씀드립니다.</p></div></li>
+        <li><b>02</b><div><h3 data-i="lp2t">입꼬리의 모양</h3><p data-i="lp2">입꼬리에는 필러로 모양을 잡고, 입꼬리를 아래로 당기는 근육에는 보톡스를 함께 씁니다.</p></div></li>
+        <li><b>03</b><div><h3 data-i="lp3t">웃을 때의 입매까지</h3><p data-i="lp3">웃을 때 잇몸이 많이 보이는 분은, 상담에서 보톡스 자리를 더할지 함께 정합니다.</p></div></li>
+      </ol>
+      </div></details>
+    </article>
+  </div>
+  <dl class="an-dl">
+    <div><dt class="eng">ANESTHESIA</dt><dd data-i="lp_an">입술은 감각이 예민한 부위라, 통증을 줄이기 위해 크림 마취와 주사 마취를 하고 마취 성분(리도카인)이 들어 있는 필러를 씁니다.</dd></div>
+  </dl>
+  <p class="an-nt" data-i="lp_ct">필러는 붓기 · 멍이 생길 수 있고, 드물게 혈관이 막히는 합병증이 생길 수 있습니다. 입술은 특히 붓기 · 멍이 잘 생기는 부위이고, 물집(헤르페스)이 생긴 적이 있다면 상담 때 알려 주세요. 입꼬리 보톡스 뒤에는 표정이 잠시 어색하게 느껴질 수 있습니다. 시술 전에 대표원장이 직접 설명드립니다.</p>
+  <div class="row" data-only="ko en">
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sg_bk">이마 쿠튀르 · 볼륨입꼬리 예약</a>
+    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq">카카오톡으로 문의하기</a>
+  </div>
+  <div class="row" data-only="zh">
+    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx">위챗 상담</button>
+    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_price">가격표 보기</a>
+  </div>
+</div></section>
+
+
+<style>
+.sets{background:var(--lac)}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.tier{position:relative;border:1px solid var(--line2);background:linear-gradient(180deg,var(--panel),#0a0908);padding:32px 28px 28px;display:flex;flex-direction:column}
+.tt{display:flex;justify-content:space-between;align-items:flex-start}
+.tt .n{font-family:"Marcellus",serif;font-size:clamp(88px,9.5vw,132px);line-height:.8;color:var(--champ)}
+.tier h3{font-family:var(--ks);font-weight:500;font-size:23px;margin-top:22px;line-height:1.3}
+.tier .for{color:var(--mute);font-size:14.5px;margin-top:4px}
+.tier ol{margin-top:22px;border-top:1px solid var(--line2);counter-reset:r}
+.tier ol>li{counter-increment:r;display:grid;grid-template-columns:28px minmax(0,1fr);padding:13px 0;border-bottom:1px solid var(--line)}
+.tier ol>li::before{content:counter(r);font-family:"Marcellus",serif;color:var(--gold2);font-size:17px;line-height:1.7}
+.tier small{display:block;color:var(--mute);font-size:13.5px;line-height:1.6}
+.opt{margin-top:12px;display:grid;gap:10px}
+.opt dt{font-size:12.5px;color:var(--gold2);line-height:1.5}
+.opt dd{font-size:14.5px;color:var(--silver);line-height:1.6}
+.tier .end{margin-top:auto;padding-top:24px;display:grid;gap:18px}
+.row .tl{align-self:center;margin-left:10px;white-space:normal}
+@media(max-width:600px){.row .tl{margin-left:0}}
+.tier .cx{font-size:13.5px;color:var(--silver)}
+.tier .btn{width:100%}
+.tier.rec{border-color:var(--gold);background:linear-gradient(180deg,#1f1a11,#0c0b09);box-shadow:0 34px 90px -50px rgba(197,160,89,.3)}
+.tier .tag{position:absolute;top:0;right:24px;transform:translateY(-50%);background:#0e0c09;border:1px solid var(--gold);color:var(--gold);font-size:12.5px;font-weight:400;letter-spacing:.14em;padding:3px 14px;line-height:1.6}
+.snote{margin:32px 0 20px;color:var(--mute);font-size:14.5px;max-width:46em}
+@media(max-width:980px){.tiers{grid-template-columns:minmax(0,1fr)}}
+/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 3종 · 4종 · 5종이 한눈에 들어오게 — 숫자를 이름 왼쪽에 작게 두고 구성은 한 줄로 접어 둠. 대표 구성인 4종만 펼쳐 둠(data-keep) */
+@media(max-width:820px){
+.tier{display:block;padding:30px 22px 22px}
+.tier>.tt{position:absolute;left:22px;top:30px}
+.tier .tt .n{font-size:64px;line-height:.86}
+.tier>h3{margin:0 0 0 60px;font-size:21px}
+.tier>.for{margin:3px 0 0 60px;min-height:27px}
+.tier>.end{margin-top:0;padding-top:16px}
+.tier>.end:empty{display:none}
+.tier>.more{margin-top:18px}
+.tier .more>summary{margin-top:0;min-height:52px}
+}
+</style>
+
+
+
+<style>
+.bodyb{background:radial-gradient(70% 110% at 100% 0,rgba(197,160,89,.13),transparent 62%),var(--lac)}
+.bg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(24px,6vw,96px);align-items:center}
+.bodyb h2{font-size:clamp(42px,6.6vw,92px);line-height:1.1;letter-spacing:-.03em}
+/* v33 영어 제목 'Seungmuwon Jusa'는 두 단(821px 이상)에서 왼쪽 단보다 길어 단어 중간에서 줄이 바뀌었다(실제 브라우저 1024, 1280, 1920에서 확인).
+   글씨 크기를 왼쪽 단 너비에서 계산해 'Seungmuwon'이 늘 한 줄에 들어가게 한다(제목은 Seungmuwon / Jusa 두 줄).
+   왼쪽 단 = (min(화면,1240) - 좌우 여백(.wrap과 같은 값, v34부터 96px에서 멈춤) × 2 - 단 사이 간격) / 2, 낱말 너비는 글씨 크기의 약 6.4배라 7.1배로 넉넉히 나눔(스크롤바 너비와 글꼴 차이를 견디게 7%쯤 여유) */
+@media(min-width:821px){html[data-lang=en] .bodyb h2{font-size:clamp(36px,calc((min(100vw,1240px) - 2 * clamp(20px,5vw,96px) - clamp(24px,6vw,96px)) / 14.2),68px);letter-spacing:-.02em}}
+.reg{margin-top:20px;color:var(--champ);font-size:14.5px;max-width:26em}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:26px 0 22px;border-top:1px solid var(--line2)}
+.areas li{padding:13px 0 12px;border-bottom:1px solid var(--line);font-family:var(--ks);font-size:16px;color:var(--ink);line-height:1.5}
+.areas li small{display:block;margin-top:2px;font-family:var(--sans);font-size:13px;color:var(--mute)}
+@media(max-width:480px){.areas{grid-template-columns:minmax(0,1fr)}}
+.reg .rn{display:block;margin-top:8px;font-size:13px;letter-spacing:.08em;color:var(--brass)}
+.also{color:var(--mute);font-size:14.5px;margin-bottom:26px}
+/* 2026-12-15 대표원장이 직접 지방층을 보고 정한다는 문단 */
+.bdoc{margin-top:18px;padding-left:16px;border-left:1px solid var(--brass);color:var(--ink);font-size:15.5px;max-width:33em}
+.sil{margin:clamp(24px,3vw,40px) 0 0;max-width:400px}
+.sil img{display:block;width:100%;height:auto}
+.sil figcaption{margin-top:2px;color:var(--dim);font-size:12.5px;line-height:1.6;text-align:center}
+@media(max-width:820px){.bg2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bodyb" id="body"><div class="wrap bg2">
+  <div>
+    <h2 data-i="b_h">승무원주사</h2>
+    <p class="reg" data-i="b_reg">'승무원주사'는 상표로 등록된 톡스미 고유 브랜드입니다.<span class="rn">상표등록 제41-0361014호</span></p>
+    <figure class="sil"><img src="body.jpg" width="1120" height="1400" loading="lazy" decoding="async" alt=""><figcaption data-i="b_cap">연출 이미지입니다. 시술 결과와 관계없습니다.</figcaption></figure>
+  </div>
+  <div>
+    <p class="lead" data-i="b_lead">팔뚝 · 허벅지 · 날개살 · 뱃살 · 목덜미 라인을 위한 바디 주사입니다. 무릎 · 발목은 보톡스 100u를 함께 시술합니다.</p>
+    <p class="bdoc" data-i="b_doc">대표원장이 피하지방의 두께와 분포를 직접 확인하고, 몸 전체의 선을 함께 보며 주사할 자리와 용량을 부위마다 정합니다. 상담부터 마지막 주사까지 대표원장이 직접 합니다.</p>
+<p class="pz"><b>121,000</b><span class="u">원</span><small>한 부위 · 무릎 · 발목은 143,000원 (보톡스 100u 포함)</small></p>
+    <details class="more" open><summary><span data-i="mo_bd">시술 부위 보기</span><i class="fx"></i></summary><div class="mb">
+    <ul class="areas"><li data-i="ar1">팔뚝<small>앞 · 뒤 전체</small></li><li data-i="ar2">허벅지<small>안쪽 · 바깥쪽 · 무릎 옆</small></li><li data-i="ar3">날개살<small>등 전체 · 속옷 라인</small></li><li data-i="ar4">뱃살<small>앞 · 옆 · 허리 뒤 러브핸들까지 360도</small></li><li data-i="ar5">목덜미</li><li data-i="ar6">무릎 · 발목<small>보톡스 100u 함께</small></li></ul>
+    <p class="also" data-i="b_also">바디 라인에는 종아리 / 승모근 보톡스도 있습니다.</p>
+    </div></details>
+    <div class="row">
+      <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="b_cta">승무원주사 예약</a>
+      <a class="btn" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-only="zh" data-i="b_price">가격표 보기</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="orn" aria-hidden="true"><svg viewBox="0 0 2954 444"><use href="#lg-f"/></svg></div>
+
+<style>
+.idx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,76px)}
+.idx h3{font-family:var(--ks);font-weight:500;font-size:15px;color:var(--gold2);padding-bottom:14px;border-bottom:1px solid var(--brass)}
+.idx li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.idx .q{font-family:var(--ks);font-weight:500;font-size:18px;line-height:1.5}
+.idx .a b{font-weight:500;color:var(--champ);display:block}
+.idx .a small{display:block;color:var(--mute);font-size:13.5px;line-height:1.65;margin-top:3px}
+@media(max-width:980px){.idx{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.idx li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fold" id="concern"><div class="wrap">
+ <details>
+  <summary><h2 data-i="q_h">고민으로 찾기</h2><i class="fx" aria-hidden="true"></i></summary>
+  <div class="fb">
+   <p class="lead" data-i="q_lead">시술 이름이 낯설어도 괜찮습니다. 고민을 말씀해 주시면 대표원장이 맞는 시술을 골라 드립니다.</p>
+  <div class="idx">
+    <div><h3 data-i="qc1">피부</h3><ul>
+      <li><p class="q" data-i="q1">건조 · 푸석함 · 모공 · 피부결</p><p class="a"><b data-i="a1">스물연기</b><small data-i="s1">결 · 수분 · 탄력 · 톤을 하루에 함께</small></p></li>
+      <li><p class="q" data-i="q2">잔주름 · 재생 · 보습</p><p class="a"><b data-i="a2">스물연기 + 리쥬란 HB+</b><small data-i="s2">또는 리쥬란 블랙 · PN 부스터</small></p></li>
+      <li><p class="q" data-i="q3">처짐 · 탄력 · 얇은 피부</p><p class="a"><b data-i="a3">스물연기 + 리투오</b><small data-i="s3">또는 고우리 · 셀르디엠</small></p></li>
+      <li><p class="q" data-i="q4">모공 · 여드름 흉터</p><p class="a"><b data-i="a4">쥬베룩 스킨</b><small data-i="s4">피부결까지 함께라면 스물연기와 상담</small></p></li>
+      <li><p class="q" data-i="q5">중요한 날을 앞두고 · 목선까지</p><p class="a"><b data-i="a5">스킨 쿠튀르</b><small data-i="s5">얼굴과 목에 스물연기, 스킨부스터 · 리프팅 · 윤곽을 더한 구성</small></p></li>
+    </ul></div>
+    <div><h3 data-i="qc2">라인 · 바디</h3><ul>
+      <li><p class="q" data-i="q6">이마 · 미간 · 눈가 주름</p><p class="a"><b data-i="a6">얼굴전체 보톡스 12부위</b><small data-i="s6">모공 · 피부결까지 원하시면 페이스 스킨톡스 (얼굴 주름 보톡스 전체 포함)</small></p></li>
+      <li><p class="q" data-i="q7">사각턱 · 이중턱 · 얼굴 라인</p><p class="a"><b data-i="a7">윤곽 업그레이드 세트</b><small data-i="s7">윤곽주사 전체 + 사각턱 보톡스 + 턱라인 리프팅 보톡스</small></p></li>
+      <li><p class="q" data-i="q8">입가 볼살 (심부볼)</p><p class="a"><b data-i="a8">심부볼 리프팅 세트</b><small data-i="s8">심부볼 조각주사 + 턱라인 리프팅 보톡스 · 상담 후 맞는 분께만</small></p></li>
+      <li><p class="q" data-i="q9">가로 목주름</p><p class="a"><b data-i="a9">목주름 보톡스 + 물광주사</b><small data-i="s9">목주름 스킨톡스 + 목 물광주사</small></p></li>
+      <li><p class="q" data-i="q10">팔뚝 · 허벅지 · 뱃살 · 목덜미</p><p class="a"><b data-i="a10">승무원주사</b><small data-i="s10">날개살 · 무릎 · 발목도 가능</small></p></li>
+      <li><p class="q" data-i="q11">종아리 알 · 어깨 라인</p><p class="a"><b data-i="a11">종아리 / 승모근 보톡스</b><small data-i="s11">200u · 300u · 상담 후 제제 선택</small></p></li>
+    </ul></div>
+  </div>
+  </div>
+ </details>
+</div></section>
+
+<style>
 .pg{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:36px clamp(28px,6vw,100px)}
 .big{font-family:"Marcellus",serif;font-size:clamp(34px,5.4vw,70px);line-height:1.1;color:var(--gold);letter-spacing:.03em;margin-bottom:24px}
 .pg>div{align-self:start;position:sticky;top:112px}
@@ -496,79 +691,6 @@ html[data-lang=en] .ftb::before{content:"Representative \00ACE0\00C0C1\00D604\00
     </div>
   </div>
   </div></details>
-</div></section>
-
-<style>
-/* v26: 입술 칸의 이름을 병원 시그니처 "볼륨입꼬리"로(원장님 2026-12-11 23:17) — 입술 전체 볼륨 + 입꼬리 모양 + 입꼬리 보톡스를 함께 하는 구성,
-   웃을 때 잇몸이 많이 보이면 상담에서 보톡스 자리를 더할지 정함. 결과 약속 없이 과정만, 보톡스 주의 문장을 함께 둠 */
-/* v24 SIGNATURE(원장님 2026-12-11 21:46) — 대표 시술 두 가지, 이마 필러 · 입술 필러를 한 구역에 두 칸으로.
-   대표원장 바로 다음에 둠(손 → 그 손의 대표 시술 → 마취 · 기록). 평판 · 최상급('유명한 · 제일'), 결과 약속('매끈하게 · 자연스럽게') 없이 과정만.
-   입술 마취는 크림 + 주사, 필러에 리도카인. 맞춤 용량 구역에 있던 FILLER 줄과 필러 주의는 여기로 합침
-   v25: 구역 이름 .sig → .sgn, 두 칸 .sg → .sgg (대표원장 구역의 span.sig · div.sg와 이름이 겹쳐 있었음). 끝에 예약 줄(.row) */
-.sgn{background:radial-gradient(70% 55% at 50% 0,rgba(197,160,89,.12),transparent 66%),var(--bg)}
-.sgn .sh{max-width:46em}
-.sgn .sh .big i{display:block;font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:.62em;letter-spacing:.01em;color:var(--champ);margin-top:.28em}
-.sgn .sh h2{font-size:clamp(22px,2.4vw,30px);color:var(--silver);font-weight:400}
-.sgn .sh .st{color:var(--mute);margin-top:16px;max-width:34em}
-.sgg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,72px) clamp(28px,5vw,80px);margin-top:clamp(44px,5.5vw,80px)}
-.sgg>article{border-top:1px solid var(--gold2);padding-top:28px}
-.sgg .sn{font-family:"Cormorant Garamond",var(--eng);font-style:italic;font-weight:500;font-size:clamp(36px,3.8vw,52px);line-height:1;color:var(--champ)}
-.sgg .sk{font-family:var(--ks);font-weight:500;font-size:19px;line-height:1.5;color:var(--ink);margin-top:14px}
-.sgg .sgl{font-family:var(--ks);font-size:17px;color:var(--silver);margin-top:4px}
-.sgg .an{margin-top:24px}
-.sgn .an-dl{margin-top:clamp(40px,5vw,64px)}
-.sgn .row{margin-top:clamp(26px,3vw,36px)}
-@media(max-width:900px){.sgg{grid-template-columns:minmax(0,1fr)}}
-/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 두 시그니처의 이름과 한 줄 소개만 보이고, 세부 설명(01~03)은 한 줄로 접어 둠. 마취 안내 · 주의 문장 · 예약 줄은 접지 않음 */
-@media(max-width:820px){.sgg .more>summary{margin-top:20px}}
-</style>
-<section class="band sgn" id="signature"><div class="wrap">
-  <div class="sh">
-    <p class="big" lang="en">SIGNATURE<i>Forehead &amp; Lips</i></p>
-    <h2 data-i="sg_h">이마 쿠튀르와 볼륨입꼬리</h2>
-    <p class="st" data-i="sg_s">필러는 양보다 모양입니다. 원하시는 양과 모양을 상담에서 함께 정하고, 얼굴 전체의 선을 보며 대표원장이 직접 모양을 잡습니다.</p>
-  </div>
-  <div class="sgg">
-    <article>
-      <p class="sn" lang="en">Forehead Couture</p>
-      <h3 class="sk" data-i="sg_fh">이마 쿠튀르</h3>
-      <p class="sgl" data-i="fh_l">一人一手, 한 사람의 이마를 한 사람의 손으로 오롯이</p>
-<p class="pz"><b>396,000</b><span class="u">원</span><small>이마 필러 2cc · 이마 · 미간 보톡스 · 이마 스킨톡스 포함</small></p>
-      <details class="more ms" open><summary><span data-i="mo_fh">이마 쿠튀르 자세히 보기</span><i class="fx"></i></summary><div class="mb">
-      <ol class="an">
-        <li><b>01</b><div><h3 data-i="fh1t">용량보다 형태</h3><p data-i="fh1">이마는 넓은 면이라 작은 차이도 모양으로 드러납니다. 한 번에 많이 넣기보다, 곡선을 따라 조금씩 나누어 넣습니다.</p></div></li>
-        <li><b>02</b><div><h3 data-i="fh2t">표면의 결까지</h3><p data-i="fh2">넣은 뒤에는 손끝으로 표면을 살피며, 경계가 도드라지지 않도록 고르게 다듬습니다.</p></div></li>
-        <li><b>03</b><div><h3 data-i="fh3t">원래의 선을 기준으로</h3><p data-i="fh3">채우는 양은 눈썹 위에서 옆이마로 이어지는 원래의 곡선을 기준으로 정합니다.</p></div></li>
-        <li><b>04</b><div><h3 data-i="fh4t">주름과 결까지 함께</h3><p data-i="fh4">이마 쿠튀르에는 이마 · 미간 보톡스와 이마 스킨톡스가 포함되어 있습니다. 필러로 모양을 잡고, 주름과 피부 결은 보톡스와 스킨톡스로 함께 다듬습니다.</p></div></li>
-      </ol>
-      </div></details>
-    </article>
-    <article>
-      <p class="sn" lang="en">Lips</p>
-      <h3 class="sk" data-i="sg_lp">볼륨입꼬리</h3>
-      <p class="sgl" data-i="lp_h">입술 볼륨에서 입꼬리까지, 함께</p>
-<p class="pz"><b>319,000</b><span class="u">원</span><small>입술 볼륨 · 입꼬리 필러 · 입꼬리 보톡스 포함</small></p>
-      <details class="more ms" open><summary><span data-i="mo_lp">볼륨입꼬리 자세히 보기</span><i class="fx"></i></summary><div class="mb">
-      <ol class="an">
-        <li><b>01</b><div><h3 data-i="lp1t">입술 전체의 볼륨</h3><p data-i="lp1">얼마나 채우고 싶으신지 먼저 여쭙고, 윗입술과 아랫입술의 비율과 입술 선을 보며 필러로 볼륨을 잡습니다. 무리가 될 수 있는 양이라면 이유와 함께 알맞은 범위를 말씀드립니다.</p></div></li>
-        <li><b>02</b><div><h3 data-i="lp2t">입꼬리의 모양</h3><p data-i="lp2">입꼬리에는 필러로 모양을 잡고, 입꼬리를 아래로 당기는 근육에는 보톡스를 함께 씁니다.</p></div></li>
-        <li><b>03</b><div><h3 data-i="lp3t">웃을 때의 입매까지</h3><p data-i="lp3">웃을 때 잇몸이 많이 보이는 분은, 상담에서 보톡스 자리를 더할지 함께 정합니다.</p></div></li>
-      </ol>
-      </div></details>
-    </article>
-  </div>
-  <dl class="an-dl">
-    <div><dt class="eng">ANESTHESIA</dt><dd data-i="lp_an">입술은 감각이 예민한 부위라, 통증을 줄이기 위해 크림 마취와 주사 마취를 하고 마취 성분(리도카인)이 들어 있는 필러를 씁니다.</dd></div>
-  </dl>
-  <p class="an-nt" data-i="lp_ct">필러는 붓기 · 멍이 생길 수 있고, 드물게 혈관이 막히는 합병증이 생길 수 있습니다. 입술은 특히 붓기 · 멍이 잘 생기는 부위이고, 물집(헤르페스)이 생긴 적이 있다면 상담 때 알려 주세요. 입꼬리 보톡스 뒤에는 표정이 잠시 어색하게 느껴질 수 있습니다. 시술 전에 대표원장이 직접 설명드립니다.</p>
-  <div class="row" data-only="ko en">
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sg_bk">이마 쿠튀르 · 볼륨입꼬리 예약</a>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_setq">카카오톡으로 문의하기</a>
-  </div>
-  <div class="row" data-only="zh">
-    <button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx">위챗 상담</button>
-    <a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="b_price">가격표 보기</a>
-  </div>
 </div></section>
 
 <style>
@@ -726,90 +848,6 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 </div></section>
 
 
-<style>
-.sets{background:var(--lac)}
-.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
-.tier{position:relative;border:1px solid var(--line2);background:linear-gradient(180deg,var(--panel),#0a0908);padding:32px 28px 28px;display:flex;flex-direction:column}
-.tt{display:flex;justify-content:space-between;align-items:flex-start}
-.tt .n{font-family:"Marcellus",serif;font-size:clamp(88px,9.5vw,132px);line-height:.8;color:var(--champ)}
-.tier h3{font-family:var(--ks);font-weight:500;font-size:23px;margin-top:22px;line-height:1.3}
-.tier .for{color:var(--mute);font-size:14.5px;margin-top:4px}
-.tier ol{margin-top:22px;border-top:1px solid var(--line2);counter-reset:r}
-.tier ol>li{counter-increment:r;display:grid;grid-template-columns:28px minmax(0,1fr);padding:13px 0;border-bottom:1px solid var(--line)}
-.tier ol>li::before{content:counter(r);font-family:"Marcellus",serif;color:var(--gold2);font-size:17px;line-height:1.7}
-.tier small{display:block;color:var(--mute);font-size:13.5px;line-height:1.6}
-.opt{margin-top:12px;display:grid;gap:10px}
-.opt dt{font-size:12.5px;color:var(--gold2);line-height:1.5}
-.opt dd{font-size:14.5px;color:var(--silver);line-height:1.6}
-.tier .end{margin-top:auto;padding-top:24px;display:grid;gap:18px}
-.row .tl{align-self:center;margin-left:10px;white-space:normal}
-@media(max-width:600px){.row .tl{margin-left:0}}
-.tier .cx{font-size:13.5px;color:var(--silver)}
-.tier .btn{width:100%}
-.tier.rec{border-color:var(--gold);background:linear-gradient(180deg,#1f1a11,#0c0b09);box-shadow:0 34px 90px -50px rgba(197,160,89,.3)}
-.tier .tag{position:absolute;top:0;right:24px;transform:translateY(-50%);background:#0e0c09;border:1px solid var(--gold);color:var(--gold);font-size:12.5px;font-weight:400;letter-spacing:.14em;padding:3px 14px;line-height:1.6}
-.snote{margin:32px 0 20px;color:var(--mute);font-size:14.5px;max-width:46em}
-@media(max-width:980px){.tiers{grid-template-columns:minmax(0,1fr)}}
-/* v30(원장님 2026-12-12 12:11): 휴대폰에서는 3종 · 4종 · 5종이 한눈에 들어오게 — 숫자를 이름 왼쪽에 작게 두고 구성은 한 줄로 접어 둠. 대표 구성인 4종만 펼쳐 둠(data-keep) */
-@media(max-width:820px){
-.tier{display:block;padding:30px 22px 22px}
-.tier>.tt{position:absolute;left:22px;top:30px}
-.tier .tt .n{font-size:64px;line-height:.86}
-.tier>h3{margin:0 0 0 60px;font-size:21px}
-.tier>.for{margin:3px 0 0 60px;min-height:27px}
-.tier>.end{margin-top:0;padding-top:16px}
-.tier>.end:empty{display:none}
-.tier>.more{margin-top:18px}
-.tier .more>summary{margin-top:0;min-height:52px}
-}
-</style>
-
-
-
-<style>
-.bodyb{background:radial-gradient(70% 110% at 100% 0,rgba(197,160,89,.13),transparent 62%),var(--lac)}
-.bg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(24px,6vw,96px);align-items:center}
-.bodyb h2{font-size:clamp(42px,6.6vw,92px);line-height:1.1;letter-spacing:-.03em}
-/* v33 영어 제목 'Seungmuwon Jusa'는 두 단(821px 이상)에서 왼쪽 단보다 길어 단어 중간에서 줄이 바뀌었다(실제 브라우저 1024, 1280, 1920에서 확인).
-   글씨 크기를 왼쪽 단 너비에서 계산해 'Seungmuwon'이 늘 한 줄에 들어가게 한다(제목은 Seungmuwon / Jusa 두 줄).
-   왼쪽 단 = (min(화면,1240) - 좌우 여백(.wrap과 같은 값, v34부터 96px에서 멈춤) × 2 - 단 사이 간격) / 2, 낱말 너비는 글씨 크기의 약 6.4배라 7.1배로 넉넉히 나눔(스크롤바 너비와 글꼴 차이를 견디게 7%쯤 여유) */
-@media(min-width:821px){html[data-lang=en] .bodyb h2{font-size:clamp(36px,calc((min(100vw,1240px) - 2 * clamp(20px,5vw,96px) - clamp(24px,6vw,96px)) / 14.2),68px);letter-spacing:-.02em}}
-.reg{margin-top:20px;color:var(--champ);font-size:14.5px;max-width:26em}
-.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:26px 0 22px;border-top:1px solid var(--line2)}
-.areas li{padding:13px 0 12px;border-bottom:1px solid var(--line);font-family:var(--ks);font-size:16px;color:var(--ink);line-height:1.5}
-.areas li small{display:block;margin-top:2px;font-family:var(--sans);font-size:13px;color:var(--mute)}
-@media(max-width:480px){.areas{grid-template-columns:minmax(0,1fr)}}
-.reg .rn{display:block;margin-top:8px;font-size:13px;letter-spacing:.08em;color:var(--brass)}
-.also{color:var(--mute);font-size:14.5px;margin-bottom:26px}
-/* 2026-12-15 대표원장이 직접 지방층을 보고 정한다는 문단 */
-.bdoc{margin-top:18px;padding-left:16px;border-left:1px solid var(--brass);color:var(--ink);font-size:15.5px;max-width:33em}
-.sil{margin:clamp(24px,3vw,40px) 0 0;max-width:400px}
-.sil img{display:block;width:100%;height:auto}
-.sil figcaption{margin-top:2px;color:var(--dim);font-size:12.5px;line-height:1.6;text-align:center}
-@media(max-width:820px){.bg2{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band bodyb" id="body"><div class="wrap bg2">
-  <div>
-    <h2 data-i="b_h">승무원주사</h2>
-    <p class="reg" data-i="b_reg">'승무원주사'는 상표로 등록된 톡스미 고유 브랜드입니다.<span class="rn">상표등록 제41-0361014호</span></p>
-    <figure class="sil"><img src="body.jpg" width="1120" height="1400" loading="lazy" decoding="async" alt=""><figcaption data-i="b_cap">연출 이미지입니다. 시술 결과와 관계없습니다.</figcaption></figure>
-  </div>
-  <div>
-    <p class="lead" data-i="b_lead">팔뚝 · 허벅지 · 날개살 · 뱃살 · 목덜미 라인을 위한 바디 주사입니다. 무릎 · 발목은 보톡스 100u를 함께 시술합니다.</p>
-    <p class="bdoc" data-i="b_doc">대표원장이 피하지방의 두께와 분포를 직접 확인하고, 몸 전체의 선을 함께 보며 주사할 자리와 용량을 부위마다 정합니다. 상담부터 마지막 주사까지 대표원장이 직접 합니다.</p>
-<p class="pz"><b>121,000</b><span class="u">원</span><small>한 부위 · 무릎 · 발목은 143,000원 (보톡스 100u 포함)</small></p>
-    <details class="more" open><summary><span data-i="mo_bd">시술 부위 보기</span><i class="fx"></i></summary><div class="mb">
-    <ul class="areas"><li data-i="ar1">팔뚝<small>앞 · 뒤 전체</small></li><li data-i="ar2">허벅지<small>안쪽 · 바깥쪽 · 무릎 옆</small></li><li data-i="ar3">날개살<small>등 전체 · 속옷 라인</small></li><li data-i="ar4">뱃살<small>앞 · 옆 · 허리 뒤 러브핸들까지 360도</small></li><li data-i="ar5">목덜미</li><li data-i="ar6">무릎 · 발목<small>보톡스 100u 함께</small></li></ul>
-    <p class="also" data-i="b_also">바디 라인에는 종아리 / 승모근 보톡스도 있습니다.</p>
-    </div></details>
-    <div class="row">
-      <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="b_cta">승무원주사 예약</a>
-      <a class="btn" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-only="zh" data-i="b_price">가격표 보기</a>
-    </div>
-  </div>
-</div></section>
-
-
 
 <style>
 .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(34px,5vw,64px);border-top:1px solid var(--line2);counter-reset:f}
@@ -859,44 +897,6 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
     <li><span class="fw" data-i="f_by">대표원장</span><b data-i="f4t">결제 · 주의사항</b><p data-i="f4">안내받은 금액 그대로 결제까지 직접 마무리하고, 시술 후 주의사항을 하나하나 설명해 드립니다.</p></li>
     <li><b data-i="f6t">다음 날 안부</b><p data-i="f6">시술 다음 날 안부 메시지를 드립니다. 불편한 점을 카카오톡으로 남기시면 대표원장이 직접 답합니다.</p></li>
   </ol>
-</div></section>
-
-<div class="orn" aria-hidden="true"><svg viewBox="0 0 2954 444"><use href="#lg-f"/></svg></div>
-
-<style>
-.idx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,76px)}
-.idx h3{font-family:var(--ks);font-weight:500;font-size:15px;color:var(--gold2);padding-bottom:14px;border-bottom:1px solid var(--brass)}
-.idx li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
-.idx .q{font-family:var(--ks);font-weight:500;font-size:18px;line-height:1.5}
-.idx .a b{font-weight:500;color:var(--champ);display:block}
-.idx .a small{display:block;color:var(--mute);font-size:13.5px;line-height:1.65;margin-top:3px}
-@media(max-width:980px){.idx{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.idx li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band fold" id="concern"><div class="wrap">
- <details>
-  <summary><h2 data-i="q_h">고민으로 찾기</h2><i class="fx" aria-hidden="true"></i></summary>
-  <div class="fb">
-   <p class="lead" data-i="q_lead">시술 이름이 낯설어도 괜찮습니다. 고민을 말씀해 주시면 대표원장이 맞는 시술을 골라 드립니다.</p>
-  <div class="idx">
-    <div><h3 data-i="qc1">피부</h3><ul>
-      <li><p class="q" data-i="q1">건조 · 푸석함 · 모공 · 피부결</p><p class="a"><b data-i="a1">스물연기</b><small data-i="s1">결 · 수분 · 탄력 · 톤을 하루에 함께</small></p></li>
-      <li><p class="q" data-i="q2">잔주름 · 재생 · 보습</p><p class="a"><b data-i="a2">스물연기 + 리쥬란 HB+</b><small data-i="s2">또는 리쥬란 블랙 · PN 부스터</small></p></li>
-      <li><p class="q" data-i="q3">처짐 · 탄력 · 얇은 피부</p><p class="a"><b data-i="a3">스물연기 + 리투오</b><small data-i="s3">또는 고우리 · 셀르디엠</small></p></li>
-      <li><p class="q" data-i="q4">모공 · 여드름 흉터</p><p class="a"><b data-i="a4">쥬베룩 스킨</b><small data-i="s4">피부결까지 함께라면 스물연기와 상담</small></p></li>
-      <li><p class="q" data-i="q5">중요한 날을 앞두고 · 목선까지</p><p class="a"><b data-i="a5">스킨 쿠튀르</b><small data-i="s5">얼굴과 목에 스물연기, 스킨부스터 · 리프팅 · 윤곽을 더한 구성</small></p></li>
-    </ul></div>
-    <div><h3 data-i="qc2">라인 · 바디</h3><ul>
-      <li><p class="q" data-i="q6">이마 · 미간 · 눈가 주름</p><p class="a"><b data-i="a6">얼굴전체 보톡스 12부위</b><small data-i="s6">모공 · 피부결까지 원하시면 페이스 스킨톡스 (얼굴 주름 보톡스 전체 포함)</small></p></li>
-      <li><p class="q" data-i="q7">사각턱 · 이중턱 · 얼굴 라인</p><p class="a"><b data-i="a7">윤곽 업그레이드 세트</b><small data-i="s7">윤곽주사 전체 + 사각턱 보톡스 + 턱라인 리프팅 보톡스</small></p></li>
-      <li><p class="q" data-i="q8">입가 볼살 (심부볼)</p><p class="a"><b data-i="a8">심부볼 리프팅 세트</b><small data-i="s8">심부볼 조각주사 + 턱라인 리프팅 보톡스 · 상담 후 맞는 분께만</small></p></li>
-      <li><p class="q" data-i="q9">가로 목주름</p><p class="a"><b data-i="a9">목주름 보톡스 + 물광주사</b><small data-i="s9">목주름 스킨톡스 + 목 물광주사</small></p></li>
-      <li><p class="q" data-i="q10">팔뚝 · 허벅지 · 뱃살 · 목덜미</p><p class="a"><b data-i="a10">승무원주사</b><small data-i="s10">날개살 · 무릎 · 발목도 가능</small></p></li>
-      <li><p class="q" data-i="q11">종아리 알 · 어깨 라인</p><p class="a"><b data-i="a11">종아리 / 승모근 보톡스</b><small data-i="s11">200u · 300u · 상담 후 제제 선택</small></p></li>
-    </ul></div>
-  </div>
-  </div>
- </details>
 </div></section>
 
 <style>
