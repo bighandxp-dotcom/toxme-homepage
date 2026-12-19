@@ -481,7 +481,7 @@ homes.forEach(a=>a.addEventListener('click',e=>{if(embedded){e.preventDefault();
 if(embedded)addEventListener('keydown',e=>{if(e.key==='Escape')tell({toxme:'fees-close'})});
 /* 언어: 주소 끝의 #zh · #en · #ko, 저장된 선택(홈페이지와 같은 이름), 브라우저 언어(중국어만 자동) 순서 */
 let first=location.hash.slice(1);
-if(!ok(first)&&/[?&]from=(kakao|blog|cafe|naver)(&|$)/.test(location.search))first='ko';
+if(!ok(first)&&/[?&]from=(kakao|blog|cafe|naver|share)(&|$)/.test(location.search))first='ko';
 if(!ok(first)){first=null;try{first=localStorage.getItem('toxme-lang')}catch(_){}}
 if(!ok(first))first=(navigator.language||'').toLowerCase().startsWith('zh')?'zh':'ko';
 apply(first);
