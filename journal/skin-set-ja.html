@@ -153,6 +153,8 @@ if(rf&&rf.indexOf('toxme.co.kr')<0){src=/youtube|youtu\.be/.test(rf)?'yt':/insta
 if(src){L.setItem('tx_src',src);if(L.getItem('tx_sd_'+src)!==day){L.setItem('tx_sd_'+src,day);hit('s-'+wk+'-'+src)}var cm=location.search.match(/[?&]c=([a-z0-9]{1,12})/);if(q&&cm){var ck=src+'-'+cm[1];L.setItem('tx_src',ck);if(L.getItem('tx_cd_'+ck)!==day){L.setItem('tx_cd_'+ck,day);hit('c-'+wk+'-'+ck)}}}
 if(q&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(_){}}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="naver.me/GvWGALz5"],a[href*="booking.naver.com"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_bd')!==day+'-'+s){L.setItem('tx_bd',day+'-'+s);hit('b-'+wk+'-'+s)}},true);
+/* 2026-12-20: 카카오톡 상담 누름도 출처별로 센다(기기마다 하루 한 번). 예약 대신 카톡 상담으로 오는 사람을 놓치지 않으려고 */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pf.kakao.com/_USqrl"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_kd')!==day+'-'+s){L.setItem('tx_kd',day+'-'+s);hit('k-'+wk+'-'+s)}},true);
 }catch(_){}})();
 </script>
 </body>
