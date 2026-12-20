@@ -925,6 +925,10 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 .cat li{padding:13px 0;border-bottom:1px solid var(--line)}
 .cat li b{font-weight:400;color:var(--ink);font-size:16.5px}
 .cat li small{display:block;color:var(--mute);font-size:13.5px;line-height:1.65;margin-top:2px}
+#program .cat li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:18px;align-items:baseline}
+#program .cat li small{grid-column:1}
+#program .cat li .pr{grid-column:2;grid-row:1 / span 2;align-self:start;padding-top:2px;text-align:right;white-space:nowrap;font-family:"Marcellus",Georgia,serif;font-size:15.5px;letter-spacing:.02em;color:var(--champ)}
+#program .cat li .pr i{font-style:normal;font:300 12px/1.4 "Noto Sans KR","Noto Sans SC",system-ui,sans-serif;font-size:12px;letter-spacing:0;color:var(--mute);margin-right:4px}
 .cat .set b::after{content:"SET";font-family:"Marcellus",serif;font-size:10.5px;letter-spacing:.2em;color:var(--gold2);border:1px solid var(--brass);padding:1px 5px 0 7px;margin-left:10px;vertical-align:2px}
 .cat .note{color:var(--dim);font-size:13px;margin-top:12px;line-height:1.7}
 @media(max-width:820px){.menu{grid-template-columns:minmax(0,1fr)}.cat li{padding:11px 0}}
@@ -933,60 +937,60 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
  <details>
   <summary><h2 data-i="p_h">全部项目</h2><i class="fx" aria-hidden="true"></i></summary>
   <div class="fb">
-   <p class="lead" data-i="p_lead">所有项目均按单次收费。最新价格请查看诊疗费用页面，或通过微信咨询。</p>
+   <p class="lead" data-i="p_lead">所有项目均按单次收费。价格单位为韩元，不含VAT（10%），已包含药剂费与麻醉费用。</p>
   <div class="menu">
    <div>
     <div class="cat"><h3><span data-i="c_fil">玻尿酸</span><em class="eng">FILLER</em></h3><ul>
-      <li><b data-i="i_f1">韩式微笑唇</b><small data-i="d_f1">丰唇 + 嘴角玻尿酸 + 嘴角肉毒</small></li>
-      <li><b data-i="i_f2">翘下巴套餐</b><small data-i="d_f2">下巴玻尿酸 + 核桃下巴肉毒</small></li>
-      <li><b data-i="i_f3">妈生感挺鼻</b><small data-i="d_f3">鼻梁玻尿酸</small></li>
-      <li><b data-i="i_f4">饱满额头 / 面颊 2cc · 法令纹</b><small data-i="d_f4">额头凹陷 · 面颊（前颊 · 侧颊 · 颧骨 · 眼下）· 法令纹</small></li>
-      <li><b data-i="i_f5">溶解酶</b><small data-i="d_f5">溶解玻尿酸的针剂</small></li>
+      <li><b data-i="i_f1">韩式微笑唇</b><small data-i="d_f1">丰唇 + 嘴角玻尿酸 + 嘴角肉毒</small><span class="pr">290,000</span></li>
+      <li><b data-i="i_f2">翘下巴套餐</b><small data-i="d_f2">下巴玻尿酸 + 核桃下巴肉毒</small><span class="pr">270,000</span></li>
+      <li><b data-i="i_f3">妈生感挺鼻</b><small data-i="d_f3">鼻梁玻尿酸</small><span class="pr">270,000</span></li>
+      <li><b data-i="i_f4">饱满额头 / 面颊 2cc · 法令纹</b><small data-i="d_f4">额头凹陷 · 面颊（前颊 · 侧颊 · 颧骨 · 眼下）· 法令纹</small><span class="pr">360,000</span></li>
+      <li><b data-i="i_f5">溶解酶</b><small data-i="d_f5">溶解玻尿酸的针剂</small><span class="pr">50,000~90,000</span></li>
     </ul><p class="note" data-i="n_fil">使用产品 · THE CHAEUM Premium。韩国 Hugel 的玻尿酸，必要时可溶解。</p></div>
 
     <div class="cat"><h3><span data-i="c_bst">水光 · 再生</span><em class="eng">SKIN BOOSTER</em></h3><ul>
-      <li><b data-i="i_k1">丽珠兰 HB+ 2cc</b><small data-i="d_k1">再生 · 保湿</small></li>
-      <li><b data-i="i_k2">丽珠兰 Black 2cc</b><small data-i="d_k2">受损老化肌肤再生</small></li>
-      <li><b data-i="i_k3">PN 再生针（LILIED K）4cc</b><small data-i="d_k3">与丽珠兰同为 PN 成分</small></li>
-      <li><b data-i="i_k4">RE2O 人源胶原水光 6cc</b><small data-i="d_k4">人源胶原 · 弹性 · 饱满</small></li>
-      <li><b data-i="i_k5">GOURI 液态PCL</b><small data-i="d_k5">液态PCL · 紧致</small></li>
-      <li><b data-i="i_k6">CellREDM</b><small data-i="d_k6">细胞外基质 · 再生 · 厚度</small></li>
-      <li><b data-i="i_k7">JUVELOOK</b><small data-i="d_k7">PDLLA · 毛孔 · 痘坑 · 紧致</small></li>
-      <li><b data-i="i_k8">韩式水光针</b><small data-i="d_k8">补水 · 光泽（面部 · 颈部）</small></li>
-      <li><b data-i="i_k9">三文鱼水光（PDRN）3cc</b><small data-i="d_k9">舒缓 · 再生</small></li>
+      <li><b data-i="i_k1">丽珠兰 HB+ 2cc</b><small data-i="d_k1">再生 · 保湿</small><span class="pr">350,000</span></li>
+      <li><b data-i="i_k2">丽珠兰 Black 2cc</b><small data-i="d_k2">受损老化肌肤再生</small><span class="pr">350,000</span></li>
+      <li><b data-i="i_k3">PN 再生针（LILIED K）4cc</b><small data-i="d_k3">与丽珠兰同为 PN 成分</small><span class="pr">350,000</span></li>
+      <li><b data-i="i_k4">RE2O 人源胶原水光 6cc</b><small data-i="d_k4">人源胶原 · 弹性 · 饱满</small><span class="pr">350,000</span></li>
+      <li><b data-i="i_k5">GOURI 液态PCL</b><small data-i="d_k5">液态PCL · 紧致 · 1盒</small><span class="pr">350,000</span></li>
+      <li><b data-i="i_k6">CellREDM</b><small data-i="d_k6">细胞外基质 · 再生 · 厚度 · 1支</small><span class="pr">530,000</span></li>
+      <li><b data-i="i_k7">JUVELOOK</b><small data-i="d_k7">PDLLA · 毛孔 · 痘坑 · 紧致 · 1瓶</small><span class="pr">290,000</span></li>
+      <li><b data-i="i_k8">韩式水光针</b><small data-i="d_k8">补水 · 光泽（面部 · 颈部）</small><span class="pr">110,000</span></li>
+      <li><b data-i="i_k9">三文鱼水光（PDRN）3cc</b><small data-i="d_k9">舒缓 · 再生</small><span class="pr">110,000</span></li>
     </ul><p class="note" data-i="n_bst">需要在整个面部多次注射的水光再生和水光针，采用三重麻醉和33G细针。</p></div>
 
     <div class="cat"><h3><span data-i="c_bdy">身体塑形</span><em class="eng">BODY</em></h3><ul>
-      <li><b data-i="i_d1">身体溶脂针</b><small data-i="d_d1">拜拜肉 · 大腿 · 副乳背部 · 小肚子 · 富贵包</small></li>
-      <li><b data-i="i_d2">膝盖 / 脚踝溶脂</b><small data-i="d_d2">含肉毒100单位</small></li>
-      <li><b data-i="i_d3">瘦腿针 / 瘦肩针</b><small data-i="d_d3">小腿肌肉 · 肩部线条 · 200单位 / 300单位 · 面诊后选择产品</small></li>
+      <li><b data-i="i_d1">身体溶脂针</b><small data-i="d_d1">拜拜肉 · 大腿 · 副乳背部 · 小肚子 · 富贵包</small><span class="pr">110,000</span></li>
+      <li><b data-i="i_d2">膝盖 / 脚踝溶脂</b><small data-i="d_d2">含肉毒100单位</small><span class="pr">130,000</span></li>
+      <li><b data-i="i_d3">瘦腿针 / 瘦肩针</b><small data-i="d_d3">小腿肌肉 · 肩部线条 · 200单位 / 300单位 · 面诊后选择产品</small><span class="pr"><i>200单位</i> 90,000<br><i>300单位</i> 115,000</span></li>
     </ul></div>
 
    </div>
    <div>
     <div class="cat"><h3><span data-i="c_stx">微滴肉毒 · 提升</span><em class="eng">SKIN TOXIN</em></h3><ul>
-      <li><b data-i="i_s1">全脸微滴肉毒</b><small data-i="d_s1">浅层密集注射 · 毛孔 · 肤质 · 细纹 · 含全脸除皱针</small></li>
-      <li><b data-i="i_s2">颈纹针</b><small data-i="d_s2">颈部横纹 · 颈部肤质</small></li>
-      <li class="set"><b data-i="i_s3">天鹅颈套餐</b><small data-i="d_s3">颈纹针 + 颈部水光针 · 颈纹与干燥一起改善</small></li>
-      <li><b data-i="i_s4">下颌线提拉肉毒</b><small data-i="d_s4">放松牵拉肌肉，整理下颌线</small></li>
-      <li><b data-i="i_s5">英式提升肉毒</b><small data-i="d_s5">下颌线到颈部的大范围提升</small></li>
-      <li><b data-i="i_s6">止汗针（腋下 / 手掌）</b><small data-i="d_s6">减少出汗的肉毒注射</small></li>
+      <li><b data-i="i_s1">全脸微滴肉毒</b><small data-i="d_s1">浅层密集注射 · 毛孔 · 肤质 · 细纹 · 含全脸除皱针</small><span class="pr">150,000</span></li>
+      <li><b data-i="i_s2">颈纹针</b><small data-i="d_s2">颈部横纹 · 颈部肤质</small><span class="pr">110,000</span></li>
+      <li class="set"><b data-i="i_s3">天鹅颈套餐</b><small data-i="d_s3">颈纹针 + 颈部水光针 · 颈纹与干燥一起改善</small><span class="pr">190,000</span></li>
+      <li><b data-i="i_s4">下颌线提拉肉毒</b><small data-i="d_s4">放松牵拉肌肉，整理下颌线</small><span class="pr">110,000</span></li>
+      <li><b data-i="i_s5">英式提升肉毒</b><small data-i="d_s5">下颌线到颈部的大范围提升</small><span class="pr">200,000</span></li>
+      <li><b data-i="i_s6">止汗针（腋下 / 手掌）</b><small data-i="d_s6">减少出汗的肉毒注射</small><span class="pr">110,000</span></li>
     </ul><p class="note" data-i="n_stx">面部微滴肉毒采用三重麻醉和33G细针。</p></div>
 
     <div class="cat"><h3><span data-i="c_ctr">小V脸 · Rolling · 雕塑</span><em class="eng">CONTOUR</em></h3><ul>
-      <li><b data-i="i_c1">双下巴溶脂（小V脸）</b><small data-i="d_c1">全脸（脸颊肉 · 前颧 · 侧颧）· 下巴线（双下巴 · 下颌下 · 耳下 · 侧脸线）· 单部位 / 全部</small></li>
-      <li><b data-i="i_c2">Rolling（含PDRN）</b><small data-i="d_c2">与小V脸溶脂相同部位 · 含PDRN修复成分</small></li>
-      <li class="set"><b data-i="i_c3">V脸瘦脸针套餐</b><small data-i="d_c3">溶脂全部 + 咬肌肉毒</small></li>
-      <li class="set"><b data-i="i_c4">V脸升级套餐</b><small data-i="d_c4">瘦脸针套餐 + 下颌线提拉肉毒 · 咬肌发达脸型</small></li>
-      <li><b data-i="i_c5">精致小鼻针 / 下巴雕塑</b><small data-i="d_c5">小鼻针针对鼻翼、鼻头线条，含鼻翼肉毒</small></li>
-      <li><b data-i="i_c6">嘴边肉雕塑针</b><small data-i="d_c6">嘴边肉线条 · 需面诊确认</small></li>
-      <li class="set"><b data-i="i_c7">嘴边肉提升套餐</b><small data-i="d_c7">嘴边肉雕塑针 + 下颌线提拉肉毒 · 嘴边肉明显脸型</small></li>
+      <li><b data-i="i_c1">双下巴溶脂（小V脸）</b><small data-i="d_c1">全脸（脸颊肉 · 前颧 · 侧颧）· 下巴线（双下巴 · 下颌下 · 耳下 · 侧脸线）· 单部位 / 全部</small><span class="pr"><i>单部位</i> 70,000<br><i>全部</i> 90,000</span></li>
+      <li><b data-i="i_c2">Rolling（含PDRN）</b><small data-i="d_c2">与小V脸溶脂相同部位 · 含PDRN修复成分</small><span class="pr"><i>单部位</i> 90,000<br><i>全部</i> 110,000</span></li>
+      <li class="set"><b data-i="i_c3">V脸瘦脸针套餐</b><small data-i="d_c3">溶脂全部 + 咬肌肉毒</small><span class="pr">103,000</span></li>
+      <li class="set"><b data-i="i_c4">V脸升级套餐</b><small data-i="d_c4">瘦脸针套餐 + 下颌线提拉肉毒 · 咬肌发达脸型</small><span class="pr">190,000</span></li>
+      <li><b data-i="i_c5">精致小鼻针 / 下巴雕塑</b><small data-i="d_c5">小鼻针针对鼻翼、鼻头线条，含鼻翼肉毒</small><span class="pr">100,000</span></li>
+      <li><b data-i="i_c6">嘴边肉雕塑针</b><small data-i="d_c6">嘴边肉线条 · 需面诊确认</small><span class="pr">100,000</span></li>
+      <li class="set"><b data-i="i_c7">嘴边肉提升套餐</b><small data-i="d_c7">嘴边肉雕塑针 + 下颌线提拉肉毒 · 嘴边肉明显脸型</small><span class="pr">180,000</span></li>
     </ul></div>
 
     <div class="cat"><h3><span data-i="c_btx">肉毒素</span><em class="eng">TOXIN</em></h3><ul>
-      <li><b data-i="i_b1">全脸除皱针 14部位</b><small data-i="d_b1">额头 · 眉间 · 眼周 · 眼下 · 鼻梁 · 鼻翼 · 人中 · 嘴角 · 核桃下巴 · 法令纹 · 露龈笑 · 口周 · 咬肌 · 太阳穴</small></li>
-      <li><b data-i="i_b2">单部位</b><small data-i="d_b2">以上14部位任选一处 · 两个部位以上推荐做全脸</small></li>
-      <li><b data-i="i_b3">更换其他产品</b><small data-i="d_b3">如有需要，面诊后可更换为其他产品</small></li>
+      <li><b data-i="i_b1">全脸除皱针 14部位</b><small data-i="d_b1">额头 · 眉间 · 眼周 · 眼下 · 鼻梁 · 鼻翼 · 人中 · 嘴角 · 核桃下巴 · 法令纹 · 露龈笑 · 口周 · 咬肌 · 太阳穴</small><span class="pr">79,000</span></li>
+      <li><b data-i="i_b2">单部位</b><small data-i="d_b2">以上14部位任选一处 · 两个部位以上推荐做全脸</small><span class="pr">59,000</span></li>
+      <li><b data-i="i_b3">更换其他产品</b><small data-i="d_b3">如有需要，面诊后可更换为其他产品</small><span class="pr">每100单位 50,000</span></li>
     </ul><p class="note" data-i="n_btx">再次来院时，会参考上次的部位和剂量记录，由代表院长按部位重新调整。</p></div>
    </div>
   </div>

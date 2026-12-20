@@ -924,6 +924,10 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
 .cat li{padding:13px 0;border-bottom:1px solid var(--line)}
 .cat li b{font-weight:400;color:var(--ink);font-size:16.5px}
 .cat li small{display:block;color:var(--mute);font-size:13.5px;line-height:1.65;margin-top:2px}
+#program .cat li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:18px;align-items:baseline}
+#program .cat li small{grid-column:1}
+#program .cat li .pr{grid-column:2;grid-row:1 / span 2;align-self:start;padding-top:2px;text-align:right;white-space:nowrap;font-family:"Marcellus",Georgia,serif;font-size:15.5px;letter-spacing:.02em;color:var(--champ)}
+#program .cat li .pr i{font-style:normal;font:300 12px/1.4 "Noto Sans KR","Noto Sans SC",system-ui,sans-serif;font-size:12px;letter-spacing:0;color:var(--mute);margin-right:4px}
 .cat .set b::after{content:"SET";font-family:"Marcellus",serif;font-size:10.5px;letter-spacing:.2em;color:var(--gold2);border:1px solid var(--brass);padding:1px 5px 0 7px;margin-left:10px;vertical-align:2px}
 .cat .note{color:var(--dim);font-size:13px;margin-top:12px;line-height:1.7}
 @media(max-width:820px){.menu{grid-template-columns:minmax(0,1fr)}.cat li{padding:11px 0}}
@@ -932,60 +936,60 @@ html[data-lang="en"] .num .nl{grid-template-columns:minmax(0,1fr)}
  <details>
   <summary><h2 data-i="p_h">All treatments</h2><i class="fx" aria-hidden="true"></i></summary>
   <div class="fb">
-   <p class="lead" data-i="p_lead">Every treatment is priced per session. Current prices are on our fee page.</p>
+   <p class="lead" data-i="p_lead">Every treatment is priced per session. Prices include VAT, medication and anesthesia, with nothing added on top.</p>
   <div class="menu">
    <div>
     <div class="cat"><h3><span data-i="c_fil">Fillers</span><em class="eng">FILLER</em></h3><ul>
-      <li><b data-i="i_f1">Lip volume and corners</b><small data-i="d_f1">Lip filler + mouth-corner filler + mouth-corner toxin</small></li>
-      <li><b data-i="i_f2">Chin filler + chin toxin</b><small data-i="d_f2">For a short chin and chin dimpling</small></li>
-      <li><b data-i="i_f3">Nose-bridge filler</b><small data-i="d_f3">Nose-bridge line</small></li>
-      <li><b data-i="i_f4">Forehead / cheeks 2cc · nasolabial folds</b><small data-i="d_f4">Hollow forehead · cheeks (front, side, cheekbone, under-eye) · smile lines</small></li>
-      <li><b data-i="i_f5">Filler dissolving</b><small data-i="d_f5">An injection that dissolves hyaluronic acid filler</small></li>
+      <li><b data-i="i_f1">Lip volume and corners</b><small data-i="d_f1">Lip filler + mouth-corner filler + mouth-corner toxin</small><span class="pr">₩319,000</span></li>
+      <li><b data-i="i_f2">Chin filler + chin toxin</b><small data-i="d_f2">For a short chin and chin dimpling</small><span class="pr">₩297,000</span></li>
+      <li><b data-i="i_f3">Nose-bridge filler</b><small data-i="d_f3">Nose-bridge line</small><span class="pr">₩297,000</span></li>
+      <li><b data-i="i_f4">Forehead / cheeks 2cc · nasolabial folds</b><small data-i="d_f4">Hollow forehead · cheeks (front, side, cheekbone, under-eye) · smile lines</small><span class="pr">₩396,000</span></li>
+      <li><b data-i="i_f5">Filler dissolving</b><small data-i="d_f5">An injection that dissolves hyaluronic acid filler</small><span class="pr">₩55,000~99,000</span></li>
     </ul><p class="note" data-i="n_fil">Product used · The Chaeum Premium, a hyaluronic acid filler by Hugel. It can be dissolved if needed.</p></div>
 
     <div class="cat"><h3><span data-i="c_bst">Skin boosters</span><em class="eng">SKIN BOOSTER</em></h3><ul>
-      <li><b data-i="i_k1">Rejuran HB+ 2cc</b><small data-i="d_k1">Renewal · hydration</small></li>
-      <li><b data-i="i_k2">Rejuran Black 2cc</b><small data-i="d_k2">For damaged or aging skin</small></li>
-      <li><b data-i="i_k3">PN booster (Lilied K) 4cc</b><small data-i="d_k3">The same PN ingredient family as Rejuran</small></li>
-      <li><b data-i="i_k4">Re2O 6cc</b><small data-i="d_k4">Human-derived collagen · firmness · volume</small></li>
-      <li><b data-i="i_k5">GOURI</b><small data-i="d_k5">Liquid PCL · firmness</small></li>
-      <li><b data-i="i_k6">CellREDM</b><small data-i="d_k6">Extracellular matrix · renewal · thickness</small></li>
-      <li><b data-i="i_k7">Juvelook</b><small data-i="d_k7">PDLLA · pores · scars · firmness</small></li>
-      <li><b data-i="i_k8">Water-glow injection</b><small data-i="d_k8">Hydration · glow (face · neck)</small></li>
-      <li><b data-i="i_k9">Salmon PDRN 3cc</b><small data-i="d_k9">Soothing · renewal</small></li>
+      <li><b data-i="i_k1">Rejuran HB+ 2cc</b><small data-i="d_k1">Renewal · hydration</small><span class="pr">₩385,000</span></li>
+      <li><b data-i="i_k2">Rejuran Black 2cc</b><small data-i="d_k2">For damaged or aging skin</small><span class="pr">₩385,000</span></li>
+      <li><b data-i="i_k3">PN booster (Lilied K) 4cc</b><small data-i="d_k3">The same PN ingredient family as Rejuran</small><span class="pr">₩385,000</span></li>
+      <li><b data-i="i_k4">Re2O 6cc</b><small data-i="d_k4">Human-derived collagen · firmness · volume</small><span class="pr">₩385,000</span></li>
+      <li><b data-i="i_k5">GOURI</b><small data-i="d_k5">Liquid PCL · firmness · 1 box</small><span class="pr">₩385,000</span></li>
+      <li><b data-i="i_k6">CellREDM</b><small data-i="d_k6">Extracellular matrix · renewal · thickness · 1 syringe</small><span class="pr">₩583,000</span></li>
+      <li><b data-i="i_k7">Juvelook</b><small data-i="d_k7">PDLLA · pores · scars · firmness · 1 vial</small><span class="pr">₩319,000</span></li>
+      <li><b data-i="i_k8">Water-glow injection</b><small data-i="d_k8">Hydration · glow (face · neck)</small><span class="pr">₩121,000</span></li>
+      <li><b data-i="i_k9">Salmon PDRN 3cc</b><small data-i="d_k9">Soothing · renewal</small><span class="pr">₩121,000</span></li>
     </ul><p class="note" data-i="n_bst">Skin boosters and water-glow injections across the whole face are given with three-step anesthesia and a fine 33-gauge needle.</p></div>
 
     <div class="cat"><h3><span data-i="c_bdy">Body</span><em class="eng">BODY</em></h3><ul>
-      <li><b data-i="i_d1">Seungmuwon Jusa body injection</b><small data-i="d_d1">Arms · thighs · bra-line · belly · upper back</small></li>
-      <li><b data-i="i_d2">Knees / ankles</b><small data-i="d_d2">Includes 100 units of toxin</small></li>
-      <li><b data-i="i_d3">Calf / trapezius toxin</b><small data-i="d_d3">Calf muscle · shoulder line · 200u / 300u · product chosen after consultation</small></li>
+      <li><b data-i="i_d1">Seungmuwon Jusa body injection</b><small data-i="d_d1">Arms · thighs · bra-line · belly · upper back</small><span class="pr">₩121,000</span></li>
+      <li><b data-i="i_d2">Knees / ankles</b><small data-i="d_d2">Includes 100 units of toxin</small><span class="pr">₩143,000</span></li>
+      <li><b data-i="i_d3">Calf / trapezius toxin</b><small data-i="d_d3">Calf muscle · shoulder line · 200u / 300u · product chosen after consultation</small><span class="pr"><i>200u</i> ₩99,000<br><i>300u</i> ₩126,500</span></li>
     </ul></div>
 
    </div>
    <div>
     <div class="cat"><h3><span data-i="c_stx">Skin toxin · lifting</span><em class="eng">SKIN TOXIN</em></h3><ul>
-      <li><b data-i="i_s1">Full-face skin toxin</b><small data-i="d_s1">Fine, shallow injections for pores, texture and fine lines · includes full-face wrinkle toxin</small></li>
-      <li><b data-i="i_s2">Neck skin toxin</b><small data-i="d_s2">Horizontal neck lines · neck texture</small></li>
-      <li class="set"><b data-i="i_s3">Swan-neck set</b><small data-i="d_s3">Neck skin toxin + neck water-glow, for lines and dryness together</small></li>
-      <li><b data-i="i_s4">Jawline lifting toxin</b><small data-i="d_s4">Relaxes the muscles that pull the jawline down</small></li>
-      <li><b data-i="i_s5">British lifting toxin</b><small data-i="d_s5">A wider area, from jawline to neck</small></li>
-      <li><b data-i="i_s6">Hyperhidrosis (underarms / palms)</b><small data-i="d_s6">Botulinum toxin to reduce sweating</small></li>
+      <li><b data-i="i_s1">Full-face skin toxin</b><small data-i="d_s1">Fine, shallow injections for pores, texture and fine lines · includes full-face wrinkle toxin</small><span class="pr">₩165,000</span></li>
+      <li><b data-i="i_s2">Neck skin toxin</b><small data-i="d_s2">Horizontal neck lines · neck texture</small><span class="pr">₩121,000</span></li>
+      <li class="set"><b data-i="i_s3">Swan-neck set</b><small data-i="d_s3">Neck skin toxin + neck water-glow, for lines and dryness together</small><span class="pr">₩209,000</span></li>
+      <li><b data-i="i_s4">Jawline lifting toxin</b><small data-i="d_s4">Relaxes the muscles that pull the jawline down</small><span class="pr">₩121,000</span></li>
+      <li><b data-i="i_s5">British lifting toxin</b><small data-i="d_s5">A wider area, from jawline to neck</small><span class="pr">₩220,000</span></li>
+      <li><b data-i="i_s6">Hyperhidrosis (underarms / palms)</b><small data-i="d_s6">Botulinum toxin to reduce sweating</small><span class="pr">₩121,000</span></li>
     </ul><p class="note" data-i="n_stx">Facial skin toxin is given with three-step anesthesia and a fine 33-gauge needle.</p></div>
 
     <div class="cat"><h3><span data-i="c_ctr">Contour · rolling · sculpting</span><em class="eng">CONTOUR</em></h3><ul>
-      <li><b data-i="i_c1">Contour injection</b><small data-i="d_c1">Full face (cheeks, front and side cheekbones) · under-jaw line (double chin, under the jaw, below the ears, side line) · one area / both</small></li>
-      <li><b data-i="i_c2">Rolling injection (with PDRN)</b><small data-i="d_c2">The same areas as the contour injection, with PDRN added</small></li>
-      <li class="set"><b data-i="i_c3">Contour-tox package</b><small data-i="d_c3">Full contour injection + jaw toxin</small></li>
-      <li class="set"><b data-i="i_c4">Contour upgrade set</b><small data-i="d_c4">Contour-tox package + jawline lifting toxin · for a square-jaw face</small></li>
-      <li><b data-i="i_c5">Slim-nose / slim-chin sculpting shot</b><small data-i="d_c5">Slim-nose is for the nostril and nose-tip line, and includes nostril toxin</small></li>
-      <li><b data-i="i_c6">Jowl sculpting shot</b><small data-i="d_c6">Fullness beside the mouth · only if suitable after consultation</small></li>
-      <li class="set"><b data-i="i_c7">Jowl lifting set</b><small data-i="d_c7">Sculpting shot + jawline lifting toxin · for fuller lower cheeks</small></li>
+      <li><b data-i="i_c1">Contour injection</b><small data-i="d_c1">Full face (cheeks, front and side cheekbones) · under-jaw line (double chin, under the jaw, below the ears, side line) · one area / both</small><span class="pr"><i>One area</i> ₩77,000<br><i>Full</i> ₩99,000</span></li>
+      <li><b data-i="i_c2">Rolling injection (with PDRN)</b><small data-i="d_c2">The same areas as the contour injection, with PDRN added</small><span class="pr"><i>One area</i> ₩99,000<br><i>Full</i> ₩121,000</span></li>
+      <li class="set"><b data-i="i_c3">Contour-tox package</b><small data-i="d_c3">Full contour injection + jaw toxin</small><span class="pr">₩113,300</span></li>
+      <li class="set"><b data-i="i_c4">Contour upgrade set</b><small data-i="d_c4">Contour-tox package + jawline lifting toxin · for a square-jaw face</small><span class="pr">₩209,000</span></li>
+      <li><b data-i="i_c5">Slim-nose / slim-chin sculpting shot</b><small data-i="d_c5">Slim-nose is for the nostril and nose-tip line, and includes nostril toxin</small><span class="pr">₩110,000</span></li>
+      <li><b data-i="i_c6">Jowl sculpting shot</b><small data-i="d_c6">Fullness beside the mouth · only if suitable after consultation</small><span class="pr">₩110,000</span></li>
+      <li class="set"><b data-i="i_c7">Jowl lifting set</b><small data-i="d_c7">Sculpting shot + jawline lifting toxin · for fuller lower cheeks</small><span class="pr">₩198,000</span></li>
     </ul></div>
 
     <div class="cat"><h3><span data-i="c_btx">Botulinum toxin</span><em class="eng">TOXIN</em></h3><ul>
-      <li><b data-i="i_b1">Full-face toxin, 14 areas</b><small data-i="d_b1">Forehead · frown · crow's feet · under-eye · bunny lines · nostrils · philtrum · mouth corners · chin · nasolabial · gummy smile · lip lines · jaw · temples</small></li>
-      <li><b data-i="i_b2">Single area</b><small data-i="d_b2">Any one of the 14 areas · for two or more we suggest full-face</small></li>
-      <li><b data-i="i_b3">Switch to another product</b><small data-i="d_b3">Available on request after consultation</small></li>
+      <li><b data-i="i_b1">Full-face toxin, 14 areas</b><small data-i="d_b1">Forehead · frown · crow's feet · under-eye · bunny lines · nostrils · philtrum · mouth corners · chin · nasolabial · gummy smile · lip lines · jaw · temples</small><span class="pr">₩86,900</span></li>
+      <li><b data-i="i_b2">Single area</b><small data-i="d_b2">Any one of the 14 areas · for two or more we suggest full-face</small><span class="pr">₩64,900</span></li>
+      <li><b data-i="i_b3">Switch to another product</b><small data-i="d_b3">Available on request after consultation</small><span class="pr">per 100u ₩55,000</span></li>
     </ul><p class="note" data-i="n_btx">When you return, the head doctor goes back to the record of your last areas and doses and adjusts each area again.</p></div>
    </div>
   </div>
