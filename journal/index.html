@@ -133,7 +133,7 @@ if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse|face
 var hit=function(k){try{fetch(B+k,{mode:'no-cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(function(){})}catch(_){}};
 var d=new Date(Date.now()+324e5),f=function(x){return x.toISOString().slice(0,10)},day=f(d),wk=f(new Date(d.getTime()-((d.getUTCDay()+6)%7)*864e5));
 var lg=document.documentElement.getAttribute('data-lang');if(lg!=='zh'&&lg!=='en')lg='ko';
-if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('total')}
+if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('t-'+day);hit('total')}
 if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
 /* 어디서 왔는지: 주소의 ?from= 이름표(유튜브·인스타 등)나, 없으면 들어오기 전 사이트로 나눠 기기마다 하루 한 번 센다. 네이버 예약 버튼 누름도 출처별로 센다 */
 var S=['yt','ig','th','fb','gmap','kakao','wechat','xhs','clip','blog','line','cafe'],qm=location.search.match(/[?&]from=([a-z]+)/),q=qm?qm[1]:'',src=S.indexOf(q)>=0?q:'';
