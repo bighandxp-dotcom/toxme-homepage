@@ -9,6 +9,8 @@
 <link rel="canonical" href="https://toxme.co.kr/journal/skin-toxin.html">
 <link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-toxin.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-toxin-zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/skin-toxin-tw.html">
+<link rel="alternate" hreflang="ja" href="https://toxme.co.kr/journal/skin-toxin-ja.html">
 <link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-toxin-en.html">
 <link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-toxin.html">
 <meta property="og:type" content="article">
@@ -79,7 +81,7 @@ footer .cp{margin-top:22px;font:400 11.5px/1.6 "Marcellus",Georgia,serif;letter-
 <body>
 <header class="top">
   <a class="w" href="../" lang="en">TOXME CLINIC</a>
-  <nav class="lang" aria-label="언어"><span aria-current="page" lang="ko">한국어</span><a href="skin-toxin-zh.html" lang="zh-CN" hreflang="zh-Hans">中文</a><a href="skin-toxin-en.html" lang="en" hreflang="en">EN</a></nav>
+  <nav class="lang" aria-label="언어"><span aria-current="page" lang="ko">한국어</span><a href="skin-toxin-zh.html" lang="zh-CN" hreflang="zh-Hans">中文</a><a href="skin-toxin-tw.html" lang="zh-TW" hreflang="zh-Hant">繁體</a><a href="skin-toxin-ja.html" lang="ja" hreflang="ja">日本語</a><a href="skin-toxin-en.html" lang="en" hreflang="en">EN</a></nav>
 </header>
 <main>
 <article>
@@ -132,7 +134,7 @@ if(L.getItem('tx_nc'))return;
 if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|scrap|yeti|daumoa|inspection/i.test(navigator.userAgent))return;
 var hit=function(k){try{fetch(B+k,{mode:'no-cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(function(){})}catch(_){}};
 var d=new Date(Date.now()+324e5),f=function(x){return x.toISOString().slice(0,10)},day=f(d),wk=f(new Date(d.getTime()-((d.getUTCDay()+6)%7)*864e5));
-var lg=document.documentElement.getAttribute('data-lang');if(lg!=='zh'&&lg!=='en')lg='ko';
+var lg=document.documentElement.getAttribute('data-lang');if(['zh','en','tw','ja'].indexOf(lg)<0)lg='ko';
 if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('t-'+day);hit('total')}
 if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
 /* 어디서 왔는지: 주소의 ?from= 이름표(유튜브·인스타 등)나, 없으면 들어오기 전 사이트로 나눠 기기마다 하루 한 번 센다. 네이버 예약 버튼 누름도 출처별로 센다 */
