@@ -28,7 +28,7 @@ out = ['<?xml version="1.0" encoding="UTF-8"?>',
        "<title>톡스미의원 TOXME CLINIC 저널</title>",
        "<link>https://toxme.co.kr/journal/</link>",
        '<atom:link href="https://toxme.co.kr/rss.xml" rel="self" type="application/rss+xml"/>',
-       "<description>강남역 톡스미의원. 대표원장이 상담부터 시술까지 1:1로 직접 진료하는 방식을 글로 적어 둡니다.</description>",
+       "<description>한 사람의 손으로, 한 사람의 얼굴을. 톡스미의원 대표원장이 상담부터 시술까지 직접 진료하는 방식을 글로 적어 둡니다.</description>",
        "<language>ko</language>"]
 if items:
     out.append("<lastBuildDate>%s</lastBuildDate>" % format_datetime(items[0][0]))
