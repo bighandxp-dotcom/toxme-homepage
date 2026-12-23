@@ -219,7 +219,7 @@ html.over .hd .btn{border-color:rgba(236,220,178,.55)}
   <picture aria-hidden="true"><source srcset="stage-m-poster.jpg" media="(max-width:720px)"><img src="stage-poster.jpg" alt="" width="1920" height="1080" fetchpriority="high"></picture>
   <video id="stagefilm" class="pvid" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="stage-m.mp4" media="(max-width:720px)" type="video/mp4"><source src="stage.mp4" type="video/mp4"></video>
   <i class="sent" aria-hidden="true"></i>
-  <div class="tx"><p class="t">누구에게나,<br> 서야 할 무대가 있습니다</p><p class="e" lang="en">EVERYONE HAS A STAGE</p><a class="go" href="#sumul">스물연기 보기</a></div>
+  <div class="tx"><p class="t">누구에게나,<br> 서야 할 무대가 있습니다</p><p class="e" lang="en">EVERYONE HAS A STAGE</p><a class="go" href="#sumul" role="button" data-film>스물연기 영상 보기</a></div>
 </section>
 <script>
 /* 첫 화면이 보이는 동안 머리줄을 투명하게. 머리줄 높이만큼 영상을 위로 올려 화면 맨 위부터 채움 */
@@ -333,7 +333,7 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
   </div>
 </div></section>
 <dialog class="fullv" id="fullfilm" aria-label="스물연기 소개 영상"><button type="button">닫기</button><video controls muted playsinline preload="none" poster="sumul-poster.jpg"><source src="sumul-m.mp4" media="(max-width:820px)" type="video/mp4"><source src="sumul.mp4" type="video/mp4"></video></dialog>
-<script>(function(){var d=document.getElementById('fullfilm'),v=d.querySelector('video');document.querySelectorAll('[data-film]').forEach(function(b){b.addEventListener('click',function(){d.showModal();v.play().catch(function(){})})});
+<script>(function(){var d=document.getElementById('fullfilm'),v=d.querySelector('video');document.querySelectorAll('[data-film]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();d.showModal();v.play().catch(function(){})})});
 d.querySelector('button').addEventListener('click',function(){d.close()});d.addEventListener('close',function(){v.pause()})})();</script>
 <script>
 /* 2026-12-18 원장 결정: 스물연기 할인 기간은 2027-01-31까지, 그 뒤 한 달씩 자동 연장(그달 말일까지로 표시) */
