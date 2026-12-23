@@ -1527,7 +1527,8 @@ html[data-lang=en] .cp.t .c0{font-size:clamp(50px,7.4vw,140px)}
 @media(prefers-reduced-motion:no-preference){.real .rend .rm,.real .rend .rn{opacity:0;transform:translateY(10px)}.real .rend .rs{clip-path:inset(-10% 100% -10% -4%)}
 .real .rend.on .rm,.real .rend.on .rn{opacity:1;transform:none;transition:opacity 1.5s ease,transform 1.7s cubic-bezier(.2,.65,.2,1)}.real .rend.on .rs{clip-path:inset(-10% -6% -10% -4%);transition:clip-path 2.1s cubic-bezier(.45,.05,.3,1) 1.5s}.real .rend.on .rn{transition-delay:3.3s}}
 /* 스킨톡스 칸: 알갱이 그림 대신 금 한 방울이 번지는 영상 */
-.scn.st .fs.stv{position:absolute;z-index:-1;inset:0 0 34% 0;width:auto;height:auto;aspect-ratio:auto;min-height:0;max-height:none}.scn.st .fs.stv::after,.scn.st .fs.stv picture::after{display:none}
+.scn.st .fs.stv{position:absolute;z-index:-1;inset:0 0 34% 0;width:auto;height:auto;aspect-ratio:auto;min-height:0;max-height:none}.scn.st .fs.stv picture::after{display:none}.scn.st .fs.stv::after{z-index:0;background:linear-gradient(180deg,#000,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 70%,#000 99%)}html[data-lang=zh] .scn.st .msg{text-wrap:balance}
+@media(max-width:720px){.scn.st .fs.stv{inset:0 0 auto 0;height:100vw}.scn.st .sc>.wrap{padding-top:84vw!important}}
 .scn.pr video{object-position:100% 50%}
 @media(max-width:720px){.scn.pr video{inset:0 0 auto 0;height:auto;aspect-ratio:900/960}}
 br.mo{display:none}
