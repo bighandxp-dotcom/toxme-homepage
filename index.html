@@ -332,7 +332,7 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
     </div>
   </div>
 </div></section>
-<dialog class="fullv" id="fullfilm" aria-label="스물연기 소개 영상"><button type="button">닫기</button><video controls playsinline preload="none" poster="sumul-poster.jpg"><source src="sumul-m.mp4" media="(max-width:820px)" type="video/mp4"><source src="sumul.mp4" type="video/mp4"></video></dialog>
+<dialog class="fullv" id="fullfilm" aria-label="스물연기 소개 영상"><button type="button">닫기</button><video controls muted playsinline preload="none" poster="sumul-poster.jpg"><source src="sumul-m.mp4" media="(max-width:820px)" type="video/mp4"><source src="sumul.mp4" type="video/mp4"></video></dialog>
 <script>(function(){var d=document.getElementById('fullfilm'),v=d.querySelector('video');document.querySelectorAll('[data-film]').forEach(function(b){b.addEventListener('click',function(){d.showModal();v.play().catch(function(){})})});
 d.querySelector('button').addEventListener('click',function(){d.close()});d.addEventListener('close',function(){v.pause()})})();</script>
 <script>
