@@ -107,7 +107,7 @@ ul.inc li{padding:8px 0;border-bottom:1px solid #24211d}
 <p style="margin-top:18px">네 가지를 하루에 함께 받습니다. 얼굴 전체에 주사하는 구성이라 3단계 마취와 33G 가는 바늘로 합니다.</p>
 <h2>구성과 금액</h2>
 <ul class="inc"><li>스킨톡스 · 물광주사 · 연어주사 · 기미 톤 케어</li><li>얼굴 보톡스 14부위 포함</li></ul>
-<p class="price"><s>592,900원</s>297,000원<small>부가세 포함 · 할인 기간 2027년 1월 31일까지 · 따로 받으시는 금액의 합이 592,900원입니다</small></p>
+<p class="price"><s>592,900원</s>297,000원<small>부가세 포함 · 할인 기간 <span data-sumul-end>2027년 1월 31일</span>까지 · 따로 받으시는 금액의 합이 592,900원입니다</small></p>
 <h2>스물연기와 함께 구성하실 수 있는 시술</h2>
 <dl>
 <dt>스킨부스터 추가 · 297,000원</dt><dd>리쥬란 HB+ 2cc · 리투오 · 고우리 · 셀르디엠 중 한 가지, 동일 금액 · 단품은 385,000원</dd>
@@ -166,5 +166,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"스물연기 짧은 영상: 같은 날 받아도 될까요","description":"스킨톡스와 물광주사, 같은 날 받아도 될까요? 스물연기 네 가지를 하루에 함께 보는 순서를 담은 짧은 영상입니다.","thumbnailUrl":"https://toxme.co.kr/media/shorts/sumul-261222.jpg","contentUrl":"https://toxme.co.kr/media/shorts/sumul-261222.mp4","uploadDate":"2026-12-22T15:00:00+09:00","duration":"PT14S","inLanguage":"ko","publisher":{"@id":"https://toxme.co.kr/#clinic"}}</script>
 <script>/* 영상은 대표 그림만 먼저 보이고, 화면에 들어오면 그때 불러와 소리 없이 재생한다 */(function(){var v=document.querySelector("video.lv");if(!v)return;if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.preload="auto";var r=v.play();if(r&&r.catch)r.catch(function(){})}else{v.pause()}})},{threshold:.5}).observe(v)})();</script>
+<script>/* 스물연기 이벤트는 매달 연장, 그달 말일로 표시(첫 화면과 같은 규칙) */(function(){var k=new Date(Date.now()+9*3600e3),y=k.getUTCFullYear(),m=k.getUTCMonth()+1;if(y<2027){y=2027;m=1}var d=new Date(Date.UTC(y,m,0)).getUTCDate();document.querySelectorAll('[data-sumul-end]').forEach(function(e){e.textContent=y+'년 '+m+'월 '+d+'일'})})();</script>
 </body>
 </html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#000000">
 <title>비급여 진료비용 · 제증명수수료 | 톡스미의원</title>
-<meta name="description" content="강남역 5번 출구 톡스미의원(TOXME CLINIC)의 비급여 진료비용. 스물연기, 얼굴 보톡스, 스킨톡스, 리쥬란 · 리투오 등 스킨부스터, 이마 쿠튀르 · 볼륨입꼬리 필러, 승무원주사. 부가세와 마취 포함 금액입니다.">
+<meta name="description" content="톡스미의원(TOXME CLINIC)의 비급여 진료비용. 스물연기, 얼굴 보톡스, 스킨톡스, 리쥬란 · 리투오 등 스킨부스터, 이마 쿠튀르 · 볼륨입꼬리 필러, 승무원주사. 부가세와 마취 포함 금액입니다.">
 <link rel="canonical" href="https://toxme.co.kr/fees.html">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -151,7 +151,7 @@ html[data-lang=zh] .won .ex+.in::before{content:"含VAT ";font-family:var(--sans
 <tr><th scope="row"><b data-i="s1">스물연기</b><small data-i="s1d">스킨톡스 + 얼굴 보톡스 14부위 + 물광주사 + 연어주사 + 톤 주사 + 애프터케어</small></th><td class="won"><s class="was" data-only="ko en">592,900</s><s class="was" data-only="zh">539,000</s><em class="pc">49%</em><i class="ex" data-only="zh">270,000</i><b class="in">297,000</b></td></tr>
 <tr><th scope="row"><b data-i="s2">스킨부스터 추가 · 스물연기와 함께</b><small data-i="s2d">리쥬란 HB+ 2cc · 리투오 · 고우리 · 셀르디엠 중 한 가지, 동일 금액</small></th><td class="won"><s class="was" data-only="ko en">385,000</s><s class="was" data-only="zh">350,000</s><em class="pc">23%</em><i class="ex" data-only="zh">270,000</i><b class="in">297,000</b></td></tr>
 <tr><th scope="row"><b data-i="s3">V라인 리프팅 추가 · 스물연기와 함께</b><small data-i="s3d">턱라인 보톡스 · 윤곽주사</small></th><td class="won"><s class="was" data-only="ko en">220,000</s><s class="was" data-only="zh">200,000</s><em class="pc">45%</em><i class="ex" data-only="zh">110,000</i><b class="in">121,000</b></td></tr>
-<tr><th scope="row"><b data-i="s10">스킨 쿠튀르</b><small data-i="s10d">얼굴 스물연기 + 리쥬란 HB+ 2cc · 목 스물연기 + 리쥬란 HB+ 2cc · 턱라인 브리티쉬 리프팅과 턱라인 심부볼 윤곽 · 목선과 승모근 보톡스 · 코어톡스 업그레이드 400유닛</small></th><td class="won"><s class="was" data-only="ko en">2,451,900</s><s class="was" data-only="zh">2,229,000</s><em class="pc">46%</em><i class="ex" data-only="zh">1,200,000</i><b class="in">1,320,000</b></td></tr>
+<tr><th scope="row"><b data-i="s10">스킨 쿠튀르</b><small data-i="s10d">얼굴 스물연기 + 리쥬란 HB+ 2cc · 목 스물연기 + 리쥬란 HB+ 2cc · 턱라인 브리티쉬 리프팅과 턱라인 심부볼 윤곽 · 목선과 승모근 보톡스 · 코어톡스 업그레이드 400유닛</small></th><td class="won"><i class="ex" data-only="zh">1,200,000</i><b class="in">1,320,000</b></td></tr>
 </tbody></table>
 <p class="cn" data-i="n_s">결 · 수분 · 탄력 · 톤을 하루에 함께 받는 구성입니다. 스물연기에 스킨부스터와 V라인 리프팅을 더할 수 있습니다.</p>
 <p class="cn per"><span data-only="ko">할인 기간: <span data-sumul-end>2027년 1월 31일</span>까지</span><span data-only="en">Offer period: until <span data-sumul-end>January 31, 2027</span></span><span data-only="zh">优惠期间：至 <span data-sumul-end>2027年1月31日</span></span></p>
@@ -459,7 +459,7 @@ const ok=l=>l==='ko'||l==='zh'||l==='en';
 const needSC=()=>{if(document.getElementById('sc'))return;const l=document.createElement('link');l.id='sc';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300..500&family=Noto+Serif+SC:wght@500..600&display=swap';document.head.appendChild(l)};
 const apply=l=>{
   lang=l;if(l==='zh')needSC();
-  root.dataset.lang=l;root.lang=l==='zh'?'zh-CN':l;
+  root.dataset.lang=l;root.lang=l==='zh'?'zh-CN':l;document.title={ko:'비급여 진료비용 · 제증명수수료 | 톡스미의원',zh:'非医保项目费用 | 托斯美诊所 TOXME CLINIC',en:'Treatment fees | TOXME CLINIC'}[l];
   const ix=l==='zh'?0:1;
   els.forEach(e=>{const k=e.dataset.i,t=T[k];let h=(l==='ko'||!t||t[ix]==null)?KO[k]:t[ix];
     if(l==='zh'&&review)h+='<span class="gl">'+((t&&t[2])||KO[k])+'</span>';
