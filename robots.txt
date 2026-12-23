@@ -1,6 +1,8 @@
 User-agent: *
 Disallow: /doctor.jpg
 Disallow: /signature.png
+Disallow: /media/real-m-z.jpg
+Disallow: /real-m.mp4
 Allow: /
 
 Sitemap: https://toxme.co.kr/sitemap.xml
