@@ -1,6 +1,8 @@
 User-agent: *
 Disallow: /doctor.jpg
 Disallow: /signature.png
+Disallow: /signature-l.png
+Disallow: /real.mp4
 Disallow: /media/real-m-z.jpg
 Disallow: /real-m.mp4
 Allow: /
