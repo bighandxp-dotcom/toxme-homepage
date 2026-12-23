@@ -301,9 +301,9 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
   <div>
     <ul class="pr pv">
       <li><b data-i="su_p1">스물연기</b><small data-i="su_p1s">스킨톡스 · 물광주사 · 연어주사 · 기미 톤 케어 · 얼굴 보톡스 14부위 포함</small><span class="w"><s>592,900원</s><em>49%</em><span class="n">297,000</span>원</span></li>
+      <li class="adn"><b>리투오를 함께</b><small><i>스물연기에 더하는 금액</i>리쥬란 HB+ · 고우리 · 셀르디엠 중에서 고르셔도 같은 금액</small><span class="w"><s>385,000원</s><em>23%</em><span class="n">297,000</span>원</span></li>
     </ul>
     <details class="more pf"><summary><span>스물연기와 함께 구성하실 수 있는 시술</span><i class="fx"></i></summary><div class="mb"><p class="lead">스물의 결을 기억하는 피부 관리</p><p class="lead">네 가지를 한 번의 시술로. 대표원장이 1:1로 직접 시술합니다.</p><ul class="pr pv">
-      <li><b data-i="su_p2">스킨부스터 추가</b><small data-i="su_p2s">리쥬란 HB+ 2cc · 리투오 · 고우리 · 셀르디엠 중 한 가지, 동일 금액</small><span class="w"><s>385,000원</s><em>23%</em><span class="n">297,000</span>원</span></li>
       <li><b data-i="su_p3">V라인 리프팅 추가</b><small data-i="su_p3s">턱라인 보톡스 · 윤곽주사</small><span class="w"><s>220,000원</s><em>45%</em><span class="n">121,000</span>원</span></li>
     </ul></div></details>
     <p class="ev"><b data-ev="이벤트">이달의 이벤트</b><span><span data-sumul-end>2027년 1월 31일</span>까지</span></p><p class="per" data-i="su_per">스물연기와 함께 구성하는 시술까지 · 줄 그은 금액은 할인 전 금액 · 부가세 포함</p>
@@ -1486,6 +1486,11 @@ html[data-lang=en] .cp.t .c0{font-size:clamp(50px,7.4vw,140px)}
 @media(max-width:720px){.scn.fm.fc .fs::after{background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,0) 8%,rgba(0,0,0,0) 44%,rgba(0,0,0,.72) 62%,rgba(0,0,0,.84) 90%,#000)}}
 /* 큰 글자가 휴대폰 글자 크기 설정이 커도 한 자씩 떨어지지 않게 */
 .sgn .sh .big,.cp.t .c0,.cp.k .c0{white-space:nowrap}
+.lx .pr.pv li.adn{display:grid;grid-template-columns:1fr auto;gap:10px 18px;align-items:center;padding-block:22px}
+.lx .pr.pv li.adn>*{grid-area:auto;margin:0}
+.lx .pr.pv li.adn b{font-size:clamp(19px,1.7vw,24px);white-space:nowrap}.lx .pr.pv li.adn .w{grid-column:2;grid-row:1;white-space:nowrap}
+.lx .pr.pv li.adn .n{font-size:clamp(25px,2.3vw,34px)}
+.lx .pr.pv li.adn small{grid-column:1/-1;grid-row:2;line-height:1.65;word-break:keep-all}.lx .pr.pv li.adn small i{display:block;font-style:normal;color:#e9d3a1}
 .scn.pr video{object-position:100% 50%}
 @media(max-width:720px){.scn.pr video{inset:0 0 auto 0;height:auto;aspect-ratio:900/1040}}
 br.mo{display:none}
