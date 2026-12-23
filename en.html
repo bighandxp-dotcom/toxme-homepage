@@ -1475,6 +1475,10 @@ html[data-lang=en] .cp.t .c0{font-size:clamp(50px,7.4vw,140px)}
 @media(max-width:720px){.scn.st .sc{display:block!important;min-height:0!important}.scn.st picture{position:relative!important;display:block;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:1/.86}.scn.st picture::after{inset:-2px!important;background:linear-gradient(180deg,#000,rgba(0,0,0,0) 14%,rgba(0,0,0,0) 74%,#000)!important}.scn.st .sc .wrap{padding-top:10px}}
 .scn.st .sn{color:#f8ebc9}.scn.st .msg{color:#fff!important}.scn.st .pz span,.scn.st .pz small{color:#e4dfd4!important}
 @media(max-width:720px){.scn.fm.fc .fs::after{background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,0) 8%,rgba(0,0,0,0) 44%,rgba(0,0,0,.72) 62%,rgba(0,0,0,.84) 90%,#000)}}
+/* 큰 글자가 휴대폰 글자 크기 설정이 커도 한 자씩 떨어지지 않게 */
+.sgn .sh .big,.cp.t .c0,.cp.k .c0{white-space:nowrap}
+br.mo{display:none}
+@media(max-width:720px){br.mo{display:inline}.sgn .sh .big{font-size:min(11vw,46px)}html:not([data-lang=en]) .cp.t .c0{font-size:24vw;line-height:1.1}}
 </style>
 <script>/* 큰 그림이 화면에 들어올 때 천천히 나타남 */(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var e=document.querySelectorAll('.lq li,.cs,.scn .sc,.lng,.tls li');var o=new IntersectionObserver(function(x){x.forEach(function(i){if(i.isIntersecting){i.target.classList.add('in')}})},{rootMargin:'0px 0px -12% 0px'});e.forEach(function(n){n.classList.add('rv');o.observe(n)});var z=new IntersectionObserver(function(x){x.forEach(function(i){i.target.classList.toggle('on',i.isIntersecting)})});document.querySelectorAll('.scn .sc,.lq li').forEach(function(n){z.observe(n)})})();</script>
 <script>/* 안내 칸이 한 줄 안에 접혀 있으므로, 메뉴나 주소로 그 칸을 찾아오면 먼저 펼침 */(function(){var d=document.getElementById('info');function op(h){if(!h||h.length<2)return;var t=null;try{t=document.getElementById(decodeURIComponent(h.slice(1)))}catch(_){}if(t&&d.contains(t))d.open=true}addEventListener('hashchange',function(){op(location.hash)});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)op(a.getAttribute('href'))},true);op(location.hash)})();</script>
@@ -1731,5 +1735,6 @@ if(q&&getComputedStyle(q).position==='sticky')off+=q.getBoundingClientRect().hei
 var y=t.getBoundingClientRect().top+pageYOffset-off;if(Math.abs(pageYOffset-y)>2)scrollTo(0,y)}
 go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventListener('load',function(){go();setTimeout(go,400)})})();
 </script>
+<script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 </body>
 </html>
