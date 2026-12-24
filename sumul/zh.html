@@ -109,7 +109,6 @@ header{padding:8px 20px}
 <nav class="ot" aria-label="其他项目"><a href="../signature/zh.html"><b>招牌项目</b></a><a href="../body/zh.html"><b>身体溶脂针</b></a><a href="../zh.html"><b>托斯美诊所官网</b></a></nav>
 </main>
 <footer><p class="en" lang="en">TOXME CLINIC</p><p>首尔瑞草区江南大路53街12号 Solatium City 5楼508室<br><span lang="ko">서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호</span></p><p>周一至周五 10:00~15:30 · 周六、周日及韩国公休日休诊 · 预约制</p><p>营业登记号 782-26-00169</p><p>能否治疗及用量由代表院长面诊后决定。效果和维持时间因人而异，可能出现肿胀、淤青等。</p><p lang="en">© 2014–2027 TOXME CLINIC</p></footer>
-<dialog id="wx" aria-labelledby="wxh"><button type="button" class="xx" aria-label="关闭"></button><h2 id="wxh">微信咨询</h2><img src="../wechat-qr.png" width="574" height="574" alt="托斯美诊所微信二维码"><p class="id">toxmeclinic</p><p>长按或扫描二维码添加好友，发送想咨询的项目和来韩日期即可。</p><p id="wxs" role="status" aria-live="polite"></p></dialog>
 <script>/* 방문 집계: 쿠키 없이 기기마다 하루 한 번, 주에 한 번만 센다. 이름과 주소 같은 개인 정보는 보내지 않는다 */
 (function(){try{
 var h=location.hostname;if(h!=='toxme.co.kr'&&h!=='www.toxme.co.kr')return;
@@ -139,9 +138,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pf.kakao.com/_USqrl"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_kd')!==day+'-'+s){L.setItem('tx_kd',day+'-'+s);hit('k-'+wk+'-'+s)}},true);
 }catch(_){}})();
 </script>
-<script>/* 영상은 화면에 들어올 때만 소리 없이 돈다. 동작 줄이기와 데이터 절약에서는 그림만. 위챗 단추는 아이디를 복사하고 QR을 보여 준다 */(function(){var d=document,c=navigator.connection,no=matchMedia('(prefers-reduced-motion:reduce)').matches||(c&&c.saveData);if(!no&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(x){x.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()})},{threshold:.25});d.querySelectorAll('video').forEach(function(v){v.addEventListener('playing',function(){v.classList.add('on')});o.observe(v)})}else d.querySelectorAll('video.lv').forEach(function(v){v.controls=true});
-var w=d.getElementById('wx');d.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-copy]');if(b){var t=b.getAttribute('data-copy'),s=d.getElementById('wxs'),ok=function(){if(s)s.textContent=b.getAttribute('data-done')||''};try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(_){}if(w&&w.showModal&&!w.open)w.showModal();return}if(w&&w.open&&(e.target===w||(e.target.closest&&e.target.closest('.xx'))))w.close()})})();</script>
+<script>/* 영상은 화면에 들어올 때만 소리 없이 돈다. 동작 줄이기와 데이터 절약에서는 그림만. 위챗 단추는 아이디를 복사하고 QR을 보여 준다 */(function(){var d=document,c=navigator.connection,no=matchMedia('(prefers-reduced-motion:reduce)').matches||(c&&c.saveData);if(!no&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(x){x.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()})},{threshold:.25});d.querySelectorAll('video').forEach(function(v){v.addEventListener('playing',function(){v.classList.add('on')});o.observe(v)})}else d.querySelectorAll('video.lv').forEach(function(v){v.controls=true});})();</script>
 <script>/* 스물연기 이벤트는 매달 연장, 그달 말일로 표시(첫 화면과 같은 규칙) */(function(){var k=new Date(Date.now()+9*3600e3),y=k.getUTCFullYear(),m=k.getUTCMonth()+1,l=document.documentElement.getAttribute('data-lang');if(y<2027){y=2027;m=1}var d=new Date(Date.UTC(y,m,0)).getUTCDate(),M=['January','February','March','April','May','June','July','August','September','October','November','December'];document.querySelectorAll('[data-sumul-end]').forEach(function(e){e.textContent=l==='zh'?y+'年'+m+'月'+d+'日':l==='en'?M[m-1]+' '+d+', '+y:y+'년 '+m+'월 '+d+'일'})})();</script>
 <script src="../guard.js?v=261224p" defer></script>
+<script src="../go.js?v=261224r2" defer></script>
 </body>
 </html>

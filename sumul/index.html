@@ -143,5 +143,6 @@ var w=d.getElementById('wx');d.addEventListener('click',function(e){var b=e.targ
 <script>/* 스물연기 이벤트는 매달 연장, 그달 말일로 표시(첫 화면과 같은 규칙) */(function(){var k=new Date(Date.now()+9*3600e3),y=k.getUTCFullYear(),m=k.getUTCMonth()+1,l=document.documentElement.getAttribute('data-lang');if(y<2027){y=2027;m=1}var d=new Date(Date.UTC(y,m,0)).getUTCDate(),M=['January','February','March','April','May','June','July','August','September','October','November','December'];document.querySelectorAll('[data-sumul-end]').forEach(function(e){e.textContent=l==='zh'?y+'年'+m+'月'+d+'日':l==='en'?M[m-1]+' '+d+', '+y:y+'년 '+m+'월 '+d+'일'})})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"스물연기 짧은 영상: 같은 날 받아도 될까요","description":"스킨톡스와 물광주사, 같은 날 받아도 될까요? 스물연기 네 가지를 하루에 함께 보는 순서를 담은 짧은 영상입니다.","thumbnailUrl":"https://toxme.co.kr/media/shorts/sumul-261222.jpg","contentUrl":"https://toxme.co.kr/media/shorts/sumul-261222.mp4","uploadDate":"2026-12-22T15:00:00+09:00","duration":"PT14S","inLanguage":"ko","publisher":{"@id":"https://toxme.co.kr/#clinic"}}</script>
 <script src="../guard.js?v=261224p" defer></script>
+<script src="../go.js?v=261224r2" defer></script>
 </body>
 </html>

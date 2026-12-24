@@ -95,9 +95,11 @@ h1{font-family:var(--ks);font-weight:500;font-size:clamp(29px,4.3vw,56px);line-h
   </dl>
   <nav class="jump" aria-label="이 화면에서 이동"><a href="#fee" data-i="j1">비급여 진료비용</a><a href="#cert" data-i="j2">제증명수수료</a></nav>
   <div class="bk">
-    <button type="button" class="btn fill" data-only="zh" data-wx="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
-    <a class="btn fill" data-only="ko en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="k_nv">네이버 예약</a>
+    <button type="button" class="btn fill" data-only="zh" data-copy="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
+    <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko" data-i="k_nv">네이버 예약</a>
+    <a class="btn" data-only="ko" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn fill" data-only="en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="en" data-i="k_nv">네이버 예약</a>
     <a class="btn" data-only="zh" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
   </div>
 </header>
@@ -236,9 +238,11 @@ thead .won{text-align:right}
     <li data-i="n4">금액이 바뀌면 변경일과 함께 이 화면에 다시 알려 드립니다.</li>
   </ul>
   <div class="bk end2">
-    <button type="button" class="btn fill" data-only="zh" data-wx="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
-    <a class="btn fill" data-only="ko en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="k_nv">네이버 예약</a>
+    <button type="button" class="btn fill" data-only="zh" data-copy="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
+    <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko" data-i="k_nv">네이버 예약</a>
+    <a class="btn" data-only="ko" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn fill" data-only="en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="en" data-i="k_nv">네이버 예약</a>
     <a class="btn" data-only="zh" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
   </div>
 </section>
@@ -484,7 +488,6 @@ if(!ok(first)){first=null;try{first=localStorage.getItem('toxme-lang')}catch(_){
 if(!ok(first))first=(navigator.language||'').toLowerCase().startsWith('zh')?'zh':'ko';
 apply(first);
 /* 위챗 버튼(중국어 화면): 아이디를 복사하고 버튼 글자로 알려 준다 */
-$$('[data-wx]').forEach(b=>b.addEventListener('click',async()=>{let done=false;try{await navigator.clipboard.writeText(b.dataset.wx);done=true}catch(_){}const t=T[done?'k_ok':'k_no'],ix=lang==='zh'?0:1;b.textContent=lang==='ko'?t[2]:t[ix];setTimeout(()=>apply(lang),4000)}));
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(ok(h)){apply(h);save(h)}});
 }
 </script>
@@ -508,5 +511,6 @@ var d=new Date(Date.UTC(y,m,0)).getUTCDate();
 var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
 el.forEach(function(e){var L=(e.parentNode.getAttribute('data-only')||'ko');e.textContent=L==='zh'?y+'年'+m+'月'+d+'日':L==='en'?M[m-1]+' '+d+', '+y:y+'년 '+m+'월 '+d+'일'})})();
 </script>
+<script src="go.js?v=261224r2" data-n="bkw" defer></script>
 </body>
 </html>

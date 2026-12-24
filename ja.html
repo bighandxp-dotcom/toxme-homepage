@@ -215,8 +215,8 @@ html[data-lang=en] .ld .lds li{grid-template-columns:7.2em 1fr}
 .gd li span{display:block;margin-top:4px;color:var(--mute);font-size:15.5px;line-height:1.75}
 .gd li .adr{margin-top:6px;padding:4px 0 2px;background:none;border:0;border-bottom:1px solid var(--brass);color:var(--champ);font-size:14.5px;cursor:pointer}
 .gdq{text-align:center}
-.gdq .plate{display:block;width:min(100%,250px);margin:0 auto;background:#f6f1e6;padding:9px;border:1px solid var(--gold)}
-.gdq .plate img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.gdq .plate{display:block;width:min(100%,250px);margin:0 auto}
+.gdq .plate img{display:block;width:100%;height:auto}
 .gdq .gid{margin:18px 0 0;font:400 23px/1.4 "Marcellus",serif;letter-spacing:.06em;color:var(--champ)}
 .gdq .gk{display:inline-block;margin-top:20px}
 .gdq .btn{margin-top:18px;width:min(100%,300px)}
@@ -1004,8 +1004,8 @@ html.fee-on{overflow:hidden}
 .wxx::before,.wxx::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1px;background:var(--silver)}
 .wxx::before{transform:rotate(45deg)}.wxx::after{transform:rotate(-45deg)}
 .wxq{align-self:start;text-align:center}
-.wxq .plate{background:#f6f1e6;padding:6px;border:1px solid var(--brass)}
-.wxq img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.wxq .plate{border:0}
+.wxq img{display:block;width:100%;height:auto}
 .wxq .cap{margin-top:12px;font-size:13.5px;line-height:1.65;color:var(--mute)}
 .wxq .cap .in,html.in-wx .wxq .cap .out{display:none}html.in-wx .wxq .cap .in{display:inline}
 .wxsv{margin-top:12px;text-align:center;font-size:13px;color:var(--mute);line-height:1.6}.wxsv .tl{display:inline-block;background:none;border:0;border-bottom:1px solid var(--brass);padding:0 0 1px;font-size:14px;color:var(--champ)}.wxsv span{display:block;margin-top:4px}
@@ -1105,7 +1105,7 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
 <style></style>
 <section class="scn fm byh l" id="byhand"><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/hand-m-z.jpg?v=261224k"><source media="(prefers-reduced-motion:reduce)" srcset="media/hand-z.jpg?v=261224k"><source media="(max-width:720px)" srcset="media/hand-m-a.jpg?v=261224k"><img src="media/hand-a.jpg?v=261224k" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="hand-m.mp4?v=261224k" media="(max-width:720px)" type="video/mp4"><source src="hand.mp4?v=261224k" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><p class="eng" lang="en">BY HAND, SINCE 2014</p><h2 class="msg">レーザーはありません。<br>2014年から、<br class="mbr">手だけで仕立てます。</h2><p class="wt">手にするのは、注射器とカニューレだけ。</p></div></div></div></section>
 <section class="band doc ld" id="doctor"><div class="wrap"><div class="ldg">
-  <figure class="pt"><img src="doctor.jpg?v=261224q" srcset="doctor-800.jpg?v=261224q 800w, doctor.jpg?v=261224q 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="トクスミクリニック 代表院長"></figure>
+  <figure class="pt"><img src="doctor.jpg?v=261224r2" srcset="doctor-800.jpg?v=261224r2 800w, doctor.jpg?v=261224r2 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="トクスミクリニック 代表院長"></figure>
   <div class="ldt"><p class="eng" lang="en">ONE DOCTOR, ONE PATIENT</p><p class="state" data-i="h_state">ひとりの手で、<br>ひとりの顔を</p><p class="ldk">トクスミに、カウンセラーはいません。</p><p class="ldl">最初のごあいさつから最後のご案内まで、<br class="mbr">代表院長が1対1で診療します</p><ul class="lds"><li><b>カウンセリング</b><span>自ら伺い、自ら説明します</span></li><li><b>施術</b><span>お話を伺ったその手で行います</span></li><li><b>施術のあと</b><span>お帰りになったあとも、自らお返事します</span></li></ul>
     <div class="ldn who"><div><p class="role" data-i="dr_role">代表院長</p><h2 class="nm"></h2></div><div class="sg"><img src="signature.png" width="440" height="329" loading="lazy" decoding="async" alt="代表院長の直筆サイン"></div></div>
     <div class="gor"><a class="btn go1" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">予約 · 相談</a><a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">KakaoTalkで相談</a></div>
@@ -1463,9 +1463,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <dialog class="wx" id="wx" aria-labelledby="wx-h"><div class="wxin">
   <button type="button" class="wxx" id="wx-x" aria-label="閉じる"></button>
   <div class="wxq">
-    <div class="plate"><img src="wechat-qr.png" width="574" height="574" alt="トクスミクリニック WeChat QRコード"></div>
+    <div class="plate"><img src="wechat-qr.png?v=261224r2" width="800" height="800" loading="lazy" decoding="async" alt="トクスミクリニック WeChat QRコード"></div>
     <p class="cap"><span class="in" data-i="wx_c1">QRコードを長押しして友だち追加</span><span class="out" data-i="wx_c2">WeChatの「スキャン」で追加するか、IDをコピーして検索してください</span></p>
-    <p class="wxsv"><a class="tl" href="wechat-qr.png" download="TOXME-wechat-qr.png">QRコードを保存</a><span>保存したあと、WeChatの「スキャン」で画像を選ぶと追加できます</span></p>
+    <p class="wxsv"><a class="tl" href="wechat-card.jpg" download="TOXME-wechat.jpg">QRコードを保存</a><span>保存したあと、WeChatの「スキャン」で画像を選ぶと追加できます</span></p>
   </div>
   <div class="wxt">
     <p class="eng" lang="en">WECHAT</p>

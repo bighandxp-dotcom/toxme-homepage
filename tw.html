@@ -215,8 +215,8 @@ html[data-lang=en] .ld .lds li{grid-template-columns:7.2em 1fr}
 .gd li span{display:block;margin-top:4px;color:var(--mute);font-size:15.5px;line-height:1.75}
 .gd li .adr{margin-top:6px;padding:4px 0 2px;background:none;border:0;border-bottom:1px solid var(--brass);color:var(--champ);font-size:14.5px;cursor:pointer}
 .gdq{text-align:center}
-.gdq .plate{display:block;width:min(100%,250px);margin:0 auto;background:#f6f1e6;padding:9px;border:1px solid var(--gold)}
-.gdq .plate img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.gdq .plate{display:block;width:min(100%,250px);margin:0 auto}
+.gdq .plate img{display:block;width:100%;height:auto}
 .gdq .gid{margin:18px 0 0;font:400 23px/1.4 "Marcellus",serif;letter-spacing:.06em;color:var(--champ)}
 .gdq .gk{display:inline-block;margin-top:20px}
 .gdq .btn{margin-top:18px;width:min(100%,300px)}
@@ -1004,8 +1004,8 @@ html.fee-on{overflow:hidden}
 .wxx::before,.wxx::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1px;background:var(--silver)}
 .wxx::before{transform:rotate(45deg)}.wxx::after{transform:rotate(-45deg)}
 .wxq{align-self:start;text-align:center}
-.wxq .plate{background:#f6f1e6;padding:6px;border:1px solid var(--brass)}
-.wxq img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.wxq .plate{border:0}
+.wxq img{display:block;width:100%;height:auto}
 .wxq .cap{margin-top:12px;font-size:13.5px;line-height:1.65;color:var(--mute)}
 .wxq .cap .in,html.in-wx .wxq .cap .out{display:none}html.in-wx .wxq .cap .in{display:inline}
 .wxsv{margin-top:12px;text-align:center;font-size:13px;color:var(--mute);line-height:1.6}.wxsv .tl{display:inline-block;background:none;border:0;border-bottom:1px solid var(--brass);padding:0 0 1px;font-size:14px;color:var(--champ)}.wxsv span{display:block;margin-top:4px}
@@ -1022,6 +1022,7 @@ html.fee-on{overflow:hidden}
 .wxst{min-height:1.7em;margin-top:12px;font-size:13.5px;line-height:1.7;color:var(--champ)}
 html.wx-on{overflow:hidden}
 @media(max-width:720px){.wx{width:100vw;max-width:100vw;margin:auto 0 0;max-height:92dvh;border-width:1px 0 0}.wxin{grid-template-columns:minmax(0,1fr);padding:34px 20px 22px}.wxq{width:min(100%,220px);margin-inline:auto}.wxt .btn{width:100%}}
+.wmo,.wxq .alt{display:none}.wxt .wxop{display:none}@media(max-width:720px){html:not(.in-wx) .wxt{order:0}html:not(.in-wx) .wxq{order:1;width:100%;padding-top:22px;border-top:1px solid var(--line2)}html:not(.in-wx) .wxq .plate{width:190px;margin-inline:auto}html:not(.in-wx) .wxq .alt{display:block;margin-bottom:14px;font-size:14px;color:var(--silver)}html:not(.in-wx) .wpc{display:none}html:not(.in-wx) .wmo{display:inline}html:not(.in-wx) .wxt .wxop{display:flex;min-height:58px;margin-top:10px;background:linear-gradient(100deg,#bd9850,#eedcaf 52%,#c5a059);color:#1a1408;font-size:17px;font-weight:600;letter-spacing:.04em}.wxt h2{margin:10px 0 14px}.wxin{gap:26px}}
 /* 중국어 화면 오시는 길: 지도 다섯 가지와 안내 화면 단추 */
 .info .row.mps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:620px}
 .mps .btn{padding-inline:10px;white-space:nowrap}.mps .btn.fill{order:9}
@@ -1113,7 +1114,7 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
 <style></style>
 <section class="scn fm byh l" id="byhand"><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/hand-m-z.jpg?v=261224k"><source media="(prefers-reduced-motion:reduce)" srcset="media/hand-z.jpg?v=261224k"><source media="(max-width:720px)" srcset="media/hand-m-a.jpg?v=261224k"><img src="media/hand-a.jpg?v=261224k" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="hand-m.mp4?v=261224k" media="(max-width:720px)" type="video/mp4"><source src="hand.mp4?v=261224k" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><p class="eng" lang="en">BY HAND, SINCE 2014</p><h2 class="msg">沒有雷射。<br>自2014年起，<br class="mbr">只憑一雙手。</h2><p class="wt">手中只有兩樣：注射器與鈍針。</p></div></div></div></section>
 <section class="band doc ld" id="doctor"><div class="wrap"><div class="ldg">
-  <figure class="pt"><img src="doctor.jpg?v=261224q" srcset="doctor-800.jpg?v=261224q 800w, doctor.jpg?v=261224q 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="托斯美診所 代表院長"></figure>
+  <figure class="pt"><img src="doctor.jpg?v=261224r2" srcset="doctor-800.jpg?v=261224r2 800w, doctor.jpg?v=261224r2 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="托斯美診所 代表院長"></figure>
   <div class="ldt"><p class="eng" lang="en">ONE DOCTOR, ONE PATIENT</p><p class="state" data-i="h_state">一人之手，<br>一人之顏</p><p class="ldk">托斯美沒有諮詢師。</p><p class="ldl">從第一聲問候到最後的叮囑，<br class="mbr">代表院長 1對1 私密看診</p><ul class="lds"><li><b>面診</b><span>親自傾聽，親自說明</span></li><li><b>施打</b><span>由面診的那雙手親自完成</span></li><li><b>術後</b><span>回家之後，也親自回覆</span></li></ul>
     <div class="ldn who"><div><p class="role" data-i="dr_role">代表院長</p><h2 class="nm"></h2></div><div class="sg"><img src="signature.png" width="440" height="329" loading="lazy" decoding="async" alt="代表院長的親筆簽名"></div></div>
     <div class="gor"><a class="btn go1" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">預約 · 諮詢</a><a class="tl" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">用 KakaoTalk 詢問</a></div>
@@ -1689,25 +1690,26 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <dialog class="wx" id="wx" aria-labelledby="wx-h"><div class="wxin">
   <button type="button" class="wxx" id="wx-x" aria-label="關閉"></button>
   <div class="wxq">
-    <div class="plate"><img src="wechat-qr.png" width="574" height="574" alt="托斯美診所微信 QR 碼"></div>
+    <p class="alt">也可以使用 QR 碼</p>
+    <div class="plate"><img src="wechat-qr.png?v=261224r2" width="800" height="800" loading="lazy" decoding="async" alt="托斯美診所微信 QR 碼"></div>
     <p class="cap"><span class="in" data-i="wx_c1">長按 QR 碼，識別後加入好友</span><span class="out" data-i="wx_c2">請用微信「掃一掃」加入，或複製微信號搜尋</span></p>
-    <p class="wxsv"><a class="tl" href="wechat-qr.png" download="TOXME-wechat-qr.png">儲存 QR 碼到相簿</a><span>儲存後在微信「掃一掃」中選擇相簿即可加入</span></p>
+    <p class="wxsv"><a class="tl" href="wechat-card.jpg" download="TOXME-wechat.jpg">儲存 QR 碼到相簿</a><span>儲存後在微信「掃一掃」中選擇相簿即可加入</span></p>
   </div>
   <div class="wxt">
     <p class="eng" lang="en">WECHAT</p>
     <h2 id="wx-h" data-i="wx_h">微信諮詢</h2>
     <p class="idr"><span data-i="wx_id">微信號</span><b>toxmeclinic</b><button type="button" class="tl" data-copy="toxmeclinic">複製微信號</button></p>
+    <p class="wxst" id="wx-st" role="status" aria-live="polite"></p>
+    <a class="btn wxop" href="weixin://">開啟微信</a>
     <ol class="wxs">
-      <li data-i="wx_s1">掃碼或搜尋微信號，加入好友。</li>
+      <li data-i="wx_s1"><span class="wpc">掃碼或搜尋微信號，加入好友。</span><span class="wmo">在微信右上角點「＋」，選擇「新增朋友」，貼上微信號搜尋。</span></li>
       <li data-i="wx_s2">傳送以下內容，如方便可附一張正面照片，我們會在看診時間內依次回覆。</li>
     </ol>
     <pre class="tpl" data-i="wx_tpl">姓名：
 想諮詢的項目：
 來韓日期：
 想了解的問題：</pre>
-    <button type="button" class="btn fill" id="wx-tc" data-i="wx_tc">複製諮詢內容</button>
-    <a class="btn wxop" href="weixin://" data-copy="toxmeclinic">複製微信號並開啟微信</a>
-    <p class="wxst" id="wx-st" role="status" aria-live="polite"></p>
+    <button type="button" class="btn" id="wx-tc" data-i="wx_tc">複製諮詢內容</button>
   </div>
 </div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1746,8 +1748,9 @@ if(wx){wx.addEventListener('close',()=>root.classList.remove('wx-on'));
   wx.addEventListener('click',e=>{if(e.target===wx)wxClose()});
   wxx.addEventListener('click',wxClose);
   const TP={ok:{ko:'보낼 내용을 복사했습니다. 위챗 대화창에 붙여 넣어 주세요.',zh:'已複製，請貼上到微信對話方塊傳送。',en:'Copied. Paste it into your WeChat chat.'},no:{ko:'복사하지 못했습니다. 내용을 길게 눌러 직접 복사해 주세요.',zh:'複製失敗，請長按文字手動複製。',en:'Could not copy. Press and hold the text to copy it.'}};
-  document.getElementById('wx-tc').addEventListener('click',async()=>{const tp=document.querySelector('[data-i="wx_tpl"]'),txt=tp?tp.textContent:'';let done=false;try{await navigator.clipboard.writeText(txt);done=true}catch(_){}say(TP[done?'ok':'no'][lang])})}
-$$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{if(wx&&!wx.contains(b))wxOpen();let done=false;try{await navigator.clipboard.writeText(b.dataset.copy);done=true}catch(_){}say(MSG[done?'ok':'no'][lang])}));
+  document.getElementById('wx-tc').addEventListener('click',async()=>{const tp=document.querySelector('[data-i="wx_tpl"]'),txt=tp?tp.textContent:'';let done=false;try{await navigator.clipboard.writeText(txt);done=true}catch(_){}say(TP[done?'ok':'no'][lang]);if(done){const c=document.getElementById('wx-tc'),o=c.textContent;c.textContent='已複製';setTimeout(()=>{c.textContent=o},2600)}})}
+const cpy=async v=>{try{await navigator.clipboard.writeText(v);return true}catch(_){}const x=document.createElement('textarea');x.value=v;x.readOnly=true;x.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';(wx&&wx.open?wx:document.body).appendChild(x);x.select();x.setSelectionRange(0,v.length);let r=false;try{r=document.execCommand('copy')}catch(_){}x.remove();return r};
+$$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{if(wx&&!wx.contains(b))wxOpen();say(MSG[await cpy(b.dataset.copy)?'ok':'no'][lang])}));
 /* v26 한국어 주소 복사(중국어 · 영어 화면의 오시는 길): 위챗 창은 열지 않고 주소만 복사한다 */
 const AD={ok:{ko:'주소를 복사했습니다.',zh:'已複製韓文地址，可貼上到地圖應用或出示給司機。',en:'Korean address copied. Paste it into a map app or show it to your driver.'},no:{ko:'복사하지 못했습니다. 주소를 길게 눌러 직접 복사해 주세요.',zh:'複製失敗，請長按地址手動複製。',en:'Could not copy. Press and hold the address to copy it.'}};
 $$('[data-addr]').forEach(b=>b.addEventListener('click',async()=>{let done=false;try{await navigator.clipboard.writeText(b.dataset.addr);done=true}catch(_){}say(AD[done?'ok':'no'][lang])}));
