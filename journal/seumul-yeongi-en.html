@@ -159,6 +159,15 @@ var d=new Date(Date.now()+324e5),f=function(x){return x.toISOString().slice(0,10
 var lg=document.documentElement.getAttribute('data-lang');if(['zh','en','tw','ja'].indexOf(lg)<0)lg='ko';
 if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('t-'+day);hit('total')}
 if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
+/* 어디서 왔는지: 주소의 ?from= 이름표(유튜브·인스타 등)나, 없으면 들어오기 전 사이트로 나눠 기기마다 하루 한 번 센다. 네이버 예약 버튼 누름도 출처별로 센다 */
+var S=['yt','ig','th','fb','gmap','kakao','wechat','xhs','clip','blog','line','cafe','sms'],qm=location.search.match(/[?&]from=([a-z]+)/),q=qm?qm[1]:'',src=S.indexOf(q)>=0?q:'';
+if(!src){var rf='';try{rf=document.referrer?new URL(document.referrer).hostname:''}catch(_){rf=''}
+if(rf&&rf.indexOf('toxme.co.kr')<0){src=/youtube|youtu\.be/.test(rf)?'yt':/instagram/.test(rf)?'ig':/threads/.test(rf)?'th':/facebook|fb\.com/.test(rf)?'fb':/google/.test(rf)?'google':/naver/.test(rf)?'naver':/kakao|daum/.test(rf)?'kakao':/xiaohongshu|xhslink/.test(rf)?'xhs':/weixin|qq\.com/.test(rf)?'wechat':/bing/.test(rf)?'bing':'etc'}}
+if(src){L.setItem('tx_src',src);if(L.getItem('tx_sd_'+src)!==day){L.setItem('tx_sd_'+src,day);hit('s-'+wk+'-'+src)}var cm=location.search.match(/[?&]c=([a-z0-9]{1,12})/);if(q&&cm){var ck=src+'-'+cm[1];L.setItem('tx_src',ck);if(L.getItem('tx_cd_'+ck)!==day){L.setItem('tx_cd_'+ck,day);hit('c-'+wk+'-'+ck)}}}
+if(q&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(_){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="naver.me/GvWGALz5"],a[href*="booking.naver.com"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_bd')!==day+'-'+s){L.setItem('tx_bd',day+'-'+s);hit('b-'+wk+'-'+s)}},true);
+/* 2026-12-20: 카카오톡 상담 누름도 출처별로 센다(기기마다 하루 한 번). 예약 대신 카톡 상담으로 오는 사람을 놓치지 않으려고 */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pf.kakao.com/_USqrl"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_kd')!==day+'-'+s){L.setItem('tx_kd',day+'-'+s);hit('k-'+wk+'-'+s)}},true);
 }catch(_){}})();
 </script>
 <script src="../guard.js?v=261224p" defer></script>

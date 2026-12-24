@@ -823,18 +823,6 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://toxme.co.kr/sumul/</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://toxme.co.kr/signature/</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://toxme.co.kr/body/</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
     <loc>https://toxme.co.kr/journal/rejuran-tw.html</loc>
     <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/rejuran.html"/>
@@ -903,5 +891,77 @@
   <url>
     <loc>https://toxme.co.kr/journal/seumul-and-couture.html</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/sumul/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/sumul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/sumul/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/sumul/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/sumul/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/sumul/zh.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/sumul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/sumul/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/sumul/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/sumul/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/sumul/en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/sumul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/sumul/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/sumul/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/sumul/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/signature/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/signature/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/signature/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/signature/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/signature/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/signature/zh.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/signature/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/signature/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/signature/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/signature/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/signature/en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/signature/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/signature/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/signature/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/signature/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/body/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/body/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/body/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/body/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/body/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/body/zh.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/body/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/body/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/body/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/body/"/>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/body/en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/body/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/body/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/body/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/body/"/>
   </url>
 </urlset>
