@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>재기</title><style>body{margin:0;background:#fff;color:#000;font:12px/1.45 monospace}iframe{border:0;position:absolute;top:0;opacity:.02;pointer-events:none}pre{white-space:pre-wrap;position:relative;z-index:2;margin:0}</style></head><body><pre id="o">기다리는 중</pre><script>
+var S=(new URLSearchParams(location.search).get('s')||'360x632,360x693,393x760,430x840').split(','),D=+(new URLSearchParams(location.search).get('t')||9000),o=document.getElementById('o'),O=[],n=S.length;
+function W(ms){return new Promise(function(r){setTimeout(r,ms)})}
+setTimeout(function(){S.forEach(function(s,i){var q=s.split('x'),f=document.createElement('iframe');f.style.width=q[0]+'px';f.style.height=q[1]+'px';f.style.left=(i*330)+'px';f.setAttribute('aria-hidden','true');f.src='index.html?'+Math.random();document.body.appendChild(f);f.onload=function(){run(f,s,+q[1])}})},D);
+async function run(f,s,h){var w=f.contentWindow,d=w.document,z=d.createElement('style'),A=[];z.textContent='html::-webkit-scrollbar{display:none}';d.head.appendChild(z);
+var F=function(){return new Promise(function(r){w.requestAnimationFrame(function(){w.requestAnimationFrame(r)})})},to=function(y){w.scrollTo({top:y,behavior:'instant'})},Y=function(){return Math.round(w.scrollY)};
+d.querySelectorAll('img').forEach(function(i){i.loading='eager'});await W(4500);
+var E=d.documentElement,max=E.scrollHeight-h,V=h-52;
+A.push('■ '+s+' 전체 '+E.scrollHeight+' 화면 '+V);
+A.push([].map.call(d.querySelectorAll('.k'),function(k){var b=k.getBoundingClientRect();return k.id+' '+Math.round(b.height)+(Math.abs(b.height-V)<3?'=':b.height>V?'+'+Math.round(b.height-V):'-'+Math.round(V-b.height))}).join(', ')+', 바닥 '+Math.round(d.querySelector('.ft').getBoundingClientRect().height));
+/* 1. 어디에 놓아도 어디서 멈추나 */
+var R=[],mx=0,mixed=0,at='';to(0);await F();
+var st=[].map.call(d.querySelectorAll('.k'),function(k){return Math.round(k.getBoundingClientRect().top+w.scrollY)-52});
+for(var y=0;y<=max;y+=31){to(y);await F();var p=Y();if(Math.abs(p-y)>mx){mx=Math.abs(p-y);at=y+'→'+p}R.push(p);
+ for(var i=1;i<st.length;i++){var g=st[i]-p;if(g>6&&g<V-6){mixed++;break}}}
+A.push('멈춤 '+R.length+'번, 가장 크게 움직임 '+mx+' ('+at+'), 두 칸이 섞인 채 멈춤 '+mixed);
+var U=R.slice().sort(function(a,b){return a-b}).filter(function(v,i,a){return !i||v!==a[i-1]}),gap=[],c=0;U.forEach(function(p){if(p+52>c+2&&c)gap.push(c+'~'+(p+52));c=Math.max(c,p+h)});if(c<E.scrollHeight-2)gap.push('끝 '+c+'/'+E.scrollHeight);
+A.push('볼 수 없는 자리: '+(gap.length?gap.join(' '):'없음'));
+/* 2. 조금씩 밀어도 앞으로 가나, 뒤로 가나 */
+var bad=[];for(var k=0;k<U.length;k+=5){var ds=[70,220,430,900,-70,-220,-430,-900];for(var j=0;j<ds.length;j++){to(U[k]);await F();var a=Y();w.scrollBy({top:ds[j],behavior:'instant'});await F();var b=Y();if(ds[j]>0?(b<=a&&a<max-2):(b>=a&&a>2))bad.push(a+(ds[j]>0?'+':'')+ds[j]+'→'+b)}}
+A.push('밀었는데 안 가거나 거꾸로 감 '+bad.length+': '+bad.slice(0,14).join(' '));
+/* 3. 펼치기 */
+var T=[];var L=[].slice.call(d.querySelectorAll('main details.more>summary,main .stp .sb,#info>summary'));
+for(var i=0;i<L.length;i++){var x=L[i];if(!x.offsetParent||x.closest('#info')&&x.parentNode.id!=='info')continue;
+ for(var m=0;m<2;m++){var r=x.getBoundingClientRect();to(r.top+w.scrollY-(m?h-90:h*.45));await F();r=x.getBoundingClientRect();if(r.bottom<52||r.top>h)continue;var a=Y(),t0=r.top;x.click();await W(900);var b=Y(),t1=x.getBoundingClientRect().top;var sn=E.classList.contains('sn');x.parentNode.open!==undefined&&x.parentNode.open===true&&x.click();var cl=x.closest('.stp');if(cl&&cl.classList.contains('op')){cl.querySelector('.sc0').click()}await W(900);
+ T.push((x.textContent.trim().slice(0,7))+(m?'(아래)':'')+' 제자리 '+Math.round(t1-t0)+' 다시켜짐 '+sn+' 접은 뒤 '+(Y()-a))}}
+A.push('펼치기: '+T.join(' | '));
+/* 4. 화면 안 이동 */
+var J=[];['anesthesia','m-fil','contact','sumul'].forEach(function(i){J.push(i)});var res=[];for(var i=0;i<J.length;i++){to(st[5]);await F();var a=d.querySelector('a[href="#'+J[i]+'"]');if(a){a.click()}else d.getElementById(J[i]).scrollIntoView();await W(1800);var e=d.getElementById(J[i]);res.push(J[i]+' '+Math.round(e.getBoundingClientRect().top)+(E.classList.contains('sn')?'':' 꺼짐'))}
+A.push('화면 안 이동 뒤 자리(52면 딱): '+res.join(', '));
+O.push(A.join('\n'));o.textContent=(--n?'재는 중 ':'다됨\n')+'\n'+O.join('\n\n')}
+</script></body></html>
