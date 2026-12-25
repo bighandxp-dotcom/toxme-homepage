@@ -1091,6 +1091,11 @@ html.dn .hd:has(:focus-visible){transform:none}html.over .hd:has(:focus-visible)
 .visit .tls2 a:hover{color:#fff}
 main .btn{min-width:148px}
 </style>
+<style id="brief-css">/* 12-25 글 줄이기: 금액 옆 작은 글은 맨 아래 한 줄로, 기록 칸의 세 줄은 제목만 */
+.lx .pr.pv li.adn b i{font-style:normal;font-family:var(--ks);font-size:.72em;margin-left:.25em;color:#e9d3a1;white-space:nowrap}
+.sumul .per{margin-top:26px;max-width:none;word-break:keep-all;text-wrap:pretty}.sumul .per .sw{display:inline}.sumul .per .sw+.sw::before{content:"· "}.sumul .per b{font-weight:inherit;color:inherit;letter-spacing:inherit}
+html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
+.tru .trq a{padding-block:26px}@media(max-width:820px){.tru .trq a{padding-block:22px}}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
@@ -1189,12 +1194,12 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
 <section class="band real" id="real"><div class="wrap"><h2>5階の午後</h2></div><div class="fs"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/real-m-z.jpg?v=261224h"><source media="(prefers-reduced-motion:reduce)" srcset="media/real-z.jpg?v=261224h"><source media="(max-width:720px)" srcset="media/real-m-a.jpg?v=261224h"><img src="media/real-a.jpg?v=261224h" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="real-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="real.mp4?v=261224p" type="video/mp4"></video><p class="rcp" data-a="0.8" data-b="3.3">5階の午後、<br>灯りがともりました。</p><p class="rcp" data-a="4.1" data-b="6.4">廊下の先に、<br>灯りをひとつ。</p><p class="rcp" data-a="7.1" data-b="9.4">静かな扉。</p><p class="rcp" data-a="10.1" data-b="12.4">扉を開けると、<br>あなただけの時間が始まります。</p><p class="rcp" data-a="13.2" data-b="15.6">急がずに、<br>ゆっくりお話しください。</p><p class="rcp" data-a="16.6" data-b="20.8">望むことを、<br>まず書きとめて。</p><p class="rcp" data-a="21.8" data-b="24.3">ひざ掛けを一枚、<br>そっとお掛けします。</p><p class="rcp" data-a="25.6" data-b="28.6">新しい手袋を、<br>はめます。</p><p class="rcp" data-a="30.0" data-b="33.4">お帰りの前に、<br>手紙を一通。</p><div class="rcp rend" data-a="44.5" data-b="99"><p class="rm">今日の治療は終わっても、<br>私の診療は続きます。</p><span class="rs"><img src="signature-l.png" width="1100" height="823" loading="lazy" decoding="async" alt=""></span><p class="rn">代表院長</p></div></div><div class="wrap end"><p class="eb">最初から最後まで、<br class="mbr">ひとりが責任をもちます。</p><details class="more pf" id="five"><summary><span>トクスミが守る五つのこと</span><i class="fx"></i></summary><div class="mb"><ul class="pl"><li><h3 data-i="pr1t">カウンセリングした医師がそのまま施術します</h3><p data-i="pr1">代表院長が診て、ご説明し、そのまま施術します。</p></li><li><h3 data-i="pr6t">必要なものだけをご提案します</h3><p data-i="pr6">必要なものとそうでないものを分けてお伝えし、お選びになるのはお客様です。決断を急がせません。</p></li><li><h3 data-i="pr2t">新品を目の前で開封します</h3><p data-i="pr2">ヒアルロン酸、スキンブースター、ボディのトキシンは、お客様の前で新品を開封します。しわのトキシンも、ご希望があれば開封の様子をお見せします。</p></li><li><h3 data-i="pr3t">公開している金額のままです</h3><p data-i="pr3">金額はホームページの診療費のページで公開しており、3段階の麻酔もその金額に含まれています。</p></li><li><h3 data-i="pr4t">1回ごとの診療です</h3><p data-i="pr4">複数回分の前払いはお勧めしていません。セットも1日で終わる1回分の組み合わせです。</p></li></ul></div></details></div></section>
 <style></style>
 <section class="band gd" id="guide"><div class="wrap gdg">
-  <div><h2>はじめてのソウルでも、<br>どうぞ安心して。</h2><p class="gl0">ご予約からご帰国のあとまで、代表院長が1対1で担当します。</p>
+  <div><h2>はじめてのソウルでも、<br>どうぞ安心して。</h2>
   <ol>
     <li><i>01</i><div><b>日にちを選ぶ</b><span>Instagram、KakaoTalk、WeChatの中から、お使いのものでご連絡ください。予約ページで日にちを選ぶこともできます。</span></div></li>
     <li><i>02</i><div><b>住所を見せる</b><span>韓国語の住所をコピーして、運転手さんに見せるだけです。</span><button type="button" class="adr" data-addr="서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호 톡스미의원">韓国語の住所をコピー</button></div></li>
-    <li><i>03</i><div><b>その日に終わる</b><span>代表院長が自らカウンセリングし、自ら施術します。Visaなど海外発行のカードをご利用いただけます。</span></div></li>
-    <li><i>04</i><div><b>ご帰国のあと</b><span>翌日にごあいさつをお送りします。気になることには代表院長が自らお返事します。</span></div></li>
+    <li><i>03</i><div><b>その日に終わる</b><span>Visaなど海外発行のカードをご利用いただけます。</span></div></li>
+    <li><i>04</i><div><b>ご帰国のあと</b><span>翌日にごあいさつをお送りします。気になることは、いつでもお知らせください。</span></div></li>
   </ol></div>
   <div class="gdq"><p class="gid" lang="en">ONE DOCTOR,<br>ONE PATIENT</p><a class="btn go1" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" aria-label="ソウルでの診療を予約">予約</a><br><a class="tl gk" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" aria-label="ご来韓について相談" data-ask>相談</a></div>
 </div></section>
@@ -1206,13 +1211,13 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
 <div class="wrap lxp">
   <div>
     <ul class="pr pv">
-      <li><b>スムルヨンギ</b><small>スキントックス · 水光注射 · サーモン注射（PDRN）· しみ・トーンケア · 顔のトキシン14部位を含む</small><span class="w"><s>460,000</s><em>41%</em><span class="n">270,000</span><span class="cu">ウォン</span></span></li>
-      <li class="adn"><b>スムルヨンギ<wbr>とRE2O</b><small><i>二つを合わせた合計金額</i>RE2O はヒト由来コラーゲン · リジュラン HB+ · GOURI · CellREDM に替えても合計は同じ</small><span class="w"><s>810,000</s><em>33%</em><span class="n">540,000</span><span class="cu">ウォン</span></span></li>
+      <li><b>スムルヨンギ</b><span class="w"><s>460,000</s><em>41%</em><span class="n">270,000</span><span class="cu">ウォン</span></span></li>
+      <li class="adn"><b>スムルヨンギ<wbr>とRE2O <i>合計</i></b><span class="w"><s>810,000</s><em>33%</em><span class="n">540,000</span><span class="cu">ウォン</span></span></li>
     </ul>
     <details class="more pf"><summary><span>スムルヨンギと一緒に組める施術</span><i class="fx"></i></summary><div class="mb"><p class="lead">二十歳のきめを思い出すスキンケア</p><p class="lead">四つの施術を一度に。院長が1対1で自ら行います。</p><ul class="pr pv">
       <li><b>Vラインリフティングを合わせる</b><small>フェイスラインのトキシン · 輪郭注射</small><span class="w"><s>200,000</s><em>45%</em><span class="n">110,000</span><span class="cu">ウォン</span></span></li>
     </ul></div></details>
-    <p class="ev"><b data-ev="ご案内">今月のご案内</b><span><span data-sumul-end>2027年1月31日</span>まで</span></p><p class="per" data-i="su_per"><span class="sw">スムルヨンギと、一緒に組む施術に適用</span> <span class="sw">取り消し線の金額は別々に受けた場合の料金</span> <span class="sw">VAT（付加価値税10%）別</span></p>
+    <p class="per" data-i="su_per"><span class="sw">顔のトキシン14部位を含む</span> <span class="sw">RE2O はヒト由来コラーゲン、リジュラン HB+、GOURI、CellREDM に替えても合計は同じ</span> <span class="sw"><b data-ev="ご案内">今月のご案内</b>は <span data-sumul-end>2027年1月31日</span>まで、一緒に組む施術も対象</span> <span class="sw">取り消し線の金額は別々に受けた場合の料金</span> <span class="sw">VAT（付加価値税10%）別</span></p>
     <div class="row" data-only="ja">
       <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" aria-label="スムルヨンギを予約">予約</a>
       <a class="tl" href="fees.html#en">すべての料金を見る</a>
@@ -1289,7 +1294,7 @@ html[lang^=zh] .tru h2,html[lang^=zh] .tru .trq span,html[lang^=zh] .tru .trm,ht
 </style>
 <section class="band tru" id="trust" data-nosnippet><div class="wrap"><div class="trg">
 <div><p class="eng" lang="en">SINCE 2014</p><h2>2014年から<br>重ねてきた記録</h2><ul class="trn"><li><b>140,000<i>+</i></b><span>トキシン</span></li><li><b>90,000<i>+</i></b><span>輪郭注射</span></li><li><b>75,000<i>+</i></b><span>ボディ注射</span></li><li><b>60,000<i>+</i></b><span>ヒアルロン酸</span></li></ul><p class="trm">2014年の開院以来の施術記録をもとに、部位と回数をそれぞれ1件として数えています。</p></div>
-<ul class="trq"><li><a href="#anesthesia"><b>3段階の麻酔</b><span>痛みを和らげるため、3段階で行います。</span></a></li><li><a href="#first"><b>はじめての方へ</b><span>受付からお会計まで、代表院長が自ら行います。</span></a></li></ul>
+<ul class="trq"><li><a href="#anesthesia"><b>3段階の麻酔</b></a></li><li><a href="#first"><b>はじめての方へ</b></a></li></ul>
 </div></div></section>
 <section class="band sgn" id="signature" data-nosnippet><div class="wrap">
   <div class="sh">
@@ -1324,7 +1329,7 @@ html[lang^=zh] .tru h2,html[lang^=zh] .tru .trq span,html[lang^=zh] .tru .trm,ht
 <style></style>
 
 <style></style>
-<section class="scn pr" id="promise"><div class="sc"><picture><source srcset="media/pr-m.jpg?v=261224c" media="(max-width:720px)"><img src="media/pr.jpg?v=261223u" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="pvid" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="手袋をした両手がゆっくりと開き、閉じる"><source src="hands-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="hands.mp4?v=261224p" type="video/mp4"></video><div class="wrap"><h2 class="msg">お話を伺う人が、<br>そのまま施術する人です。</h2><p class="wt">カウンセリングから施術後のお返事まで、代表院長ひとりです</p></div></div></section>
+<section class="scn pr" id="promise"><div class="sc"><picture><source srcset="media/pr-m.jpg?v=261224c" media="(max-width:720px)"><img src="media/pr.jpg?v=261223u" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="pvid" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="手袋をした両手がゆっくりと開き、閉じる"><source src="hands-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="hands.mp4?v=261224p" type="video/mp4"></video><div class="wrap"><h2 class="vh">お話を伺う人が、<br>そのまま施術する人です。</h2></div></div></section>
 <section class="scn st" id="skintox" data-nosnippet><div class="sc"><div class="fs stv"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-st-m-z.jpg?v=261224f"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-st-z.jpg?v=261224f"><source media="(max-width:720px)" srcset="media/f-st-m-a.jpg?v=261224f"><img src="media/f-st-a.jpg?v=261224f" alt="" width="1600" height="600" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-st-m.mp4?v=261224f" media="(max-width:720px)" type="video/mp4"><source src="f-st.mp4?v=261224f" type="video/mp4"></video></div><div class="wrap"><p class="sn" lang="en">Skin Toxin</p><h2 class="msg" data-i="sx_h">顔のトキシンだけで、<br>終わっていませんか？</h2><p class="pz"><span data-i="sx_n">全顔スキントックス</span><b>150,000</b><span class="u">ウォン</span><small data-i="sx_s">顔のトキシン14部位を含む · VAT別</small></p><div class="row" data-only="ja"><a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" aria-label="スキントキシンを予約">予約</a></div><details class="more pf"><summary><span>くわしく見る</span><i class="fx"></i></summary><div class="mb"><p class="lead" data-i="sx_one">顔のトキシン14部位はそのままに、スキントックスを加えて肌のきめまで一緒に整えます。</p></div></details></div></div></section>
 <section class="scn fm bd r" id="body" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-bd-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-bd-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-bd-m-a.jpg?v=261223t"><img src="media/f-bd-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-bd-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-bd.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3" data-i="b_h">ボディ注射</h2><p class="msg">からだにも、<br>舞台がある。</p></div></div></div><div class="wrap fb"><div><p class="wt">二の腕、太もも、背中、お腹のボディ注射</p><p class="pz"><b>110,000</b><span class="u">ウォン</span><small>1部位 · VAT別</small></p><div class="row"><a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" aria-label="ボディ注射を予約">予約</a><a class="tl" href="fees.html#en">料金表を見る</a></div></div><details class="more pf"><summary><span>くわしく見る</span><i class="fx"></i></summary><div class="mb"><p class="lead">TOXME の独自ブランド「승무원주사（スンムウォン・ジュサ）」は韓国の登録商標です。<span class='rn'>商標登録 第41-0361014号</span></p><p class="lead">各部位 · ひざと足首 130,000ウォン（トキシン100u込み）· VAT別</p><p class="lead" data-i="b_lead">二の腕、太もも、背中、お腹、首の後ろのラインのためのボディ注射です。ひざと足首はトキシン100単位を含みます。</p><p class="bdoc" data-i="b_doc">代表院長が皮下脂肪の厚みと付き方を自ら確かめ、全身のラインを見ながら部位ごとに注入する位置と量を決めます。カウンセリングから最後の一本まで、すべて代表院長が行います。</p><ul class="areas"><li data-i="ar1">二の腕<small>前後をぐるりと</small></li><li data-i="ar2">太もも<small>内側 · 外側 · ひざの横</small></li><li data-i="ar3">背中<small>背中全体 · 下着のライン</small></li><li data-i="ar4">お腹<small>お腹 · 脇腹 · 腰の後ろまで360度</small></li><li data-i="ar5">首の後ろ</li><li data-i="ar6">ひざ · 足首<small>トキシン100単位込み</small></li></ul><p class="also" data-i="b_also">からだのラインには、ふくらはぎと肩のトキシンもお選びいただけます。</p></div></details></div></section>
 
@@ -1447,7 +1452,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <div class="wrap">
   <h2 class="vh">ご予約 · ご相談 · アクセス</h2>
   <ul class="tri"><li><a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">予約</a></li><li><a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-ask>相談</a></li><li><a href="#visit">アクセス</a></li></ul>
-  <p class="trl">メッセージには代表院長が自らお返事します。</p>
   <p class="soc">
     <a href="https://www.instagram.com/toxme" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.youtube.com/@toxme_clinic" target="_blank" rel="noopener">YouTube</a>

@@ -1072,6 +1072,11 @@ html.dn .hd:has(:focus-visible){transform:none}html.over .hd:has(:focus-visible)
 .visit .tls2 a:hover{color:#fff}
 main .btn{min-width:148px}
 </style>
+<style id="brief-css">/* 12-25 글 줄이기: 금액 옆 작은 글은 맨 아래 한 줄로, 기록 칸의 세 줄은 제목만 */
+.lx .pr.pv li.adn b i{font-style:normal;font-family:var(--ks);font-size:.72em;margin-left:.25em;color:#e9d3a1;white-space:nowrap}
+.sumul .per{margin-top:26px;max-width:none;word-break:keep-all;text-wrap:pretty}.sumul .per .sw{display:inline}.sumul .per .sw+.sw::before{content:"· "}.sumul .per b{font-weight:inherit;color:inherit;letter-spacing:inherit}
+html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
+.tru .trq a{padding-block:26px}@media(max-width:820px){.tru .trq a{padding-block:22px}}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
@@ -1179,13 +1184,13 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
 <div class="wrap lxp">
   <div>
     <ul class="pr pv">
-      <li><b data-i="su_p1">스물연기</b><small data-i="su_p1s">스킨톡스 · 물광주사 · 연어주사 · 기미 톤 케어 · 얼굴 보톡스 14부위 포함</small><span class="w"><s>460,000원</s><em>41%</em><span class="n">270,000</span>원</span></li>
-      <li class="adn"><b>스물연기와 리투오</b><small><i>두 시술을 합한 금액</i>리쥬란 HB+ · 고우리 · 셀르디엠으로 바꾸셔도 같은 금액</small><span class="w"><s>810,000원</s><em>33%</em><span class="n">540,000</span>원</span></li>
+      <li><b data-i="su_p1">스물연기</b><span class="w"><s>460,000원</s><em>41%</em><span class="n">270,000</span>원</span></li>
+      <li class="adn"><b>스물연기와 리투오 <i>합계</i></b><span class="w"><s>810,000원</s><em>33%</em><span class="n">540,000</span>원</span></li>
     </ul>
     <details class="more pf"><summary><span>스물연기와 함께 구성하실 수 있는 시술</span><i class="fx"></i></summary><div class="mb"><p class="lead">스물의 결을 기억하는 피부 관리</p><p class="lead">네 가지를 한 번의 시술로. 대표원장이 1:1로 직접 시술합니다.</p><ul class="pr pv">
       <li><b data-i="su_p3">V라인 리프팅 추가</b><small data-i="su_p3s">턱라인 보톡스 · 윤곽주사</small><span class="w"><s>200,000원</s><em>45%</em><span class="n">110,000</span>원</span></li>
     </ul></div></details>
-    <p class="ev"><b data-ev="이벤트">이달의 이벤트</b><span><span data-sumul-end>2027년 1월 31일</span>까지</span></p><p class="per" data-i="su_per"><span class="sw">스물연기와 함께 구성하는 시술까지</span> <span class="sw">줄 그은 금액은 따로 받으실 때의 금액</span> <span class="sw">VAT 별도</span></p>
+    <p class="per" data-i="su_per"><span class="sw">얼굴 보톡스 14부위 포함</span> <span class="sw">리투오 대신 리쥬란 HB+, 고우리, 셀르디엠도 같은 금액</span> <span class="sw"><b data-ev="이벤트">이달의 이벤트</b> <span data-sumul-end>2027년 1월 31일</span>까지, 함께 구성하는 시술 포함</span> <span class="sw">줄 그은 금액은 따로 받으실 때의 금액</span> <span class="sw">VAT 별도</span></p>
     <div class="row" data-only="ko en">
       <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="su_book" aria-label="스물연기 예약">예약</a>
       <a class="tl" href="fees.html" data-i="su_fees">전체 진료비용 보기</a>
@@ -1267,7 +1272,7 @@ html[lang^=zh] .tru h2,html[lang^=zh] .tru .trq span,html[lang^=zh] .tru .trm,ht
 </style>
 <section class="band tru" id="trust" data-nosnippet><div class="wrap"><div class="trg">
 <div><p class="eng" lang="en">SINCE 2014</p><h2>2014년부터<br>쌓아 온 기록</h2><ul class="trn"><li><b>140,000<i>+</i></b><span>보톡스</span></li><li><b>90,000<i>+</i></b><span>윤곽주사</span></li><li><b>75,000<i>+</i></b><span>승무원주사 · 바디</span></li><li><b>60,000<i>+</i></b><span>필러</span></li></ul><p class="trm">2014년 개원 이후 톡스미의원 시술 기록을 기준으로, 부위와 회차를 각각 한 건으로 셌습니다.</p></div>
-<ul class="trq"><li><a href="#anesthesia"><b>세 단계 마취</b><span>통증을 줄이기 위해 세 단계로 마취합니다.</span></a></li><li><a href="#record"><b>지난번을 기억하는 의사</b><span>지난번 용량과 느낌에서 다음 시술을 시작합니다.</span></a></li><li><a href="#first"><b>첫 방문 순서</b><span>접수부터 결제까지 대표원장이 직접 합니다.</span></a></li></ul>
+<ul class="trq"><li><a href="#anesthesia"><b>세 단계 마취</b></a></li><li><a href="#record"><b>지난번을 기억하는 의사</b></a></li><li><a href="#first"><b>첫 방문 순서</b></a></li></ul>
 </div></div></section>
 <section class="band sgn" id="signature" data-nosnippet><div class="wrap">
   <div class="sh">
@@ -1302,7 +1307,7 @@ html[lang^=zh] .tru h2,html[lang^=zh] .tru .trq span,html[lang^=zh] .tru .trm,ht
 <style></style>
 
 <style></style>
-<section class="scn pr" id="promise"><div class="sc"><picture><source srcset="media/pr-m.jpg?v=261224c" media="(max-width:720px)"><img src="media/pr.jpg?v=261223u" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="pvid" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="장갑 낀 두 손이 천천히 펴지고 모이는 모습"><source src="hands-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="hands.mp4?v=261224p" type="video/mp4"></video><div class="wrap"><h2 class="msg">듣는 사람과<br>시술하는 사람이 같습니다.</h2><p class="wt">처음 상담부터 시술 뒤 문의까지 대표원장 한 사람</p></div></div></section>
+<section class="scn pr" id="promise"><div class="sc"><picture><source srcset="media/pr-m.jpg?v=261224c" media="(max-width:720px)"><img src="media/pr.jpg?v=261223u" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="pvid" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="장갑 낀 두 손이 천천히 펴지고 모이는 모습"><source src="hands-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="hands.mp4?v=261224p" type="video/mp4"></video><div class="wrap"><h2 class="vh">듣는 사람과<br>시술하는 사람이 같습니다.</h2></div></div></section>
 <section class="scn st" id="skintox" data-nosnippet><div class="sc"><div class="fs stv"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-st-m-z.jpg?v=261224f"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-st-z.jpg?v=261224f"><source media="(max-width:720px)" srcset="media/f-st-m-a.jpg?v=261224f"><img src="media/f-st-a.jpg?v=261224f" alt="" width="1600" height="600" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-st-m.mp4?v=261224f" media="(max-width:720px)" type="video/mp4"><source src="f-st.mp4?v=261224f" type="video/mp4"></video></div><div class="wrap"><p class="sn" lang="en">Skin Toxin</p><h2 class="msg" data-i="sx_h">얼굴 보톡스만 받으셨나요?</h2><p class="pz"><span data-i="sx_n">페이스 스킨톡스</span><b>150,000</b><span class="u">원</span><small data-i="sx_s">얼굴 보톡스 14부위 포함 · VAT 별도</small></p><div class="row" data-only="ko en"><a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-i="sx_bk" aria-label="스킨톡스 예약">예약</a></div><details class="more pf"><summary><span>자세히 보기</span><i class="fx"></i></summary><div class="mb"><p class="lead" data-i="sx_one">얼굴 보톡스 14부위는 그대로, 그 위에 스킨톡스를 더해 피부결까지 함께 살핍니다.</p></div></details></div></div></section>
 <section class="scn fm bd r" id="body" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-bd-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-bd-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-bd-m-a.jpg?v=261223t"><img src="media/f-bd-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-bd-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-bd.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3" data-i="b_h">승무원주사</h2><p class="msg">몸에도<br>무대가 있습니다.</p></div></div></div><div class="wrap fb"><div><p class="wt">팔뚝 · 허벅지 · 날개살 · 뱃살을 위한 바디 주사</p><p class="pz"><b>110,000</b><span class="u">원</span><small>한 부위 · VAT 별도</small></p><div class="row"><a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko en" data-i="b_cta" aria-label="승무원주사 예약">예약</a></div></div><details class="more pf"><summary><span>자세히 보기</span><i class="fx"></i></summary><div class="mb"><p class="lead">'승무원주사'는 상표로 등록된 톡스미 고유 브랜드입니다.<span class="rn">상표등록 제41-0361014호</span></p><p class="lead">한 부위 · 무릎 · 발목은 130,000원 (보톡스 100u 포함)</p><p class="lead" data-i="b_lead">팔뚝 · 허벅지 · 날개살 · 뱃살 · 목덜미 라인을 위한 바디 주사입니다. 무릎 · 발목은 보톡스 100u를 함께 시술합니다.</p><p class="bdoc" data-i="b_doc">대표원장이 피하지방의 두께와 분포를 직접 확인하고, 몸 전체의 선을 함께 보며 주사할 자리와 용량을 부위마다 정합니다. 상담부터 마지막 주사까지 대표원장이 직접 합니다.</p><ul class="areas"><li data-i="ar1">팔뚝<small>앞 · 뒤 전체</small></li><li data-i="ar2">허벅지<small>안쪽 · 바깥쪽 · 무릎 옆</small></li><li data-i="ar3">날개살<small>등 전체 · 속옷 라인</small></li><li data-i="ar4">뱃살<small>앞 · 옆 · 허리 뒤 러브핸들까지 360도</small></li><li data-i="ar5">목덜미</li><li data-i="ar6">무릎 · 발목<small>보톡스 100u 함께</small></li></ul><p class="also" data-i="b_also">바디 라인에는 종아리 / 승모근 보톡스도 있습니다.</p></div></details></div></section>
 
@@ -1641,7 +1646,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <div class="wrap">
   <h2 class="vh">예약 · 상담 · 오시는 길</h2>
   <ul class="tri"><li><a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">예약</a></li><li><a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 상담">상담</a></li><li><a href="map/">오시는 길</a></li></ul>
-  <p class="trl">문의에는 대표원장이 직접 답합니다.</p>
   <p class="soc">
     <a href="https://www.instagram.com/toxme" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.youtube.com/@toxme_clinic" target="_blank" rel="noopener">YouTube</a>
