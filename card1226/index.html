@@ -1096,7 +1096,7 @@ html{scroll-padding-top:38px}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:14px}
 }
 @media(max-width:720px) and (min-height:480px){
-html{--cv:100vh;--dr:126px;--cs:290px;--fc:356px;--lc:260px;--bd:233px;--st:241px;scroll-padding-top:0}
+html{--cv:100vh;--dr:186px;--cs:290px;--fc:356px;--lc:260px;--bd:233px;--st:241px;scroll-padding-top:0}
 @supports(height:100lvh){html{--cv:100lvh}}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:50px}
 html.sn{scroll-snap-type:y mandatory}
@@ -1138,6 +1138,8 @@ html.sn{scroll-snap-type:y mandatory}
 .line2 .stp.ct:not(.op) .fs,.line2 .stp.bt:not(.op) .fs{height:calc(var(--cv)/2)!important}
 .fin.cdk{min-height:var(--cv)}
 }
+.ld .ltr .ld1{font-family:var(--ks);font-weight:500;color:var(--champ);font-size:clamp(25px,2.1vw,34px);line-height:1.4}
+@media(max-width:720px){.ld .ltr{margin-top:22px}.ld .ltr .ld1{font-size:clamp(24px,7.2vw,31px);margin-bottom:2px}}
 @media(min-width:405px) and (max-width:720px) and (min-height:480px){html{--fc:329px;--lc:233px}}</style>
 </head>
 <body>
@@ -1222,8 +1224,9 @@ html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
   <figure class="pt"><img src="doctor.jpg?v=261224r2" srcset="doctor-800.jpg?v=261224r2 800w, doctor.jpg?v=261224r2 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="톡스미의원 대표원장"></figure>
   <div class="ldt"><p class="eng" lang="en">ONE DOCTOR, ONE PATIENT</p><p class="state" data-i="h_state">한 사람의 손으로,<br>한 사람의 얼굴을.</p>
     <div class="ltr">
-      <p data-i="dr_p1">아름다움의 기준은 한눈에 보이는 변화에서, 본래의 인상을 지키는 자연스러움으로 옮겨 왔습니다.</p>
-      <p data-i="dr_p2">그래서 저는 의사의 기준을 먼저 권하지 않습니다. 한 분 한 분이 바라는 모습을 상담실장 없이 제가 직접 듣고, 처음부터 끝까지 직접 시술합니다.</p>
+      <p class="ld1" data-i="dr_p0">상담실장이 없습니다.</p>
+      <p data-i="dr_p1">바라는 모습을 제가 직접 듣고, 처음부터 끝까지 직접 시술합니다.</p>
+      <p data-i="dr_p2">아름다움의 기준은 한눈에 보이는 변화에서, 본래의 인상을 지키는 자연스러움으로 옮겨 왔습니다. 그래서 저는 의사의 기준을 먼저 권하지 않습니다.</p>
       <p data-i="dr_p3">2014년 문을 연 뒤로 톡스미가 한결같이 지켜 온 방식입니다.</p>
     </div>
     <div class="lsn who"><div class="sg"><img src="signature.png" width="440" height="329" loading="lazy" decoding="async" alt="대표원장의 자필 서명"></div><p class="role" data-i="dr_role">대표원장</p><h2 class="nm"></h2></div>
