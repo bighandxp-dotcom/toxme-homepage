@@ -1041,7 +1041,7 @@ main .btn.fill{background:transparent;color:var(--champ);border-color:var(--gold
 .sgn .sh h2{margin-bottom:clamp(26px,3vw,46px)}
 </style>
 <style id="fix261225">/* 12-25 여백: 금액과 원 사이, 연락처 줄맞춤, 줄 끝에 남는 점 */.pz .u{margin-left:-7px}.sw{display:inline-block}.sw+.sw::before{content:"· "}@media(max-width:720px){.ch>*{padding-left:0;padding-right:0}.sw{display:block}.sw+.sw::before{content:none}.info .bl{display:block}}</style>
-<style id="clean-css">/* 12-25 첫 화면은 영상만, 늘 떠 있는 아래 예약 줄은 없앰, 위쪽 줄은 내려 볼 때 숨고 올려 볼 때 나옴, 맨 끝은 예약 · 상담 · 오시는 길 세 낱말 (원장 "두 가지 다 올리기", "위쪽도 같이 숨기기") */
+<style id="clean-css">/* 첫 화면은 영상만, 그다음 화면부터 위쪽 줄을 늘 띄움. 위쪽 줄은 비용, 오시는 길, 상담, 예약만(중국어는 가격, 오시는 길, 위챗 상담) */
 .hd{transition:background .35s,border-color .35s,transform .4s cubic-bezier(.2,.7,.2,1)}
 html.dn .hd{transform:translateY(-102%)}
 .hd .btn{order:2;transition:opacity .35s,background .25s}.hd .lang{order:3}.nav{transition:opacity .35s}
@@ -1077,8 +1077,12 @@ main .btn{min-width:148px}
 .sumul .per{margin-top:26px;max-width:none;word-break:keep-all;text-wrap:pretty}.sumul .per .sw{display:inline}.sumul .per .sw+.sw::before{content:"· "}.sumul .per b{font-weight:inherit;color:inherit;letter-spacing:inherit}
 html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
 .tru .trq a{padding-block:26px}@media(max-width:820px){.tru .trq a{padding-block:22px}}@media(min-width:721px){#promise picture,#promise .pvid{left:-26%;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}}</style>
-<style id="idx-css">/* 12-25 원장님: 첫 화면은 영상만, 그다음 화면부터는 시술 이름 줄을 맨 위에 늘 띄움. 휴대폰은 이름 줄만 남고 로고 줄은 첫 화면에서만, PC는 로고 줄 안의 이름이 늘 보임 */
-@media(max-width:940px){html{scroll-padding-top:52px}.qnav{position:sticky;top:0;z-index:39}.qnav a,.qnav a:last-child{padding-block:13.5px}}</style>
+<style id="idx-css">/* 첫 화면은 영상만, 그다음 화면부터 위쪽 줄을 늘 띄움. 위쪽 줄은 비용, 오시는 길, 상담, 예약만(중국어는 가격, 오시는 길, 위챗 상담) */
+.nav button,.qnav button{margin:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer}.nav button:hover,.qnav button:hover{color:var(--champ)}
+.nav a,.nav button{padding:10px 0;white-space:nowrap}.nav{gap:clamp(34px,4vw,64px);font-size:16px;letter-spacing:.03em;color:var(--silver)}.nav>:last-child{color:var(--champ)}
+@media(max-width:940px){html{scroll-padding-top:52px}
+.qnav,html.over .qnav{position:sticky;top:0;z-index:39;justify-content:space-between;gap:0;padding:0 max(calc(5vw - 10px),10px);overflow:visible;font-size:15.5px;letter-spacing:.02em}
+.qnav a,.qnav button,.qnav a:last-child{position:static;margin:0;padding:13px 10px;background:none;box-shadow:none;color:var(--silver);line-height:1.6}.qnav>:last-child,.qnav a:last-child{color:var(--champ)}}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
@@ -1088,14 +1092,10 @@ html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
 <header class="hd"><div class="in">
   <a class="logo" href="#top" aria-label="TOXME CLINIC"><svg viewBox="0 0 3079 742" aria-hidden="true"><use href="#lg-w"/></svg></a>
   <nav class="nav" aria-label="주요 메뉴">
-    <a href="#sumul" data-i="n_set">스물연기</a>
-    <a href="#skintox" data-i="n_stx">스킨톡스</a>
-    <a href="#signature" class="nx2" data-i="n_lip">이마 쿠튀르 · 볼륨입꼬리</a>
-    <a href="#body" data-i="n_body">승무원주사</a>
-    <a href="#concern" data-i="n_con">고민별 추천</a>
-    <a href="#program" data-i="n_prog">전체 시술</a>
-    <a href="#doctor" class="nx" data-i="n_doc">대표원장</a>
-    <a href="map/" data-i="n_visit">오시는 길</a>
+    <a href="fees.html">비용</a>
+    <a href="map/">오시는 길</a>
+    <a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 상담">상담</a>
+    <a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">예약</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
     <a data-l="ko" aria-current="true">KO</a>
@@ -1119,14 +1119,10 @@ html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
   <div class="cps"><div class="cp c s-c1" data-a="0.70" data-b="4.75"><div><p class="c0" lang="ko">한 분만을 위해 비워 둔 시간</p><p class="c1" lang="en">Time kept for one person only</p><p class="c1" lang="zh-CN">只为您一人留出的时间</p></div></div><div class="cp c s-c2" data-a="9.30" data-b="12.85"><div><p class="c0" lang="ko">상담부터 시술까지,<br>대표원장이 직접</p><p class="c1" lang="en">One head doctor, from consultation to treatment</p><p class="c1" lang="zh-CN">从面诊到注射，皆由代表院长亲自完成</p></div></div><div class="cp k s-k1" data-a="13.45" data-b="18.25"><div><p class="c0" lang="ko">결</p><p class="c1" lang="en">Texture</p><p class="c1" lang="zh-CN">肤质</p></div></div><div class="cp k s-k2" data-a="18.85" data-b="22.40"><div><p class="c0" lang="ko">수분</p><p class="c1" lang="en">Hydration</p><p class="c1" lang="zh-CN">水分</p></div></div><div class="cp k s-k3" data-a="23.00" data-b="25.45"><div><p class="c0" lang="ko">탄력</p><p class="c1" lang="en">Firmness</p><p class="c1" lang="zh-CN">弹力</p></div></div><div class="cp k s-k4" data-a="26.05" data-b="31.10"><div><p class="c0" lang="ko">톤</p><p class="c1" lang="en">Tone</p><p class="c1" lang="zh-CN">肤色</p></div></div><div class="cp c s-c3" data-a="31.70" data-b="36.25"><div><p class="c0" lang="ko">이제,<br>당신의 차례입니다</p><p class="c1" lang="en">Now, it is your turn</p><p class="c1" lang="zh-CN">现在，轮到您登场</p></div></div><div class="cp t s-t" data-a="36.85" data-b="44.40"><div><p class="ct" lang="ko">오늘 배역은, 스무 살</p><p class="c0" lang="ko">스물<br class="mo">연기</p><p class="c1" lang="en">Seumul Yeongi</p><p class="c1" lang="zh-CN">演绎二十</p></div></div></div>
 </section>
 <nav class="qnav" aria-label="바로 가기">
-  <a href="#sumul" data-i="n_set">스물연기</a>
-  <a href="#skintox" data-i="n_stx">스킨톡스</a>
-  <a href="#signature" data-i="n_lip">이마 쿠튀르 · 볼륨입꼬리</a>
-  <a href="#body" data-i="n_body">승무원주사</a>
-  <a href="#concern" data-i="n_con">고민별 추천</a>
-  <a href="#program" data-i="n_prog">전체 시술</a>
-  <a href="#doctor" data-i="n_doc">대표원장</a>
-  <a href="map/" data-i="n_visit">오시는 길</a>
+  <a href="fees.html">비용</a>
+  <a href="map/">오시는 길</a>
+  <a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 상담">상담</a>
+  <a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">예약</a>
 </nav>
 <script>/* 첫 화면: 들어오자마자 막이 열리고(autoplay), 무대 영상이 끝나면 메인 영상으로 이어지고, 다 끝나면 다시 처음부터. 메인 영상은 무대 영상이 도는 동안 뒤에서 받음. 화면 밖, 다른 탭, '영상 멈춤', 동작 줄이기, 데이터 절약에서는 멈춤 */(function(){var R=document.documentElement,s=document.getElementById('stage'),a=document.getElementById('stagefilm'),b=document.getElementById('mainfilm'),C=navigator.connection,off=matchMedia('(prefers-reduced-motion:reduce)').matches||(C&&C.saveData),on=true,rdy=0,cur=a,w=0,P=[].slice.call(s.querySelectorAll('.cp'));var im=s.querySelector('picture img'),rd=function(){if(rdy)return;rdy=1;requestAnimationFrame(function(){setTimeout(function(){if(window.txg)txg();if(off)return;a.autoplay=true;a.preload='auto';sync()},0)})};if(im.complete&&im.naturalWidth)rd();else{im.addEventListener('load',rd);im.addEventListener('error',rd);setTimeout(rd,2500)}if(off)return;if(!('IntersectionObserver' in window))return;a.muted=b.muted=true;function ok(){return rdy&&on&&!document.hidden&&!R.classList.contains('still')}function go(v){var p=v.play();if(p&&p.catch)p.catch(function(){})}function sync(){if(ok())go(cur);else{a.pause();b.pause()}}function back(){clearTimeout(w);cur=a;s.classList.remove('run');b.classList.remove('on');P.forEach(function(p){p.classList.remove('on')});b.pause();try{a.currentTime=0}catch(e){}if(ok())go(a)}a.addEventListener('timeupdate',function(){if(a.currentTime>.5&&b.preload!=='auto'){b.preload='auto';try{b.load()}catch(e){}}});a.addEventListener('ended',function(){cur=b;try{b.currentTime=0}catch(e){}if(ok())go(b);clearTimeout(w);w=setTimeout(function(){if(cur===b&&!b.classList.contains('on'))back()},9000)});b.addEventListener('playing',function(){if(cur!==b)return;clearTimeout(w);b.classList.add('on');s.classList.add('run')});b.addEventListener('timeupdate',function(){if(cur!==b)return;var t=b.currentTime;P.forEach(function(p){p.classList.toggle('on',t>=+p.dataset.a&&t<+p.dataset.b)})});b.addEventListener('ended',back);b.addEventListener('error',function(){if(cur===b)back()},true);new IntersectionObserver(function(e){on=e[e.length-1].intersectionRatio>.2;sync()},{threshold:[0,.2,.4]}).observe(s);document.addEventListener('visibilitychange',sync);new MutationObserver(sync).observe(R,{attributes:true,attributeFilter:['class']})})();(function(){var k=document.createElement('link');k.rel='stylesheet';k.href='https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500&display=swap&text=%E4%B8%80%E4%B8%BA%E4%BA%8C%E4%BA%B2%E4%BA%BA%E4%BB%8E%E4%BB%A3%E5%87%BA%E5%88%86%E5%88%B0%E5%8A%9B%E5%8D%81%E5%8F%AA%E5%9C%A8%E5%9C%BA%E5%AE%8C%E5%B0%84%E5%BC%B9%E6%82%A8%E6%88%90%E6%97%B6%E6%B0%B4%E6%B3%A8%E6%BC%94%E7%8E%B0%E7%94%B1%E7%95%99%E7%99%BB%E7%9A%84%E7%9A%86%E7%BB%8E%E8%82%A4%E8%87%AA%E8%89%B2%E8%A1%A8%E8%AF%8A%E8%B4%A8%E8%BD%AE%E9%95%BF%E9%97%B4%E9%99%A2%E9%9D%A2%EF%BC%8C';document.head.appendChild(k)})();</script>
 <script>
@@ -1458,14 +1454,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </ul></div>
    </div>
   </div>
-  <div class="row" data-only="ko en">
-    <a class="btn" href="fees.html" data-i="b_all">전체 금액 보기</a>
-    
-  </div>
-  <div class="row" data-only="zh">
-    
-    <a class="tl" href="fees.html#zh" data-i="b_price">가격표 보기</a>
-  </div>
   </div>
  </details>
 </div></section>
@@ -1670,8 +1658,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="film2" aria-hidden="true"><video id="film2" muted loop playsinline preload="none" poster="film-poster.jpg" tabindex="-1" disablepictureinpicture disableremoteplayback><source src="film-m.mp4" media="(max-width:820px)" type="video/mp4"><source src="film.mp4" type="video/mp4"></video></div>
   <p class="sig2" lang="en" aria-hidden="true">Naturally, more you.</p>
 <div class="wrap">
-  <h2 class="vh">예약 · 상담 · 오시는 길</h2>
-  <ul class="tri"><li><a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">예약</a></li><li><a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 상담">상담</a></li><li><a href="map/">오시는 길</a></li></ul>
+  <h2 class="vh">예약 · 상담 · 비용 · 오시는 길</h2>
+  <ul class="tri"><li><a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">예약</a></li><li><a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 상담">상담</a></li><li><a href="fees.html">비용</a></li><li><a href="map/">오시는 길</a></li></ul>
   <p class="soc">
     <a href="https://www.instagram.com/toxme" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.youtube.com/@toxme_clinic" target="_blank" rel="noopener">YouTube</a>
