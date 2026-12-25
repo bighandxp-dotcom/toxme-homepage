@@ -80,7 +80,7 @@ h1{font-family:var(--ks);font-weight:500;font-size:clamp(29px,4.3vw,56px);line-h
 <style>
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:6px 30px;border:1px solid var(--gold);color:var(--champ);font:inherit;font-size:15px;font-weight:400;letter-spacing:.03em;line-height:1.4;background:transparent;cursor:pointer;transition:background .25s,color .25s;text-align:center}
 .btn:hover{background:rgba(197,160,89,.16)}
-.btn.fill{background:var(--gold);color:#000;font-weight:500}.btn.fill:hover{background:var(--champ)}
+.btn.fill{background:none;color:var(--champ);font-weight:400}.btn.fill:hover{background:rgba(197,160,89,.16)}
 .bk{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.bk.end2{margin-top:clamp(30px,4vw,48px)}
 @media(max-width:560px){.bk .btn{flex:1 1 100%}}
 @media print{.bk{display:none!important}}
@@ -510,6 +510,6 @@ var d=new Date(Date.UTC(y,m,0)).getUTCDate();
 var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
 el.forEach(function(e){var L=(e.parentNode.getAttribute('data-only')||'ko');e.textContent=L==='zh'?y+'年'+m+'月'+d+'日':L==='en'?M[m-1]+' '+d+', '+y:y+'년 '+m+'월 '+d+'일'})})();
 </script>
-<script src="go.js?v=261225i" data-n="bkw" defer></script>
+<script src="go.js?v=261225j" data-n="bkw" defer></script>
 </body>
 </html>

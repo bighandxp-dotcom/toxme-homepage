@@ -78,7 +78,7 @@ h2{font:400 clamp(24px,2.5vw,33px)/1.45 var(--sf);color:var(--gl);letter-spacing
 .sg{margin-bottom:14px;font:400 clamp(28px,3.6vw,48px)/1.45 var(--sf);color:var(--gl)}
 .ct{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
 .b1,.b2{display:flex;align-items:center;justify-content:center;min-width:220px;min-height:56px;padding:8px 26px;font:inherit;font-size:16px;cursor:pointer;border:1px solid #8c7239}
-.b1{background:linear-gradient(100deg,#b8923f,#ecd79c 50%,#b8923f);border-color:var(--g);color:#0b0906;font-weight:500}.b2{background:none;color:var(--gl)}
+.b1{background:none;border-color:var(--g);color:var(--gl);font-weight:400}.b2{background:none;color:var(--gl)}
 .ot{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
 .ot a{position:relative;padding:34px 40px 34px var(--px)}.ot a+a{padding-left:28px;border-left:1px solid var(--ln)}.ot b{font:400 20px/1.5 var(--sf)}.ot a::after{right:26px}
 @media(hover:hover){.jr a:hover,.ot a:hover b{color:var(--g)}}
@@ -140,6 +140,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </script>
 <script>/* 영상은 화면에 들어올 때만 소리 없이 돈다. 동작 줄이기와 데이터 절약에서는 그림만. 위챗 단추는 아이디를 복사하고 QR을 보여 준다 */(function(){var d=document,c=navigator.connection,no=matchMedia('(prefers-reduced-motion:reduce)').matches||(c&&c.saveData);if(!no&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(x){x.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()})},{threshold:.25});d.querySelectorAll('video').forEach(function(v){v.addEventListener('playing',function(){v.classList.add('on')});o.observe(v)})}else d.querySelectorAll('video.lv').forEach(function(v){v.controls=true});})();</script>
 <script src="../guard.js?v=261224p" defer></script>
-<script src="../go.js?v=261225i" defer></script>
+<script src="../go.js?v=261225j" defer></script>
 </body>
 </html>
