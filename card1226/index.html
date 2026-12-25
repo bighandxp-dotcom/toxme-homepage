@@ -1085,9 +1085,19 @@ html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
 .qnav a,.qnav button,.qnav a:last-child{position:static;margin:0;padding:13px 10px;background:none;box-shadow:none;color:var(--silver);line-height:1.6}.qnav>:last-child,.qnav a:last-child{color:var(--champ)}}</style>
 <style id="card-css">/* 시안: 휴대폰에서 칸마다 윗선에 맞춰 멈춤. .cdk 한 칸, .ke 칸의 끝. 한 화면보다 긴 칸 안에서는 자유롭게 움직임 */
 @media(min-width:721px),(max-height:479px){.sg1{display:contents}.sg1>.wrap{grid-column:1/-1}}
+/* 위쪽 줄: 51에서 38로 얇게. 네모난 띠 대신 위만 어둡고 아래로 사라지는 배경, 그림은 화면 맨 위부터 */
+@media(max-width:720px){
+html{scroll-padding-top:38px}
+.qnav,html.over .qnav{height:38px;margin-bottom:-38px;align-items:center;background:none;border:0;font-size:15px}
+.qnav::before{content:"";position:absolute;z-index:-1;inset:0 0 -26px;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.9) 0,rgba(0,0,0,.84) 44%,rgba(0,0,0,.6) 64%,rgba(0,0,0,.24) 84%,rgba(0,0,0,0) 100%)}
+.qnav a,.qnav button,.qnav a:last-child{position:relative;padding:7px 10px}
+.qnav a::after,.qnav button::after{content:"";position:absolute;inset:0 0 -9px}
+#anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:14px}
+}
 @media(max-width:720px) and (min-height:480px){
-html{--cv:calc(100vh - 52px)}
-@supports(height:100lvh){html{--cv:calc(100lvh - 52px)}}
+html{--cv:100vh;scroll-padding-top:0}
+@supports(height:100lvh){html{--cv:100lvh}}
+#anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:50px}
 html.sn{scroll-snap-type:y mandatory}
 .cdk{scroll-snap-align:start}
 .ke{display:block;height:2px;margin-top:-2px;pointer-events:none;scroll-snap-align:end}
@@ -1102,20 +1112,20 @@ html.sn{scroll-snap-type:y mandatory}
 /* 병원 이름 */
 .hero.cdk{padding-top:0;margin-top:0}
 .hero.cdk .stage{min-height:var(--cv)}
-.tru.cdk{min-height:var(--cv);display:grid;align-content:center;padding-top:14px;padding-bottom:14px}
+.tru.cdk{min-height:var(--cv);display:grid;align-content:center;padding-top:46px;padding-bottom:14px}
 /* 이마 쿠튀르, 볼륨입꼬리, 승무원주사: 한 화면에 한 시술. 영상 높이는 글 높이를 뺀 나머지라 펼쳐도 그대로 */
 .sgn{padding:0!important}
 .sgn>.duo{display:block}
 .sg1,.lc.cdk,.bd.cdk{min-height:var(--cv);margin:0!important}
-.sg1>.wrap{padding-top:18px;padding-bottom:14px}
+.sg1>.wrap{padding-top:52px;padding-bottom:14px}
 .sg1 .sh{margin:0!important;padding:0!important}
 .sg1 .sh .big{font-size:25px;letter-spacing:.14em;line-height:1.2;margin:0}
 .sg1 .sh h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .sg1 .fc .fb,.lc.cdk .fb,.bd.cdk .fb{padding-bottom:28px!important}
-.sg1>.fc>.fs.mob{aspect-ratio:auto;height:max(240px,calc(var(--cv) - 322px))}
+.sg1>.fc>.fs.mob{aspect-ratio:auto;height:max(240px,calc(var(--cv) - 356px))}
 .lc.cdk>.fs.mob{aspect-ratio:auto;height:max(260px,calc(var(--cv) - 260px))}
 .bd.cdk>.fs.mob{aspect-ratio:auto;height:max(260px,calc(var(--cv) - 233px))}
-.bd.cdk .fs.mob img,.bd.cdk .fs.mob video{object-position:50% 6%}
+.bd.cdk .fs.mob img,.bd.cdk .fs.mob video{object-position:50% 34px}
 .scn.st.cdk{margin-bottom:0;min-height:var(--cv)}
 #line2 .stp.ct:not(.op) .fs,#line2 .stp.bt:not(.op) .fs{height:calc(var(--cv)/2 - 3px)!important}
 .fin.cdk{min-height:var(--cv)}
@@ -1937,13 +1947,14 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="pair.js?v=261225b" defer></script>
-<script src="guard.js?v=261224p" defer></script>
+<script src="guard.js?v=261226r" defer></script>
 <script>/* 시안: 칸 멈춤 켜고 끄기. 펼치거나 접을 때, 화면 안 이동 때는 꺼 두어 화면이 튀지 않게 하고,
    한 칸이 화면을 다 덮고 가만히 있으면 다시 켬. 손으로 움직인 뒤 두 칸에 걸쳐 멈추면 가까운 선까지 부드럽게 옮긴 다음 켬 */
 (function(){var R=document.documentElement,K=[].slice.call(document.querySelectorAll('.cdk')),t=0,l=0,u=0,f=0;
+function P(){return parseFloat(getComputedStyle(R).scrollPaddingTop)||0}
 function B(){return K.map(function(k){return k.getBoundingClientRect()})}
-function cov(){var h=innerHeight;return B().some(function(b){return b.top<=53&&b.bottom>=h-1})}
-function near(){var h=innerHeight,m=1e9;B().forEach(function(b){[b.top-52,b.bottom-h].forEach(function(d){if(Math.abs(d)<Math.abs(m))m=d})});return m}
+function cov(){var h=innerHeight,p=P();return B().some(function(b){return b.top<=p+1&&b.bottom>=h-1})}
+function near(){var h=innerHeight,m=1e9,p=P();B().forEach(function(b){[b.top-p,b.bottom-h].forEach(function(d){if(Math.abs(d)<Math.abs(m))m=d})});return m}
 function tick(){if(f||Date.now()-l<260)return;if(cov()||(scrollY+innerHeight>=R.scrollHeight-2)){clearInterval(t);t=0;R.classList.add('sn')}else if(u){u=0;l=Date.now()+300;scrollBy({top:near(),behavior:'smooth'})}}
 function off(){R.classList.remove('sn');u=0;l=Date.now();if(!t)t=setInterval(tick,130)}
 addEventListener('scroll',function(){if(t)l=Math.max(l,Date.now())},{passive:true});
@@ -1953,7 +1964,7 @@ addEventListener('touchstart',function(){f=1},{passive:true});
 var q=matchMedia('(max-width:720px) and (min-height:480px)');
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('summary,main button,a[href^="#"]'))off()},true);
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.sc0');if(!c||!q.matches)return;var s=c.closest('.stp'),k=c.closest('.cdk'),b=k.getBoundingClientRect();
-if(s===k.lastElementChild&&b.height>innerHeight-40)scrollBy({top:b.bottom-innerHeight,behavior:'instant'});else scrollBy({top:b.top-52,behavior:'instant'})});
+if(s===k.lastElementChild&&b.height>innerHeight-40)scrollBy({top:b.bottom-innerHeight,behavior:'instant'});else scrollBy({top:b.top-P(),behavior:'instant'})});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var i=a.getAttribute('href').slice(1),t=document.getElementById(i);if(t)t.scrollIntoView();else if(i==='top'||!i)scrollTo(0,0)});
 R.classList.add('sn')})();
 </script>
