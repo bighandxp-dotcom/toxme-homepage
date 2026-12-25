@@ -1096,6 +1096,11 @@ html.dn .hd:has(:focus-visible){transform:none}html.over .hd:has(:focus-visible)
 .visit .tls2 a:hover{color:#fff}
 main .btn{min-width:148px}
 </style>
+<style id="brief-css">/* 12-25 글 줄이기: 금액 옆 작은 글은 맨 아래 한 줄로, 기록 칸의 세 줄은 제목만 */
+.lx .pr.pv li.adn b i{font-style:normal;font-family:var(--ks);font-size:.72em;margin-left:.25em;color:#e9d3a1;white-space:nowrap}
+.sumul .per{margin-top:26px;max-width:none;word-break:keep-all;text-wrap:pretty}.sumul .per .sw{display:inline}.sumul .per .sw+.sw::before{content:"· "}.sumul .per b{font-weight:inherit;color:inherit;letter-spacing:inherit}
+html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
+.tru .trq a{padding-block:26px}@media(max-width:820px){.tru .trq a{padding-block:22px}}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
@@ -1202,8 +1207,8 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
   <ol>
     <li><i>01</i><div><b>添加微信</b><span>发送想咨询的项目和来韩日期即可。</span></div></li>
     <li><i>02</i><div><b>出示地址</b><span>复制韩文地址，给司机看就能到。</span><button type="button" class="adr" data-addr="서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호 톡스미의원">复制韩文地址</button></div></li>
-    <li><i>03</i><div><b>当天完成</b><span>代表院长亲自面诊、亲自注射。可使用银联、Visa 等海外卡。</span></div></li>
-    <li><i>04</i><div><b>回国之后</b><span>次日问候。如有不适，由代表院长亲自回复。</span></div></li>
+    <li><i>03</i><div><b>当天完成</b><span>可使用银联、Visa 等海外卡。</span></div></li>
+    <li><i>04</i><div><b>回国之后</b><span>次日问候。如有不适，请用微信告诉我们。</span></div></li>
   </ol></div>
   <div class="gdq"><span class="plate"><img src="wechat-qr.png?v=261224r2" width="800" height="800" loading="lazy" decoding="async" alt="托斯美诊所微信二维码"></span><p class="gid">toxmeclinic</p><button type="button" class="btn go1" data-copy="toxmeclinic">微信咨询</button></div>
 </div></section>
@@ -1215,13 +1220,13 @@ if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObs
 <div class="wrap lxp">
   <div>
     <ul class="pr pv">
-      <li><b>演绎二十</b><small>微滴肉毒 · 水光针 · 三文鱼水光（PDRN）· 淡斑提亮 · 含全脸除皱针14部位</small><span class="w"><s>460,000</s><em>41%</em><span class="n">270,000</span><span class="cu">韩元</span></span></li>
-      <li class="adn"><b>演绎二十与 RE2O</b><small><i>两项合计金额</i>RE2O 为人源胶原水光 · 改选丽珠兰 HB+ · GOURI · CellREDM，合计相同</small><span class="w"><s>810,000</s><em>33%</em><span class="n">540,000</span><span class="cu">韩元</span></span></li>
+      <li><b>演绎二十</b><span class="w"><span class="n">270,000</span><span class="cu">韩元</span></span></li>
+      <li class="adn"><b>演绎二十与 RE2O <i>合计</i></b><span class="w"><span class="n">540,000</span><span class="cu">韩元</span></span></li>
     </ul>
     <details class="more pf"><summary><span>可搭配演绎二十的项目</span><i class="fx"></i></summary><div class="mb"><p class="lead">记得二十岁肌理的一天</p><p class="lead">四项治疗，一次完成。代表院长一对一亲自注射。</p><ul class="pr pv">
-      <li><b>加选V脸提拉</b><small>下颌线肉毒 · 轮廓针</small><span class="w"><s>200,000</s><em>45%</em><span class="n">110,000</span><span class="cu">韩元</span></span></li>
+      <li><b>加选V脸提拉</b><small>下颌线肉毒 · 轮廓针</small><span class="w"><span class="n">110,000</span><span class="cu">韩元</span></span></li>
     </ul></div></details>
-    <p class="ev"><b data-ev="活动">本月活动</b><span>至 <span data-sumul-end>2027年1月31日</span></span></p><p class="per" data-i="su_per"><span class="sw">适用于演绎二十及搭配项目</span> <span class="sw">划线价为单独做时的价格</span> <span class="sw">不含VAT</span></p>
+    <p class="per" data-i="su_per"><span class="sw">含全脸除皱针14部位</span> <span class="sw">RE2O 为人源胶原水光，改选丽珠兰 HB+、GOURI、CellREDM 合计相同</span> <span class="sw">不含VAT</span></p>
     <div class="row" data-only="zh">
       <button type="button" class="btn fill" data-copy="toxmeclinic" data-i="b_wx2" aria-label="微信咨询 演绎二十">微信咨询</button>
       <a class="tl" href="fees.html#zh">查看全部价格</a>
@@ -1298,7 +1303,7 @@ html[lang^=zh] .tru h2,html[lang^=zh] .tru .trq span,html[lang^=zh] .tru .trm,ht
 </style>
 <section class="band tru" id="trust" data-nosnippet><div class="wrap"><div class="trg">
 <div><p class="eng" lang="en">SINCE 2014</p><h2>自2014年起，<br>累积的记录</h2><ul class="trn"><li><b>140,000<i>+</i></b><span>肉毒素</span></li><li><b>90,000<i>+</i></b><span>轮廓针</span></li><li><b>75,000<i>+</i></b><span>身体溶脂针 · 身体项目</span></li><li><b>60,000<i>+</i></b><span>玻尿酸</span></li></ul><p class="trm">按托斯美诊所自2014年开业以来的治疗记录统计，每个部位、每次治疗各计为一例。</p></div>
-<ul class="trq"><li><a href="#anesthesia"><b>三重麻醉</b><span>为了减轻疼痛，分三个步骤进行麻醉。</span></a></li><li><a href="#record"><b>记得您上一次的医生</b><span>下一次，从上一次的剂量和感受开始。</span></a></li><li><a href="#first"><b>初次来院流程</b><span>从登记到结算，都由代表院长亲自完成。</span></a></li></ul>
+<ul class="trq"><li><a href="#anesthesia"><b>三重麻醉</b></a></li><li><a href="#record"><b>记得您上一次的医生</b></a></li><li><a href="#first"><b>初次来院流程</b></a></li></ul>
 </div></div></section>
 <section class="band sgn" id="signature" data-nosnippet><div class="wrap">
   <div class="sh">
@@ -1333,7 +1338,7 @@ html[lang^=zh] .tru h2,html[lang^=zh] .tru .trq span,html[lang^=zh] .tru .trm,ht
 <style></style>
 
 <style></style>
-<section class="scn pr" id="promise"><div class="sc"><picture><source srcset="media/pr-m.jpg?v=261224c" media="(max-width:720px)"><img src="media/pr.jpg?v=261223u" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="pvid" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="戴手套的双手缓缓张开、合拢"><source src="hands-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="hands.mp4?v=261224p" type="video/mp4"></video><div class="wrap"><h2 class="msg">倾听您的人，<br>就是为您注射的人。</h2><p class="wt">从面诊到术后回复，都是代表院长一个人</p></div></div></section>
+<section class="scn pr" id="promise"><div class="sc"><picture><source srcset="media/pr-m.jpg?v=261224c" media="(max-width:720px)"><img src="media/pr.jpg?v=261223u" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="pvid" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="戴手套的双手缓缓张开、合拢"><source src="hands-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="hands.mp4?v=261224p" type="video/mp4"></video><div class="wrap"><h2 class="vh">倾听您的人，<br>就是为您注射的人。</h2></div></div></section>
 <section class="scn st" id="skintox" data-nosnippet><div class="sc"><div class="fs stv"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-st-m-z.jpg?v=261224f"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-st-z.jpg?v=261224f"><source media="(max-width:720px)" srcset="media/f-st-m-a.jpg?v=261224f"><img src="media/f-st-a.jpg?v=261224f" alt="" width="1600" height="600" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-st-m.mp4?v=261224f" media="(max-width:720px)" type="video/mp4"><source src="f-st.mp4?v=261224f" type="video/mp4"></video></div><div class="wrap"><p class="sn" lang="en">Skin Toxin</p><h2 class="msg" data-i="sx_h">只做过<br>全脸肉毒吗？</h2><p class="pz"><span data-i="sx_n">全脸微滴肉毒</span><b>150,000</b><span class="u">韩元</span><small data-i="sx_s">含全脸除皱针14部位 · 不含VAT</small></p><div class="row" data-only="zh"><button type="button" class="btn" data-copy="toxmeclinic" data-i="b_wx" aria-label="微信咨询 微滴肉毒">微信咨询</button></div><details class="more pf"><summary><span>查看详情</span><i class="fx"></i></summary><div class="mb"><p class="lead" data-i="sx_one">全脸除皱针14部位照样包含，再加上微滴肉毒，连肌理一起照顾。</p></div></details></div></div></section>
 <section class="scn fm bd r" id="body" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-bd-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-bd-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-bd-m-a.jpg?v=261223t"><img src="media/f-bd-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-bd-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-bd.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3" data-i="b_h">身体溶脂针</h2><p class="msg">身体，<br>也有舞台。</p></div></div></div><div class="wrap fb"><div><p class="wt">用于手臂、大腿、后背、腹部的身体注射</p><p class="pz"><b>110,000</b><span class="u">韩元</span><small>单部位 · 不含VAT</small></p><div class="row"><button type="button" class="btn" data-copy="toxmeclinic" aria-label="微信咨询 身体溶脂针">微信咨询</button><a class="tl" href="fees.html#zh">查看价格表</a></div></div><details class="more pf"><summary><span>查看详情</span><i class="fx"></i></summary><div class="mb"><p class="lead">TOXME 自有品牌“승무원주사”为韩国注册商标。<span class='rn'>商标注册 第41-0361014号</span></p><p class="lead">每个部位 · 膝盖与脚踝 130,000 韩元（含肉毒100u）· 不含VAT</p><p class="lead" data-i="b_lead">针对拜拜肉、大腿、后背、小肚子、富贵包线条的身体溶脂针。膝盖、脚踝含肉毒100单位。</p><p class="bdoc" data-i="b_doc">由代表院长亲自确认皮下脂肪的厚度与分布，结合全身线条，逐个部位确定注射位置与用量。从面诊到最后一针，全程由代表院长亲自完成。</p><ul class="areas"><li data-i="ar1">拜拜肉<small>前后整圈</small></li><li data-i="ar2">大腿<small>内侧 · 外侧 · 膝盖旁</small></li><li data-i="ar3">后背<small>整个背部 · 内衣线</small></li><li data-i="ar4">小肚子<small>腹部 · 腰侧 · 后腰，360度一圈</small></li><li data-i="ar5">富贵包</li><li data-i="ar6">膝盖 · 脚踝<small>含肉毒100单位</small></li></ul><p class="also" data-i="b_also">身体线条还可选瘦腿针、瘦肩针。</p></div></details></div></section>
 
@@ -1396,11 +1401,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="menu">
    <div>
     <div class="cat"><h3><span data-i="c_sumul">演绎二十</span><em class="eng">SEUMUL YEONGI</em></h3><ul>
-      <li><b>演绎二十</b><small>微滴肉毒 · 水光针 · 三文鱼水光（PDRN）· 淡斑提亮 · 含全脸除皱针14部位</small><span class="pr"><s>460,000</s>270,000</span></li>
+      <li><b>演绎二十</b><small>微滴肉毒 · 水光针 · 三文鱼水光（PDRN）· 淡斑提亮 · 含全脸除皱针14部位</small><span class="pr">270,000</span></li>
       <li><b>加选再生单品</b><small>丽珠兰 HB+ 2cc · RE2O 人源胶原水光 · GOURI · CellREDM 任选一种</small><span class="pr">270,000</span></li>
-      <li><b>加选V脸提拉</b><small>下颌线肉毒 · 轮廓针</small><span class="pr"><s>200,000</s>110,000</span></li>
+      <li><b>加选V脸提拉</b><small>下颌线肉毒 · 轮廓针</small><span class="pr">110,000</span></li>
       <li><b>肌肤高定</b><small>面部与颈部演绎二十 + 丽珠兰 HB+ · 下颌线提拉 · 轮廓 · 颈线与斜方肌肉毒 · 肉毒制剂升级（400单位）</small><span class="pr">1,200,000</span></li>
-    </ul><p class="note">优惠期间：至<span data-sumul-end>2027年1月31日</span></p></div>
+    </ul></div>
     <div class="cat"><h3><span data-i="c_sig">招牌项目</span><em class="eng">SIGNATURE</em></h3><ul>
       <li><b>额头高定</b><small>院长亲自设计的额头玻尿酸 2cc + 额头 · 眉间肉毒 + 额头微滴肉毒 · 每加1cc 120,000</small><span class="pr">360,000</span></li>
       <li><b data-i="i_f1">韩式微笑唇</b><small data-i="d_f1">丰唇 + 嘴角玻尿酸 + 嘴角肉毒</small><span class="pr">360,000</span></li>
@@ -1671,7 +1676,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <div class="wrap">
   <h2 class="vh">预约 · 咨询 · 来院路线</h2>
   <ul class="tri"><li><button type="button" data-copy="toxmeclinic">微信咨询<small>toxmeclinic</small></button></li><li><a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">预约</a></li><li><a href="map/zh.html">来院路线</a></li></ul>
-  <p class="trl">微信咨询由代表院长亲自回复。</p>
   <p class="soc">
     <a href="https://www.instagram.com/toxme" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.youtube.com/@toxme_clinic" target="_blank" rel="noopener">YouTube</a>
