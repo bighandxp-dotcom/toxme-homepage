@@ -5,11 +5,11 @@ var d=document,g=d.documentElement.getAttribute('data-lang'),
 IG='https://www.instagram.com/toxme',KK='https://pf.kakao.com/_USqrl/chat',NV='https://naver.me/GvWGALz5',
 T={
 tw:{h:'用您習慣的方式聯絡我們',p:'告訴我們想諮詢的項目和來韓日期即可。',x:'關閉',r:[
- ['w','微信','微信號 toxmeclinic'],['i','Instagram','@toxme 私訊'],['k','KakaoTalk','頻道諮詢'],['n','NAVER 預約','自選日期 · 需登入 NAVER 帳號']]},
+ ['w','微信','微信號 toxmeclinic'],['i','Instagram','@toxme 私訊'],['k','KakaoTalk','頻道諮詢'],['n','線上預約','自選日期 · 預約頁面需登入帳號']]},
 ja:{h:'お使いのアプリでどうぞ',p:'ご希望の施術と来韓日をお知らせください。',x:'閉じる',r:[
- ['i','Instagram','@toxme にメッセージ'],['k','KakaoTalk','チャンネルで相談'],['n','NAVER予約','日にちを選んで予約 · NAVERへのログインが必要です'],['w','WeChat','ID toxmeclinic']]},
+ ['i','Instagram','@toxme にメッセージ'],['k','KakaoTalk','チャンネルで相談'],['n','診療予約','日にちを選んで予約 · 予約ページでログインが必要です'],['w','WeChat','ID toxmeclinic']]},
 en:{h:'Reach us the way you like',p:'Tell us the treatment you have in mind and your dates in Seoul.',x:'Close',r:[
- ['i','Instagram','Message @toxme'],['k','KakaoTalk','Chat with our channel'],['w','WeChat','ID toxmeclinic'],['n','Naver booking','Pick a date yourself. A Naver login is needed.']]}
+ ['i','Instagram','Message @toxme'],['k','KakaoTalk','Chat with our channel'],['w','WeChat','ID toxmeclinic'],['n','Book online','Pick a date yourself. The booking page asks you to log in.']]}
 }[g];
 if(!T||!window.HTMLDialogElement)return;
 var s=d.createElement('style');
@@ -30,10 +30,10 @@ D.innerHTML='<div class="in"><button type="button" class="x" aria-label="'+T.x+'
  var t='<b>'+r[1]+'</b><span>'+r[2]+'</span>';
  return '<li>'+(r[0]==='w'?'<button type="button" class="o" data-w>'+t+'</button>':'<a class="o" href="'+U[r[0]]+'" target="_blank" rel="noopener">'+t+'</a>')+'</li>'}).join('')+'</ul></div>';
 d.body.appendChild(D);
-/* 창보다 먼저 받아서, 고르는 창을 연 것만으로 예약 누름이 세어지지 않게 한다. 연락처 칸의 네이버 단추는 그대로 바로 열린다 */
+/* 창보다 먼저 받아서, 고르는 창을 연 것만으로 예약 누름이 세어지지 않게 한다. 맨 끝의 '예약'은 바로 예약 화면이 열리고, '상담'(data-ask)은 고르는 창이 열린다 */
 window.addEventListener('click',function(e){
- var t=e.target,a=t.closest&&t.closest('a[href*="naver.me/GvWGALz5"]');
- if(a&&!D.contains(a)&&(a.classList.contains('btn')||a.closest('.bar'))&&!(e.ctrlKey||e.metaKey||e.shiftKey)){e.preventDefault();e.stopImmediatePropagation();D.showModal();return}
+ var t=e.target,a=t.closest&&t.closest('a[href*="naver.me/GvWGALz5"],a[data-ask]');
+ if(a&&!D.contains(a)&&(a.classList.contains('btn')||a.hasAttribute('data-ask')||a.closest('.bar'))&&!(e.ctrlKey||e.metaKey||e.shiftKey)){e.preventDefault();e.stopImmediatePropagation();D.showModal();return}
  if(!D.open)return;
  if(t===D||(t.closest&&t.closest('.ask .x')))D.close();
  else if(t.closest&&t.closest('[data-w]')){D.close();var w=d.querySelector('[data-copy="toxmeclinic"]:not(a)');if(w)setTimeout(function(){w.click()},0)}

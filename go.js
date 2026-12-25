@@ -8,9 +8,9 @@ var lang=function(){return R.getAttribute('data-lang')||'ko'};
 var X=' target="_blank" rel="noopener"',a=function(h,t,o){return '<a href="'+h+'"'+(o||'')+'>'+t+'</a>'};
 var WB=function(t,c){return '<button type="button" class="'+(c||'p')+'" data-copy="toxmeclinic">'+t+'</button>'};
 var M={
-ko:{l:'빠른 예약',m:function(){return '<a class="p" href="'+NV+'"'+X+'>네이버 예약</a>'},r:function(){return a(KK,'카카오톡',X)+(fee?a(B+'map/','오시는 길'):a(B+'fees.html','가격표'))}},
+ko:{l:'빠른 예약',m:function(){return '<a class="p" href="'+NV+'"'+X+'>예약</a>'},r:function(){return a(KK,'상담',X+' aria-label="카카오톡으로 상담"')+(fee?a(B+'map/','오시는 길'):a(B+'fees.html','가격표'))}},
 zh:{l:'预约',m:function(){return WB('微信咨询')},r:function(){return (fee?a(B+'map/zh.html','来院路线'):a(B+'fees.html#zh','价格表'))+a(B+'zh.html','官网首页')}},
-tw:{l:'預約',m:function(){return WB('微信諮詢')},r:function(){return a(KK,'KakaoTalk',X)+a(B+'tw.html','官網首頁')}}};
+tw:{l:'預約',m:function(){return WB('微信諮詢')},r:function(){return a(KK,'其他諮詢',X+' aria-label="其他諮詢 KakaoTalk"')+a(B+'tw.html','官網首頁')}}};
 var W={
 zh:{t:'微信咨询',id:'微信号',cp:'复制',ok:'已复制微信号',no:'微信号 toxmeclinic，请长按复制',op:'打开微信',s:['在微信右上角点「＋」，选择「添加朋友」','粘贴微信号，搜索并添加','发来想咨询的项目和来韩日期即可'],q:'也可以使用二维码',qi:'长按二维码，识别后添加好友',qp:'请用微信「扫一扫」添加好友',sv:'保存二维码到相册',x:'关闭',alt:'托斯美诊所微信二维码'},
 tw:{t:'微信諮詢',id:'微信號',cp:'複製',ok:'已複製微信號',no:'微信號 toxmeclinic，請長按複製',op:'開啟微信',s:['在微信右上角點「＋」，選擇「新增朋友」','貼上微信號，搜尋並加入','傳來想諮詢的項目和來韓日期即可'],q:'也可以使用 QR 碼',qi:'長按 QR 碼，識別後加入好友',qp:'請用微信「掃一掃」加入好友',sv:'儲存 QR 碼到相簿',x:'關閉',alt:'托斯美診所微信 QR 碼'}};

@@ -96,11 +96,11 @@ h1{font-family:var(--ks);font-weight:500;font-size:clamp(29px,4.3vw,56px);line-h
   <nav class="jump" aria-label="이 화면에서 이동"><a href="#fee" data-i="j1">비급여 진료비용</a><a href="#cert" data-i="j2">제증명수수료</a></nav>
   <div class="bk">
     <button type="button" class="btn fill" data-only="zh" data-copy="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
-    <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko" data-i="k_nv">네이버 예약</a>
-    <a class="btn" data-only="ko" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
-    <a class="btn fill" data-only="en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="en" data-i="k_nv">네이버 예약</a>
-    <a class="btn" data-only="zh" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko" data-i="k_nv">예약</a>
+    <a class="btn" data-only="ko" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask" aria-label="카카오톡으로 상담">상담</a>
+    <a class="btn fill" data-only="en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask" aria-label="Ask on KakaoTalk">상담</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="en" data-i="k_nv">예약</a>
+    <a class="btn" data-only="zh" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask" aria-label="其他咨询 KakaoTalk">상담</a>
   </div>
 </header>
 
@@ -239,11 +239,11 @@ thead .won{text-align:right}
   </ul>
   <div class="bk end2">
     <button type="button" class="btn fill" data-only="zh" data-copy="toxmeclinic" data-i="k_wx">위챗 상담 · 아이디 복사</button>
-    <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko" data-i="k_nv">네이버 예약</a>
-    <a class="btn" data-only="ko" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
-    <a class="btn fill" data-only="en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
-    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="en" data-i="k_nv">네이버 예약</a>
-    <a class="btn" data-only="zh" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask">카카오톡으로 예약 · 상담</a>
+    <a class="btn fill" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="ko" data-i="k_nv">예약</a>
+    <a class="btn" data-only="ko" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask" aria-label="카카오톡으로 상담">상담</a>
+    <a class="btn fill" data-only="en" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask" aria-label="Ask on KakaoTalk">상담</a>
+    <a class="btn" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener" data-only="en" data-i="k_nv">예약</a>
+    <a class="btn" data-only="zh" href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-i="k_ask" aria-label="其他咨询 KakaoTalk">상담</a>
   </div>
 </section>
 
@@ -311,8 +311,8 @@ thead .won{text-align:right}
 {
 /* 값: [중국어, 영어, (선택) 중국어의 한국어 뜻 — 한국어 원문과 다를 때만] */
 const T={
-"k_ask":["通过 KakaoTalk 预约 · 咨询","Book or ask on KakaoTalk","카카오톡으로 예약 · 상담"],
-"k_nv":["NAVER 预约","Book on Naver"],
+"k_ask":["其他咨询","Ask","상담"],
+"k_nv":["预约","Book"],
 "k_wx":["微信咨询 · 复制微信号","Ask on WeChat · copy ID","위챗 상담 · 아이디 복사"],
 "k_ok":["已复制微信号 toxmeclinic，请在微信中添加好友。","WeChat ID toxmeclinic copied. Add us in WeChat.","위챗 아이디 toxmeclinic 을 복사했습니다."],
 "k_no":["请在微信中搜索微信号 toxmeclinic 添加好友。","Search for toxmeclinic in WeChat to add us.","위챗에서 toxmeclinic 을 검색해 주세요."],

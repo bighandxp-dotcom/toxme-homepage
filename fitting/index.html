@@ -171,7 +171,7 @@ const T={
  say:['이렇게만 보내 주세요','这样发给我们就好'],
  copy:['문장 복사','复制这段话'], done:['복사했습니다','已复制'],
  hint:['예약하실 때나 카카오톡에 그대로 붙여 넣으시면 됩니다.','关闭此页，回到微信对话，长按粘贴发送即可。'],
- nv:['날짜 정하기','NAVER 预约'], nvs:'네이버 예약',
+ nv:['날짜 정하기','在线预约'],
  id:['위챗 아이디 복사','还没加微信？复制微信号 toxmeclinic'], idd:['위챗 아이디를 복사했습니다','已复制微信号，请在微信中搜索添加'],
  /* 한국어 화면만. 원장 12-25 11:53 '카톡으로 보내면안되는데 네이버예약으로 바로 본인이해야하는데' → 보낼 문장, 카카오톡 단추 없음 */
  come:'날짜만 정하고 오세요. 고민은 대표원장이 직접 듣고, 맞지 않으면 권하지 않습니다.',
@@ -203,7 +203,7 @@ function draw(){var c=cur.c,b=$('r');
  (c.w.length?'<section class="wi"><p class="k">'+tx(T.witha)+'</p>'+(Z?'<p>'+tx(T.withb)+'</p>':'')+'<ul>'+c.w.map(function(k){var x=k.replace('=',''),g=Z?['<button type="button" aria-pressed="false" data-w="'+k+'">','</button>']:['<div class="it">','</div>'];return '<li>'+g[0]+'<b>'+tx(pl(x))+'</b><small>'+tx(same(x)?pd(x):pn(x))+'</small>'+g[1]+'</li>'}).join('')+'</ul></section>':'')+
  (!Z?'':'<section class="sy"><p class="k">'+tx(T.say)+'</p><blockquote id="q"></blockquote><button type="button" class="cp" data-say>'+T.copy[Z]+'</button></section><p>'+tx(T.hint)+'</p>')+
  '<div class="nt"><p>'+(Z?tx(T.care):T.come)+'</p><div class="ln"><a href="'+B+(Z?'fees.html#zh':'fees.html')+'">'+T.fee[Z]+'</a><a href="'+B+'care/'+(Z?'zh.html':'')+'">'+T.after[Z]+'</a>'+'</div><p class="rk">'+tx(NOTE)+'</p></div>'+
- '<div class="bar">'+(Z?'<button type="button" class="p" data-say>'+T.copy[1]+'</button>':'<a class="p" href="'+NV+'"'+X+'>'+T.nv[0]+'<small>'+T.nvs+'</small></a>')+'</div>';
+ '<div class="bar">'+(Z?'<button type="button" class="p" data-say>'+T.copy[1]+'</button>':'<a class="p" href="'+NV+'"'+X+'>'+T.nv[0]+'</a>')+'</div>';
  if(Z)$('q').textContent=say()}
 function copy(t){var ok=false,i=d.createElement('textarea');i.value=t;i.setAttribute('readonly','');i.style.cssText='position:fixed;top:0;opacity:0';d.body.appendChild(i);i.select();i.setSelectionRange(0,t.length);try{ok=d.execCommand('copy')}catch(_){}i.remove();
  if(!ok&&navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){});ok=true}return ok}
