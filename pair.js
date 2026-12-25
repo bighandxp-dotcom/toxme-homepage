@@ -1,6 +1,7 @@
 /* 예약 전에 함께 구성하실 수 있는 시술을 한 번 보여 주는 창 (한국어 첫 화면만). 2026-12-25 원장님 "홈페이지에 올리기"
-   - 예약 단추(.btn)를 누르면 열린다. '윤곽주사 예약'처럼 시술이 정해진 단추는 그 짝만, 나머지는 고르는 줄을 보여 준다
-   - 맨 끝 예약 · 상담 · 오시는 길 줄의 예약은 창 없이 바로 열린다. 한 번 예약으로 넘어간 단추는 그날 다시 묻지 않는다
+   - 예약 단추를 누르면 열린다. '윤곽주사 예약'처럼 시술이 정해진 단추는 그 짝만, 나머지는 고르는 줄을 보여 준다
+   - 맨 끝 예약 · 상담 · 오시는 길 줄의 예약도 고르는 줄을 보여 준다(원장님 2026-12-25 23:34 "맨 끝에서도 열기")
+   - 한 번 예약으로 넘어간 단추는 그날 다시 묻지 않는다. 그날 어느 창이든 지나 예약으로 넘어갔다면 고르는 줄은 다시 보이지 않는다
    - 창 안의 단추가 진짜 네이버 링크라서 기존 예약 집계(b-)와 유입 표시는 그대로 동작한다. 창보다 먼저 세지 않게 막는 방식은 ask.js 와 같다
    - 스크립트가 안 돌거나 오래된 브라우저에서는 예전처럼 네이버 예약으로 바로 열린다
    - 시술 이름과 설명은 index.html 과 fitting/index.html 의 말을 따른다. 금액, 할인, 재촉하는 말은 넣지 않는다
@@ -28,7 +29,7 @@ lips:[0,'볼륨입꼬리를 생각하셨다면',['무턱 필러','입매 아래,
 body:[0,'승무원주사를 생각하셨다면',['종아리 · 승모근 보톡스','어깨에서 종아리까지, 긴 선 하나로 봅니다'],['목주름 보톡스 + 물광주사','접히는 선과 건조함을 나누어 봅니다']]
 },
 PICK=['botox','contour','skin','filler','legs','day'],
-/* 어느 칸의 단추인지 → 열쇠. 여기 없는 칸(위 메뉴, 원장 소개, 5층의 오후)은 고르는 줄을 보여 준다 */
+/* 어느 칸의 단추인지 → 열쇠. 여기 없는 칸(위 메뉴, 원장 소개, 5층의 오후, 맨 끝)은 고르는 줄을 보여 준다 */
 AT=[['.fm.fc','fore'],['.fm.lc','lips'],['#sumul','sumul'],['#couture','couture'],['#body','body'],['#contour','contour'],['#bodyline','legs'],['#skintox','skintox']];
 
 var s=d.createElement('style');
@@ -101,7 +102,7 @@ function pick(b){var li=b.parentNode,on=!li.classList.contains('on');[].forEach.
  if(on)setTimeout(function(){var S=D.querySelector('.fd-s'),a=li.getBoundingClientRect(),z=S.getBoundingClientRect();if(a.bottom>z.bottom-8||a.top<z.top)S.scrollBy({top:Math.min(a.top-z.top-10,a.bottom-z.bottom+16),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},470)}
 /* 오늘 이미 이 창을 지나 예약으로 넘어간 단추인지(기기 안에만 적어 둔다) */
 var day=function(){return new Date(Date.now()+324e5).toISOString().slice(0,10)},
-seen=function(k,put){try{var a=(localStorage.getItem('tx_pr')||'').split('|');if(a[0]!==day())a=[day()];if(put){if(a.indexOf(k)<0)a.push(k);localStorage.setItem('tx_pr',a.join('|'))}return a.indexOf(k)>0}catch(_){return false}};
+seen=function(k,put){try{var a=(localStorage.getItem('tx_pr')||'').split('|');if(a[0]!==day())a=[day()];if(put){if(a.indexOf(k)<0)a.push(k);localStorage.setItem('tx_pr',a.join('|'))}return k==='all'?a.length>1:a.indexOf(k)>0}catch(_){return false}};
 var DEMO=!!window.TX_PAIR_DEMO;
 /* 창이 열린 수(p-주-출처)를 방문 집계와 같은 규칙으로 센다. 예전의 '예약 단추 누름'과 견줄 수 있게. b- 는 이제 네이버로 실제 넘어간 수 */
 function tally(){try{var h=location.hostname,L=localStorage;if((h!=='toxme.co.kr'&&h!=='www.toxme.co.kr')||L.getItem('tx_nc')||navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|scrap|yeti|daumoa|inspection/i.test(navigator.userAgent))return;
@@ -110,7 +111,7 @@ function tally(){try{var h=location.hostname,L=localStorage;if((h!=='toxme.co.kr
 /* 다른 집계보다 먼저 받아서, 창을 연 것만으로 예약 누름이 세어지지 않게 한다 */
 window.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;
  var a=t.closest('a[href*="naver.me/GvWGALz5"]');
- if(a&&!D.contains(a)&&a.classList.contains('btn')&&!(e.ctrlKey||e.metaKey||e.shiftKey)){
+ if(a&&!D.contains(a)&&!(e.ctrlKey||e.metaKey||e.shiftKey)){
   var k='all';AT.some(function(m){return a.closest(m[0])&&(k=m[1])});if(!DEMO&&seen(k))return;
   try{open(k)}catch(_){if(D.open)D.close();return}e.preventDefault();e.stopImmediatePropagation();tally();return}
  if(!D.open)return;
