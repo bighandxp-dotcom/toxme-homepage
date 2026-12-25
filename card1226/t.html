@@ -7,10 +7,10 @@ var F=function(){return new Promise(function(r){w.requestAnimationFrame(function
 d.querySelectorAll('img').forEach(function(i){i.loading='eager'});await W(4500);
 var E=d.documentElement,max=E.scrollHeight-h,V=h-52;
 A.push('■ '+s+' 전체 '+E.scrollHeight+' 화면 '+V);
-A.push([].map.call(d.querySelectorAll('.k'),function(k){var b=k.getBoundingClientRect();return k.id+' '+Math.round(b.height)+(Math.abs(b.height-V)<3?'=':b.height>V?'+'+Math.round(b.height-V):'-'+Math.round(V-b.height))}).join(', ')+', 바닥 '+Math.round(d.querySelector('.ft').getBoundingClientRect().height));
+A.push([].map.call(d.querySelectorAll('.cdk'),function(k){var b=k.getBoundingClientRect();return k.id+' '+Math.round(b.height)+(Math.abs(b.height-V)<3?'=':b.height>V?'+'+Math.round(b.height-V):'-'+Math.round(V-b.height))}).join(', ')+', 바닥 '+Math.round(d.querySelector('.ft').getBoundingClientRect().height));
 /* 1. 어디에 놓아도 어디서 멈추나 */
 var R=[],mx=0,mixed=0,at='';to(0);await F();
-var st=[].map.call(d.querySelectorAll('.k'),function(k){return Math.round(k.getBoundingClientRect().top+w.scrollY)-52});
+var st=[].map.call(d.querySelectorAll('.cdk'),function(k){return Math.round(k.getBoundingClientRect().top+w.scrollY)-52});
 for(var y=0;y<=max;y+=31){to(y);await F();var p=Y();if(Math.abs(p-y)>mx){mx=Math.abs(p-y);at=y+'→'+p}R.push(p);
  for(var i=1;i<st.length;i++){var g=st[i]-p;if(g>6&&g<V-6){mixed++;break}}}
 A.push('멈춤 '+R.length+'번, 가장 크게 움직임 '+mx+' ('+at+'), 두 칸이 섞인 채 멈춤 '+mixed);
@@ -26,7 +26,7 @@ for(var i=0;i<L.length;i++){var x=L[i];if(!x.offsetParent||x.closest('#info')&&x
  T.push((x.textContent.trim().slice(0,7))+(m?'(아래)':'')+' 제자리 '+Math.round(t1-t0)+' 다시켜짐 '+sn+' 접은 뒤 '+(Y()-a))}}
 A.push('펼치기: '+T.join(' | '));
 /* 4. 화면 안 이동 */
-var J=[];['anesthesia','m-fil','contact','sumul'].forEach(function(i){J.push(i)});var res=[];for(var i=0;i<J.length;i++){to(st[5]);await F();var a=d.querySelector('a[href="#'+J[i]+'"]');if(a){a.click()}else d.getElementById(J[i]).scrollIntoView();await W(1800);var e=d.getElementById(J[i]);res.push(J[i]+' '+Math.round(e.getBoundingClientRect().top)+(E.classList.contains('sn')?'':' 꺼짐'))}
+var J=[];['anesthesia','m-fil','contact','sumul'].forEach(function(i){J.push(i)});var res=[];for(var i=0;i<J.length;i++){to(st[5]);await F();var a=d.querySelector('a[href="#'+J[i]+'"]');if(a){a.click()}else d.getElementById(J[i]).scrollIntoView();await W(3600);var e=d.getElementById(J[i]);res.push(J[i]+' '+Math.round(e.getBoundingClientRect().top)+(E.classList.contains('sn')?'':' 꺼짐'))}
 A.push('화면 안 이동 뒤 자리(52면 딱): '+res.join(', '));
 O.push(A.join('\n'));o.textContent=(--n?'재는 중 ':'다됨\n')+'\n'+O.join('\n\n')}
 </script></body></html>
