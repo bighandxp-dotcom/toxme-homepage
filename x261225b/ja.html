@@ -1076,7 +1076,7 @@ html.dn .hd:has(:focus-visible){transform:none}html.over .hd:has(:focus-visible)
 .qnav,html.over .qnav{gap:26px;padding:0 0 0 max(5vw,20px);background:#000;border-bottom:0;color:var(--silver);-webkit-mask-image:none;mask-image:none}
 .qnav::after{content:none}.qnav a{padding:17px 0}
 .qnav a:last-child{position:sticky;right:0;margin-left:auto;padding:17px max(5vw,20px) 17px 14px;background:#000;box-shadow:-20px 0 18px 4px #000;color:var(--champ)}}
-@media(max-width:720px){.stg .tx{bottom:clamp(38px,7vh,66px)}.cp{padding-bottom:36px}}
+@media(max-width:720px){.stg .tx{bottom:clamp(38px,7vh,66px)}.cp{padding-bottom:clamp(38px,6.4vh,60px);background:linear-gradient(180deg,rgba(0,0,0,0) 46%,rgba(0,0,0,.5) 68%,rgba(0,0,0,.84) 100%)}.cp.t{padding-bottom:0;background:none}}
 .vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .tri{display:flex;justify-content:center;gap:clamp(52px,8vw,132px);margin:0;padding:0;list-style:none}
 .tri a,.tri button{display:block;padding:12px 6px;border:0;background:none;text-align:center;text-decoration:none;cursor:pointer;color:#f3e2b8;font:400 clamp(26px,2.5vw,38px)/1.4 var(--ks);letter-spacing:.05em;transition:color .25s}
@@ -1122,7 +1122,7 @@ html.dn .hd:has(:focus-visible){transform:none}html.over .hd:has(:focus-visible)
 <section class="stg" id="stage" aria-label="スムルヨンギ">
   <picture aria-hidden="true"><source srcset="stage-m-poster.jpg?v=261224d" media="(max-width:720px)"><img src="stage-poster.jpg?v=261224r" alt="" width="1920" height="1080" fetchpriority="high"></picture>
   <video id="stagefilm" muted playsinline preload="none" tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="stage-m.mp4?v=261224d" media="(max-width:720px)" type="video/mp4"><source src="stage.mp4?v=261224r" type="video/mp4"></video>
-  <video id="mainfilm" muted playsinline preload="none" tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="main-m.mp4?v=261224" media="(max-width:720px)" type="video/mp4"><source src="main.mp4?v=261224" type="video/mp4"></video>
+  <video id="mainfilm" muted playsinline preload="none" tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="x261225b/main-m.mp4?v=2" media="(max-width:720px)" type="video/mp4"><source src="main.mp4?v=261224" type="video/mp4"></video>
   <i class="sent" aria-hidden="true"></i>
   <div class="tx"><p class="t">だれにでも、<br>立つべき舞台がある</p><p class="e" lang="en">EVERYONE HAS A STAGE</p></div>
   <div class="cps"><div class="cp c s-c1" data-a="0.70" data-b="4.75"><div><p class="c0" lang="ja">おひとりのために空けておいた時間</p><p class="c1" lang="ko">한 분만을 위해 비워 둔 시간</p><p class="c1" lang="en">Time kept for one person only</p></div></div><div class="cp c s-c2" data-a="9.30" data-b="12.85"><div><p class="c0" lang="ja">カウンセリングから施術まで、<br>すべて代表院長が自ら</p><p class="c1" lang="ko">상담부터 시술까지, 대표원장이 직접</p><p class="c1" lang="en">One head doctor, from consultation to treatment</p></div></div><div class="cp k s-k1" data-a="13.45" data-b="18.25"><div><p class="c0" lang="ja">きめ</p><p class="c1" lang="ko">결</p><p class="c1" lang="en">Texture</p></div></div><div class="cp k s-k2" data-a="18.85" data-b="22.40"><div><p class="c0" lang="ja">うるおい</p><p class="c1" lang="ko">수분</p><p class="c1" lang="en">Hydration</p></div></div><div class="cp k s-k3" data-a="23.00" data-b="25.45"><div><p class="c0" lang="ja">はり</p><p class="c1" lang="ko">탄력</p><p class="c1" lang="en">Firmness</p></div></div><div class="cp k s-k4" data-a="26.05" data-b="31.10"><div><p class="c0" lang="ja">トーン</p><p class="c1" lang="ko">톤</p><p class="c1" lang="en">Tone</p></div></div><div class="cp c s-c3" data-a="31.70" data-b="36.25"><div><p class="c0" lang="ja">さあ、<br>あなたの出番です</p><p class="c1" lang="ko">이제, 당신의 차례입니다</p><p class="c1" lang="en">Now, it is your turn</p></div></div><div class="cp t s-t" data-a="36.85" data-b="44.40"><div><p class="ct" lang="ja">今日の役は、二十歳</p><p class="c0" lang="ja">スムル<br class="mo">ヨンギ</p><p class="c1" lang="ko">스물연기</p><p class="c1" lang="en">Seumul Yeongi</p></div></div></div>
@@ -1688,7 +1688,7 @@ var y=t.getBoundingClientRect().top+pageYOffset-off;if(Math.abs(pageYOffset-y)>2
 go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventListener('load',function(){go();setTimeout(go,400)})})();
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
-<script src="x261225b/ask.js?v=218227" defer></script>
+<script src="x261225b/ask.js?v=218378" defer></script>
 <script src="guard.js?v=261224p" defer></script>
 </body>
 </html>
