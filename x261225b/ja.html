@@ -978,18 +978,11 @@ br.mo{display:none}
 html.fee-on{overflow:hidden}
 #rv{margin-top:18px;border:1px solid var(--line2);background:none;color:var(--mute);font-size:12.5px;padding:7px 14px;cursor:pointer}
 #rv[aria-pressed=true]{border-color:var(--gold);color:var(--champ)}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:1.25fr 1fr 1fr 54px;gap:1px;background:var(--line2);border-top:1px solid var(--brass)}
-.bar>*{min-height:56px;background:#0a0908;color:var(--ink);font-size:14.5px;display:flex;align-items:center;justify-content:center;border:0;cursor:pointer;padding:4px 6px;text-align:center;line-height:1.3}
-.bar .p{color:var(--gold);font-weight:500}
-.shr{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;flex:none;padding:0;border:1px solid var(--line2);background:none;color:var(--gold);cursor:pointer;transition:border-color .25s,color .25s}.shr:hover,.shr:focus-visible{border-color:var(--gold);color:var(--champ)}.shr svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.bar .shr{width:auto;height:auto;border:0;background:#0a0908}.bar .shr svg{width:20px;height:20px}
-.toast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,16px);opacity:0;pointer-events:none;background:#17140e;border:1px solid var(--brass);color:var(--ink);padding:12px 20px;font-size:14px;line-height:1.5;transition:opacity .3s,transform .3s;z-index:60;width:max-content;max-width:calc(100vw - 32px);text-align:center}
+.shr{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;flex:none;padding:0;border:1px solid var(--line2);background:none;color:var(--gold);cursor:pointer;transition:border-color .25s,color .25s}.shr:hover,.shr:focus-visible{border-color:var(--gold);color:var(--champ)}.shr svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);opacity:0;pointer-events:none;background:#17140e;border:1px solid var(--brass);color:var(--ink);padding:12px 20px;font-size:14px;line-height:1.5;transition:opacity .3s,transform .3s;z-index:60;width:max-content;max-width:calc(100vw - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:720px){.bar{display:grid}body{padding-bottom:57px}}
 /* 2026-12-24 예약 길: 아래 단추를 금빛으로 크게, 원장님 칸과 5층의 오후 끝에도 예약 단추 */
-.bar{grid-template-columns:1.9fr 1fr 1fr 50px}
-.bar>.p,.go1{background:linear-gradient(100deg,#bd9850 0%,#e2c98d 38%,#eedcaf 52%,#dcc083 70%,#c5a059 100%);color:#1a1408;font-weight:600}
-.bar>.p{font-size:16.5px;letter-spacing:.03em}
-.bar>*{font-size:14px}
+.go1{background:linear-gradient(100deg,#bd9850 0%,#e2c98d 38%,#eedcaf 52%,#dcc083 70%,#c5a059 100%);color:#1a1408;font-weight:600}
 .btn.go1{border-color:#e6cf97;min-height:58px;padding-inline:38px;font-size:16.5px;transition:filter .25s}
 .btn.go1:hover{background:linear-gradient(100deg,#bd9850 0%,#e2c98d 38%,#eedcaf 52%,#dcc083 70%,#c5a059 100%);filter:brightness(1.08)}
 .gor{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:clamp(24px,2.6vw,36px)}
@@ -1067,26 +1060,35 @@ main .btn.fill{background:transparent;color:var(--champ);border-color:var(--gold
 .sgn .sh h2{margin-bottom:clamp(26px,3vw,46px)}
 </style>
 <style id="fix261225">/* 12-25 여백: 금액과 원 사이, 연락처 줄맞춤, 줄 끝에 남는 점 */.pz .u{margin-left:-7px}.sw{display:inline-block}.sw+.sw::before{content:"· "}@media(max-width:720px){.ch>*{padding-left:0;padding-right:0}.sw{display:block}.sw+.sw::before{content:none}.info .bl{display:block}}</style>
-<style id="clean-css">/* 12-25 첫 화면은 영상만: 머리 메뉴와 예약 줄을 거두고 로고와 언어만 남김(원장 "두 가지 다 올리기"). 마우스를 올리거나 키보드로 옮기면 메뉴가 나오고, 영상을 거의 지나면 얇은 예약 줄이 나옴. 시술 이름 줄(.qnav)은 영상 바로 아래 */
+<style id="clean-css">/* 12-25 첫 화면은 영상만, 늘 떠 있는 아래 예약 줄은 없앰, 위쪽 줄은 내려 볼 때 숨고 올려 볼 때 나옴, 맨 끝은 예약 · 상담 · 오시는 길 세 낱말 (원장 "두 가지 다 올리기", "위쪽도 같이 숨기기") */
+.hd{transition:background .35s,border-color .35s,transform .4s cubic-bezier(.2,.7,.2,1)}
+html.dn .hd{transform:translateY(-102%)}
 .hd .btn{order:2;transition:opacity .35s,background .25s}.hd .lang{order:3}.nav{transition:opacity .35s}
 html.over .nav,html.over .hd .btn{opacity:0;pointer-events:none}
-html.over .hd:has(:focus-visible) .nav,html.over .hd:has(:focus-visible) .btn{opacity:1;pointer-events:auto}
-@supports not selector(:has(a)){html.over .hd:focus-within .nav,html.over .hd:focus-within .btn{opacity:1;pointer-events:auto}}
+html.dn .hd:has(:focus-visible){transform:none}html.over .hd:has(:focus-visible) .nav,html.over .hd:has(:focus-visible) .btn{opacity:1;pointer-events:auto}
+@supports not selector(:has(a)){html.dn .hd:focus-within{transform:none}html.over .hd:focus-within .nav,html.over .hd:focus-within .btn{opacity:1;pointer-events:auto}}
 @media(hover:hover){html.over .hd:hover .nav,html.over .hd:hover .btn{opacity:1;pointer-events:auto}}
+.lang{border:0}.lang a{min-width:36px;padding:0 7px;color:var(--mute)}html.over .lang a{color:rgba(241,235,224,.72)}
+.lang a[aria-current],html.over .lang a[aria-current]{color:var(--champ);font-weight:600;box-shadow:none}
 .stg .sent{height:70%}
 .stg::after{background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,0) 18%,rgba(0,0,0,0) 56%,rgba(0,0,0,.46) 86%,rgba(0,0,0,.72))}
 @media(max-width:940px){.stg{--ht:67px}
-.qnav,html.over .qnav{gap:26px;padding:0 0 0 max(5vw,20px);background:#000;border-bottom:1px solid var(--line);color:var(--silver);-webkit-mask-image:none;mask-image:none}
+.qnav,html.over .qnav{gap:26px;padding:0 0 0 max(5vw,20px);background:#000;border-bottom:0;color:var(--silver);-webkit-mask-image:none;mask-image:none}
 .qnav::after{content:none}.qnav a{padding:17px 0}
 .qnav a:last-child{position:sticky;right:0;margin-left:auto;padding:17px max(5vw,20px) 17px 14px;background:#000;box-shadow:-20px 0 18px 4px #000;color:var(--champ)}}
-.bar{grid-template-columns:1fr 1fr;gap:0;background:rgba(0,0,0,.93);border-top:1px solid var(--line2);transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .3s}
-.bar>*,.bar>.p{position:relative;min-height:47px;background:none;color:var(--ink);font-size:14px;font-weight:400;letter-spacing:.05em}
-.bar>.p{color:var(--champ)}
-.bar>*+*::before{content:"";position:absolute;left:0;top:50%;height:15px;margin-top:-7px;border-left:1px solid var(--line2)}
-.bar>*:focus-visible{outline:1px solid var(--gold);outline-offset:-4px}
-html.over .bar{transform:translateY(102%);opacity:0;pointer-events:none}
-html.over .bar:focus-within{transform:none;opacity:1;pointer-events:auto}
-@media(max-width:720px){body{padding-bottom:48px}.stg .tx{bottom:clamp(38px,7vh,66px)}.cp{padding-bottom:36px}}
+@media(max-width:720px){.stg .tx{bottom:clamp(38px,7vh,66px)}.cp{padding-bottom:36px}}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tri{display:flex;justify-content:center;gap:clamp(52px,8vw,132px);margin:0;padding:0;list-style:none}
+.tri a,.tri button{display:block;padding:12px 6px;border:0;background:none;text-align:center;text-decoration:none;cursor:pointer;color:#f3e2b8;font:400 clamp(26px,2.5vw,38px)/1.4 var(--ks);letter-spacing:.05em;transition:color .25s}
+.tri small{display:block;margin-top:2px;color:var(--mute);font:400 15px/1.5 "Marcellus",Georgia,serif;letter-spacing:.06em}
+@media(hover:hover){.tri a:hover,.tri button:hover{color:#fff}}
+.tri a:focus-visible,.tri button:focus-visible{outline:1px solid var(--gold);outline-offset:2px}
+@media(max-width:720px){.tri{flex-direction:column;align-items:center;gap:14px}.tri a,.tri button{font-size:29px;min-width:190px}}
+.fin .trl{margin:clamp(26px,3vw,42px) auto 0;text-align:center;color:var(--silver);word-break:keep-all}
+.fin .soc{justify-content:center;margin-top:clamp(22px,2.4vw,32px)}.fin .soc a,.fin .soc button{border:0;padding:6px 0}
+.visit .vg{margin-top:0}
+.visit .tls2{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:22px}.visit .tls2 a{padding:9px 0;color:var(--champ);font-size:15px}
+.visit .tls2 a:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -1140,6 +1142,8 @@ html.over .bar:focus-within{transform:none;opacity:1;pointer-events:auto}
 var m=function(){s.style.setProperty('--ht',h.offsetHeight+'px')};m();addEventListener('resize',m);
 v.addEventListener('playing',function(){v.classList.add('on')});
 if('IntersectionObserver' in window){r.classList.add('over');new IntersectionObserver(function(e){r.classList.toggle('over',e[e.length-1].isIntersecting)}).observe(s.querySelector('.sent'))}})();
+/* 내려 볼 때 위쪽 줄을 숨기고, 올려 볼 때 다시 보임 */
+(function(){var r=document.documentElement,y=0,k=0;addEventListener('scroll',function(){if(k)return;k=1;requestAnimationFrame(function(){k=0;var n=Math.max(0,Math.min(scrollY,r.scrollHeight-innerHeight)),d=n-y;if(Math.abs(d)<8)return;r.classList.toggle('dn',d>0&&n>90);y=n})},{passive:true})})();
 </script>
 
 <style></style>
@@ -1440,27 +1444,20 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="film2" aria-hidden="true"><video id="film2" muted loop playsinline preload="none" poster="film-poster.jpg" tabindex="-1" disablepictureinpicture disableremoteplayback><source src="film-m.mp4" media="(max-width:820px)" type="video/mp4"><source src="film.mp4" type="video/mp4"></video></div>
   <p class="sig2" lang="en" aria-hidden="true">Naturally, more you.</p>
 <div class="wrap">
-  <div class="head">
-    <h2 data-i="ct_h">ご予約 · お問い合わせ</h2>
-    <p class="lead" data-i="ct_lead">メッセージには代表院長が自らお返事します。</p>
-  </div>
-  <div class="ch">
-    <a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener"><span class="eng">BOOKING</span><b data-i="ch_n">診療予約</b></a>
-    <a href="https://pf.kakao.com/_USqrl" target="_blank" rel="noopener"><span class="eng">KAKAOTALK</span><b data-i="ch_k">KakaoTalkチャンネル</b></a>
-    <button type="button" data-copy="toxmeclinic"><span class="eng">WECHAT</span><b>toxmeclinic</b></button>
-  </div>
+  <h2 class="vh">ご予約 · ご相談 · アクセス</h2>
+  <ul class="tri"><li><a href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">予約</a></li><li><a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener" data-ask>相談</a></li><li><a href="#visit">アクセス</a></li></ul>
+  <p class="trl">メッセージには代表院長が自らお返事します。</p>
   <p class="soc">
     <a href="https://www.instagram.com/toxme" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.youtube.com/@toxme_clinic" target="_blank" rel="noopener">YouTube</a>
-    <button type="button" data-copy="toxmeclinic" data-i="soc_w">WeChat toxmeclinic</button>
+    <a href="https://pf.kakao.com/_USqrl" target="_blank" rel="noopener">KakaoTalk</a>
+    <button type="button" data-copy="toxmeclinic">WeChat toxmeclinic</button>
   </p>
 </div></section>
 
 <style></style>
 <section class="band visit" id="visit"><div class="wrap">
-  <div class="head">
-    <h2 data-i="v_h">アクセス</h2>
-  </div>
+  <h2 class="vh">アクセス</h2>
   <div class="vg">
     <div class="info">
       <dl>
@@ -1471,9 +1468,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <dt data-i="v_pt">駐車場</dt>
         <dd data-i="v_p">ビルの駐車場をご利用いただけます · 時間の制限なし</dd>
       </dl>
-      <div class="row">
-        <a class="btn" href="https://map.naver.com/p/search/%ED%86%A1%EC%8A%A4%EB%AF%B8%EC%9D%98%EC%9B%90" target="_blank" rel="noopener" data-i="v_map">NAVER マップ</a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=TOXME+CLINIC+%ED%86%A1%EC%8A%A4%EB%AF%B8%EC%9D%98%EC%9B%90&amp;query_place_id=ChIJIc7JA7OhfDURqDbOYQzmags" target="_blank" rel="noopener" data-only="ja en" data-i="v_gmap">Google マップ</a>
+      <div class="tls2">
+        <a href="https://map.naver.com/p/search/%ED%86%A1%EC%8A%A4%EB%AF%B8%EC%9D%98%EC%9B%90" target="_blank" rel="noopener" data-i="v_map">NAVER マップ</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=TOXME+CLINIC+%ED%86%A1%EC%8A%A4%EB%AF%B8%EC%9D%98%EC%9B%90&amp;query_place_id=ChIJIc7JA7OhfDURqDbOYQzmags" target="_blank" rel="noopener" data-only="ja en" data-i="v_gmap">Google マップ</a>
       </div>
     </div>
   </div>
@@ -1511,18 +1508,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 .duo .scn.fm .ftw{z-index:2;bottom:26px!important;padding-inline:clamp(32px,4.4vw,72px)!important}.duo .scn.fm .fb{padding-inline:clamp(32px,4.4vw,72px)!important;max-width:none}
 .duo .scn.fm .fb{display:block!important}.duo .scn.fm .fb .wt{max-width:none}.duo .scn.fm .fb details{margin-top:26px!important;max-width:none!important}.duo .fm.r .ftx{margin-left:0}.duo .ftx .msg{font-size:clamp(30px,2.9vw,48px)!important}.duo .fm .fb>div,.duo .fm .fb details{margin-inline:0!important;text-align:left}}
 </style>
-<nav class="bar" data-only="ko" aria-label="빠른 예약">
-  <a class="p" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">진료 예약</a>
-  <a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">카카오톡</a>
-</nav>
-<nav class="bar" data-only="ja" aria-label="予約">
-  <a class="p" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">予約 · 相談</a>
-  <a href="fees.html#en" data-i="bbz3">料金表</a>
-</nav>
-<nav class="bar" data-only="en" aria-label="Booking">
-  <a class="p" href="https://naver.me/GvWGALz5" target="_blank" rel="noopener">Book</a>
-  <a href="https://pf.kakao.com/_USqrl/chat" target="_blank" rel="noopener">KakaoTalk</a>
-</nav>
 <style></style>
 <dialog class="wx" id="wx" aria-labelledby="wx-h"><div class="wxin">
   <button type="button" class="wxx" id="wx-x" aria-label="閉じる"></button>
@@ -1703,7 +1688,7 @@ var y=t.getBoundingClientRect().top+pageYOffset-off;if(Math.abs(pageYOffset-y)>2
 go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventListener('load',function(){go();setTimeout(go,400)})})();
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
-<script src="ask.js?v=261224r" defer></script>
+<script src="x261225b/ask.js?v=218227" defer></script>
 <script src="guard.js?v=261224p" defer></script>
 </body>
 </html>
