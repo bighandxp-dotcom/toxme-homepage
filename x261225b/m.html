@@ -1,0 +1,4 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>확인용</title><style>body{margin:0;background:#333;display:flex;gap:6px;flex-wrap:wrap}iframe{border:0;background:#000;flex:none}</style></head><body><script>
+var P=new URLSearchParams(location.search),y=+(P.get('y')||0),L=(P.get('l')||'index,zh,tw,en,ja').split(','),w=P.get('w')||375,h=P.get('h')||812;
+L.forEach(function(l){var f=document.createElement('iframe');f.width=w;f.height=h;f.src=l+'.html';document.body.appendChild(f);f.onload=function(){var g=function(){f.contentWindow.scrollTo({top:y*h,behavior:'instant'})};if(y){g();setTimeout(g,1200);setTimeout(g,3000)}}});
+</script></body></html>
