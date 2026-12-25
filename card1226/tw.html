@@ -1120,7 +1120,7 @@ html{scroll-padding-top:38px}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:14px}
 }
 @media(max-width:720px) and (min-height:480px){
-html{--cv:100vh;--dr:126px;--cs:297px;--fc:329px;--lc:233px;--bd:233px;--st:282px;scroll-padding-top:0}
+html{--cv:100vh;--dr:186px;--cs:297px;--fc:329px;--lc:233px;--bd:233px;--st:282px;scroll-padding-top:0}
 @supports(height:100lvh){html{--cv:100lvh}}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:50px}
 html.sn{scroll-snap-type:y mandatory}
@@ -1161,7 +1161,9 @@ html.sn{scroll-snap-type:y mandatory}
 .visit.cdk{padding-top:72px}
 .line2 .stp.ct:not(.op) .fs,.line2 .stp.bt:not(.op) .fs{height:calc(var(--cv)/2)!important}
 .fin.cdk{min-height:var(--cv)}
-}</style>
+}
+.ld .ltr .ld1{font-family:var(--ks);font-weight:500;color:var(--champ);font-size:clamp(25px,2.1vw,34px);line-height:1.4}
+@media(max-width:720px){.ld .ltr{margin-top:22px}.ld .ltr .ld1{font-size:clamp(24px,7.2vw,31px);margin-bottom:2px}}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
@@ -1245,9 +1247,9 @@ html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
   <figure class="pt"><img src="doctor.jpg?v=261224r2" srcset="doctor-800.jpg?v=261224r2 800w, doctor.jpg?v=261224r2 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="托斯美診所 代表院長"></figure>
   <div class="ldt"><p class="eng" lang="en">ONE DOCTOR, ONE PATIENT</p><p class="state" data-i="h_state">一人之手，<br>一人之顏</p>
     <div class="ltr">
-      <p data-i="dr_p1">美的標準，已從一眼可見的變化，轉向保留本來氣質的自然。</p>
-      <p data-i="dr_p2">所以，我不會把醫師的標準放在前面。不經諮詢師轉述，由我親自傾聽每一位想要的樣子，並從頭到尾親自完成施打。</p>
-      <p data-i="dr_p3">這是 TOXME 自2014年開業以來一直堅持的方式。</p>
+      <p class="ld1" data-i="dr_p0">這裡沒有諮詢師。</p>
+      <p data-i="dr_p1">您想要的樣子，由我親自傾聽，並從頭到尾親自完成施打。</p>
+      <p data-i="dr_p2">這是 TOXME 自2014年開業以來一直堅持的方式。</p>
     </div>
     <div class="lsn who"><div class="sg"><img src="signature.png" width="440" height="329" loading="lazy" decoding="async" alt="代表院長的親筆簽名"></div><p class="role" data-i="dr_role">代表院長</p><h2 class="nm"></h2></div>
     <details class="more pf"><summary><span data-i="mo_cv">查看學歷與學會</span><i class="fx"></i></summary><div class="mb">

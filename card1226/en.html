@@ -1093,7 +1093,7 @@ html{scroll-padding-top:38px}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:14px}
 }
 @media(max-width:720px) and (min-height:480px){
-html{--cv:100vh;--dr:126px;--cs:238px;--fc:356px;--lc:260px;--bd:260px;--st:289px;scroll-padding-top:0}
+html{--cv:100vh;--dr:186px;--cs:238px;--fc:356px;--lc:260px;--bd:260px;--st:289px;scroll-padding-top:0}
 @supports(height:100lvh){html{--cv:100lvh}}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:50px}
 html.sn{scroll-snap-type:y mandatory}
@@ -1135,6 +1135,8 @@ html.sn{scroll-snap-type:y mandatory}
 .line2 .stp.ct:not(.op) .fs,.line2 .stp.bt:not(.op) .fs{height:calc(var(--cv)/2)!important}
 .fin.cdk{min-height:var(--cv)}
 }
+.ld .ltr .ld1{font-family:var(--ks);font-weight:500;color:var(--champ);font-size:clamp(25px,2.1vw,34px);line-height:1.4}
+@media(max-width:720px){.ld .ltr{margin-top:22px}.ld .ltr .ld1{font-size:clamp(24px,7.2vw,31px);margin-bottom:2px}}
 @media(min-width:405px) and (max-width:720px) and (min-height:480px){html{--lc:233px;--bd:233px;--st:273px}}</style>
 </head>
 <body>
@@ -1219,9 +1221,9 @@ html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
   <figure class="pt"><img src="doctor.jpg?v=261224r2" srcset="doctor-800.jpg?v=261224r2 800w, doctor.jpg?v=261224r2 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="Head doctor of TOXME CLINIC"></figure>
   <div class="ldt"><p class="eng" lang="en">ONE DOCTOR, ONE PATIENT</p><p class="state" data-i="h_state">One pair of hands,<br>for one face</p>
     <div class="ltr">
-      <p data-i="dr_p1">The idea of beauty has moved from changes you notice at a glance to a naturalness that keeps your own character.</p>
-      <p data-i="dr_p2">So I do not begin with a doctor's standard. With no sales consultant in between, I listen until I understand how you wish to look, and then I perform the treatment myself, from beginning to end.</p>
-      <p data-i="dr_p3">It is how TOXME has worked since opening in 2014.</p>
+      <p class="ld1" data-i="dr_p0">No sales consultants.</p>
+      <p data-i="dr_p1">I listen to how you wish to look, and I perform the treatment myself, from beginning to end.</p>
+      <p data-i="dr_p2">It is how TOXME has worked since opening in 2014.</p>
     </div>
     <div class="lsn who"><div class="sg"><img src="signature.png" width="440" height="329" loading="lazy" decoding="async" alt="Handwritten signature of the head doctor"></div><p class="role" data-i="dr_role">Head doctor</p><h2 class="nm"></h2></div>
     <details class="more pf"><summary><span data-i="mo_cv">Education and societies</span><i class="fx"></i></summary><div class="mb">
