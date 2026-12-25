@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>나의 피팅 | 톡스미의원 TOXME CLINIC</title>
+<meta name="description" content="시술 이름은 모르셔도 됩니다. 마음에 걸리는 곳을 누르시면 먼저 상담해 볼 시술과 예약까지 이어집니다.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://toxme.co.kr/fitting/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="어디가 마음에 걸리세요?">
+<meta property="og:description" content="시술 이름은 모르셔도 됩니다. 마음에 걸리는 곳을 누르시면 먼저 상담해 볼 시술과 예약까지 이어집니다.">
+<meta property="og:url" content="https://toxme.co.kr/fitting/">
+<meta property="og:image" content="https://toxme.co.kr/fitting/og-ko.jpg">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+@font-face{font-family:"Marcellus";src:url(../fonts/marcellus.woff2) format("woff2");font-weight:400;font-display:swap}
+*{box-sizing:border-box}
+:root{--g:#c5a059;--gl:#ecdcb2;--iv:#f1ebe0;--tx:#cbc6bb;--mu:#a59f93;--ln:#2a2620;--sf:"Noto Serif KR","Noto Serif CJK KR","Apple SD Gothic Neo",Georgia,serif}
+html{background:#000;color:var(--iv);-webkit-text-size-adjust:100%}
+body{margin:0;font:300 16px/1.75 "Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang="zh-CN"]{--sf:"Songti SC","STSong","Noto Serif SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif}
+html[lang="zh-CN"] body{font-family:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",system-ui,sans-serif;font-weight:400;word-break:normal}
+a{color:inherit;text-decoration:none}p,h1,h2,h3,ul{margin:0;padding:0;list-style:none;font-weight:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:1px solid var(--gl);outline-offset:-1px}
+.top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;max-width:640px;margin:0 auto;padding:6px 22px}
+h1:focus{outline:0}.wi small,.nt p{text-wrap:pretty}
+.w{display:flex;align-items:center;min-height:44px;font:400 14px/1 "Marcellus",Georgia,serif;letter-spacing:.28em;color:var(--gl)}
+.lang{display:flex;margin-right:-8px;font-size:13px;color:var(--mu)}.lang a{display:flex;align-items:center;min-height:44px;padding:0 8px}.lang [aria-current]{color:var(--gl)}
+/* 빛 아래 드리운 천(직접 그린 그림과 10초 무음 반복). 목록에서는 크게, 고른 뒤에는 뒤로 물러난다 */
+.lt{position:absolute;z-index:0;left:50%;top:0;width:min(640px,100vw);aspect-ratio:4/5;transform:translateX(-50%);overflow:hidden;pointer-events:none;background:#000 url(silk.jpg) center/100% 100%;transition:opacity .9s;-webkit-mask-image:linear-gradient(#000 52%,transparent 96%);mask-image:linear-gradient(#000 52%,transparent 96%)}
+.lt video{display:block;width:100%;height:100%;object-fit:fill}
+.res .lt{opacity:.42}
+@media(min-width:641px){.lt::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000,transparent 16%,transparent 84%,#000)}}
+main{position:relative;z-index:1;max-width:640px;margin:0 auto;padding:0 22px}
+.hero{padding:clamp(150px,47vw,250px) 0 34px;text-align:center}
+h1{font:400 clamp(30px,8.6vw,42px)/1.4 var(--sf);letter-spacing:-.015em;text-shadow:0 2px 26px rgba(0,0,0,.75)}
+.eb{margin:0 0 20px!important;color:var(--gl)!important;font-size:14px!important}.eb span{display:block;margin-bottom:2px;font:400 12px/1.6 "Marcellus",Georgia,serif;letter-spacing:.42em;text-indent:.42em}
+.hero .eb{width:240px;margin:0 auto 6px!important;padding:14px 0;background:radial-gradient(closest-side,rgba(0,0,0,.62),rgba(0,0,0,.34) 55%,transparent);color:#fbf0d3!important;text-shadow:0 0 5px #000,0 0 14px #000,0 0 26px #000,0 0 40px rgba(0,0,0,.8)}.w{text-shadow:0 0 8px #000,0 0 18px #000}
+.hero p{margin-top:12px;color:#ddd3bf;font-size:15.5px;text-shadow:0 1px 14px #000}
+.li{border-top:1px solid #6e5a30}
+.li>li{border-bottom:1px solid var(--ln)}
+.gb{display:flex;align-items:center;gap:18px;width:100%;min-height:62px;padding:10px 4px}
+.gb i{flex:none;width:20px;font:400 17px/1 "Marcellus",Georgia,serif;color:var(--g);text-align:center}
+.gb span{flex:1;font:400 20px/1.4 var(--sf)}
+.gb::after,.cs button::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border:solid var(--g);border-width:0 1px 1px 0;transform:translateY(-3px) rotate(45deg);transition:transform .3s}
+.gb[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}.gb[aria-expanded=true] span{color:var(--gl)}
+html[lang=ko] .li>li:not(.day) .gb i{display:none}html[lang=ko] .cs button{padding-left:42px}html[lang=ko] .day .cs button{padding-left:52px}
+.gb.one::after,.cs button::after{border-width:1px 1px 0 0;transform:rotate(45deg)}
+.cs{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s cubic-bezier(.2,.7,.2,1),visibility .4s}.on>.cs{grid-template-rows:1fr;visibility:visible}
+.cs ul{overflow:hidden;min-height:0;margin:0 -22px;background:linear-gradient(90deg,rgba(197,160,89,.17),rgba(197,160,89,.05))}
+.cs button{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:9px 26px 9px 64px;border-top:1px solid rgba(197,160,89,.16);font-size:16.5px;line-height:1.45}
+.cs li:first-child button{border-top:0}.cs button span{flex:1}
+.li>li.day{margin-top:22px;border:1px solid #8c7239;background:linear-gradient(120deg,#231b0e,#0c0a06 70%)}.day .gb{padding:10px 14px}.day .cs ul{margin:0}.day .cs button{padding:9px 18px 9px 52px}
+.day .gb i{font-size:0;width:20px;height:20px;background:radial-gradient(circle at 50% 38%,#f7ecd0,#c5a059 55%,#5a421c 100%);border-radius:50%;transform:scale(.62)}
+.ask{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:20px;color:var(--mu);font-size:14.5px;text-decoration:underline;text-decoration-color:#5c4a26;text-underline-offset:6px;text-align:center}
+@media(hover:hover){.gb:hover span,.cs button:hover,.ask:hover{color:var(--gl)}}
+/* 고른 뒤 */
+#r{padding:2px 0 136px}
+.bk{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#ddd3bf;font-size:14px}.bk::before{content:"";width:8px;height:8px;border:solid var(--g);border-width:0 0 1px 1px;transform:rotate(45deg)}
+.qh{padding:30px 0 0;text-align:center;font:400 17px/1.6 var(--sf);color:#ddd3bf}
+.k{font-size:13.5px;letter-spacing:.02em;color:var(--g)}
+.lk{padding:46px 0 58px;text-align:center}.lk h1{margin-top:12px;font-size:clamp(25px,7vw,34px);line-height:1.58;text-wrap:balance}
+.mn{padding:30px 0 0;text-align:center;border-top:1px solid #3a3020}
+.mn h2{margin:10px 0 6px;font:400 25px/1.45 var(--sf);color:var(--gl)}.mn .rn{color:var(--iv);font-size:15px}.mn .ds{margin:2px auto 0;max-width:25em;color:var(--mu);font-size:14.5px;line-height:1.7;text-wrap:balance}
+.wi{margin-top:46px;text-align:center}.wi>p+p{margin-top:2px;color:var(--mu);font-size:14px}
+.wi ul{margin-top:10px}
+.wi .it{padding:13px 10px}.wi button{position:relative;display:block;width:100%;min-height:76px;padding:14px 10px;text-align:center;transition:color .3s}
+.wi button::before{content:"";position:absolute;inset:0 8%;background:radial-gradient(closest-side,rgba(226,190,116,.3),rgba(197,160,89,.08) 62%,transparent);opacity:0;transition:opacity .45s}
+.wi b{position:relative;display:block;font:400 19px/1.45 var(--sf);color:#d8cfbe}.wi small{position:relative;display:block;margin-top:1px;color:var(--mu);font-size:13.5px;line-height:1.55}
+.wi button[aria-pressed=true]::before{opacity:1}.wi button[aria-pressed=true] b{color:var(--gl)}.wi button[aria-pressed=true] small{color:#d8cfbe}
+.nt .rk{margin-top:14px;font-size:15.5px;line-height:1.75;color:var(--tx);text-wrap:pretty}
+.sy{margin-top:40px;padding:20px 20px 12px;background:linear-gradient(160deg,#1d170d,#0b0906);border:1px solid #4a3c20}
+.sy blockquote{margin:10px 0 6px;font-size:16px;line-height:1.75;color:var(--iv);white-space:pre-line}
+.sy .cp{min-height:46px;color:var(--gl);border-bottom:0;text-decoration:underline;text-decoration-color:#8c7239;text-underline-offset:6px}
+.sy+p{margin-top:10px;font-size:14px;color:var(--mu)}
+.nt{margin-top:34px;padding-top:20px;border-top:1px solid var(--ln);font-size:14px;line-height:1.75;color:var(--tx)}.nt p+p{margin-top:8px}
+.ln{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:12px;font-size:14px;color:var(--gl)}.ln a,.ln button{display:inline-flex;align-items:center;min-height:44px}
+/* 아래 단추: 검정 바탕에 가는 금색 선 */
+.bar{position:fixed;z-index:9;left:0;right:0;bottom:0;padding:26px 22px calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(0,0,0,.94) 30%,#000);pointer-events:none}
+.bar .p{pointer-events:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:596px;min-height:70px;margin:0 auto;padding:9px 16px;background:#060504;border:1px solid var(--g);color:#f3e4bd;font:400 20px/1.4 var(--sf);text-align:center;transition:background .3s,border-color .3s}
+.bar .p small{margin-top:1px;font:400 13.5px/1.5 "Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#d2c39c}
+.bar .p:active{background:#2a200f;border-color:var(--gl)}@media(hover:hover){.bar .p:hover{background:#1b150a;border-color:var(--gl)}}
+footer{position:relative;z-index:1;max-width:640px;margin:44px auto 0;padding:22px 22px 50px;border-top:1px solid var(--ln);color:var(--mu);font-size:13px}.res footer{display:none}
+footer .fm{margin-bottom:4px;font:400 12px/1.6 "Marcellus",Georgia,serif;letter-spacing:.24em}footer nav{display:flex;gap:20px;margin-top:4px;color:var(--gl)}footer nav a{display:flex;align-items:center;min-height:44px}
+.in{animation:in .6s cubic-bezier(.2,.7,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+[hidden]{display:none!important}
+.ko{display:block;margin-top:3px;font:400 12.5px/1.5 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-style:normal;letter-spacing:0;color:#8fb7c9;word-break:keep-all;text-shadow:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="lt" aria-hidden="true"></div>
+<header class="top"><a class="w" href="../" lang="en">TOXME CLINIC</a></header>
+<main><div id="l"></div><div id="r" hidden></div></main>
+<footer id="f"></footer>
+<script>
+// 고민으로 찾기 자료. 문장은 [한국어, 중국어]. 시술 이름과 설명은 홈페이지(2026-12-25 판)와 시술 설명 화면(상담화면_261224 data.js)의 말을 따름.
+// 이름을 바꿀 때는 아래 NAME 한 줄만 고친다(화면 제목, 카카오톡 메뉴)
+const NAME={ko:'나의 피팅',zh:'为您量身',kakao:'FITTING\n나의 피팅'};
+// 홈페이지 가격표의 '윤곽 업그레이드 세트'(vup)와 '심부볼 리프팅 세트'(jowl)는 할인 상품처럼 들려 이 화면에서는 실제 구성만 적음(12-25). 정식 이름과 가격은 가격표 그대로
+// P: 시술 [이름, 이름zh, 한 줄, 한 줄zh, 화면에서 앞세우는 말, 앞세우는 말zh](뒤 두 칸이 없으면 이름 그대로. 새 상품 이름이 아니라 자리를 가리키는 말)
+const P={
+ sumul:['스물연기','演绎二十','스킨톡스, 물광주사, 연어주사, 기미 톤 케어를 하루에 함께','微滴肉毒、水光针、三文鱼水光、淡斑护理，一天内一起完成'],
+ sumulb:['스물연기 + 스킨부스터','演绎二十 + 再生单品','결과 수분을 살피고, 스킨부스터 한 가지를 상담에서 함께 고릅니다','兼顾肤质与水分，再生单品在面诊时一起选定','스물연기','演绎二十'],
+ couture:['스킨 쿠튀르','肌肤高定','얼굴에서 목선까지, 한 사람의 피부결에 맞춰 짓는 한 벌','从面部到颈线，为一个人的肌肤量身完成'],
+ skintox:['페이스 스킨톡스','全脸微滴肉毒','피부 얕은 층에 촘촘하게. 얼굴 보톡스 14부위가 함께 들어 있습니다','在皮肤浅层密集微量注射，已含全脸除皱针14部位','얼굴 전체의 결','全脸的肤质'],
+ boost:['스킨부스터','再生单品','가까이서 살핀 뒤, 제품과 용량은 상담에서 함께 고릅니다','近看之后，产品与用量在面诊时一起选定'],
+ vline:['V라인 리프팅','V脸提拉','스물연기와 함께 받는 턱라인 보톡스와 윤곽주사','与演绎二十搭配的下颌线肉毒与轮廓针','볼에서 턱까지','从脸颊到下巴'],
+ british:['브리티쉬 리프팅 보톡스','英式提升肉毒','턱선부터 목선까지 넓게 이어서','从下颌线到颈线，大范围连续','턱에서 목까지','从下颌到颈部'],
+ vup:['윤곽주사 + 사각턱 보톡스 + 턱라인 리프팅 보톡스','轮廓针 + 咬肌肉毒 + 下颌线提拉肉毒','만져 본 뒤, 자리마다 나누어 놓습니다','触诊之后，按部位分别注射','얼굴 아래의 선','下半脸的线条'],
+ jowl:['심부볼 조각주사 + 턱라인 리프팅 보톡스','嘴边肉雕塑针 + 下颌线提拉肉毒','모인 살과 아래로 당기는 근육을 나누어 봅니다','分别看堆积的部分与向下牵拉的肌肉','입가 옆의 선','嘴角旁的线条'],
+ chin:['무턱 필러 + 자갈턱 보톡스','下巴玻尿酸 + 核桃下巴肉毒','턱끝의 길이와 턱 근육의 힘을 따로 봅니다','分别看下巴尖的长度与颏肌的力量','턱끝의 선','下巴尖的线条'],
+ nose:['콧대 필러','鼻梁玻尿酸','미간에서 코끝으로 이어지는 옆선','从眉间到鼻尖的侧面线条','콧대의 선','鼻梁的线条'],
+ fore:['이마 쿠튀르','额头高定','이마 필러에 이마와 미간 보톡스, 이마 스킨톡스까지','额头填充，加额头与眉间肉毒、额头微滴肉毒'],
+ lips:['볼륨입꼬리','韩式微笑唇','입술 볼륨과 입꼬리 필러, 입꼬리 보톡스를 한 번에','丰唇、嘴角填充与嘴角肉毒，一次完成'],
+ naso:['팔자 필러','法令纹填充','접히는 선의 깊이를 보고 놓을 자리를 정합니다','看纹路的深浅，决定注射的位置','팔자의 그늘','法令纹的阴影'],
+ cheek:['볼 필러','面颊填充','꺼진 볼과 눈밑, 광대 둘레','面颊、眼下与颧骨周围的凹陷','볼의 그늘','面颊的阴影'],
+ neck:['목주름 보톡스 + 물광주사','颈纹针 + 颈部水光针','접히는 선과 건조함을 나누어 봅니다','区分横纹与干燥','목의 결','颈部的肤质'],
+ nline:['목선 보톡스','颈线肉毒','고개를 돌릴 때 도드라지는 목 앞쪽 근육','转头时突出的颈前肌肉','목 앞의 선','颈前的线条'],
+ trap:['승모근 보톡스','瘦肩针','솟아 있는 어깨 근육에 놓습니다','用于隆起的肩部肌肉','어깨에서 목으로','从肩到颈'],
+ calf:['종아리 보톡스','瘦腿针','까치발을 들 때 튀어나오는 종아리 알','踮脚时突出的小腿肌肉','종아리의 선','小腿的线条'],
+ body:['승무원주사','身体溶脂针','팔뚝, 뱃살, 허벅지, 날개살. 살이 모인 자리를 만져 보고 정합니다','手臂、小腹、大腿、背部，触诊后确定部位','승무원주사','身体的线条'],
+ knee:['승무원주사 무릎 · 발목','身体溶脂针 · 膝盖 / 脚踝','보톡스를 함께 넣는 다리 선 주사','配合肉毒的腿部线条针剂','무릎과 발목의 선','膝与踝的线条'],
+ nape:['승무원주사 목덜미','身体溶脂针 · 富贵包','목 뒤 아래쪽, 도톰하게 모인 자리','颈后下方的堆积处','목덜미의 선','颈后的线条'],
+ date:['날짜 상담','日期咨询','약속 날짜에 맞춰, 그날까지 할 것과 미룰 것을 상담에서 나누어 드립니다','告诉我们日期，院长会为您区分现在做的与之后再做的','날짜부터','先从日期开始']
+};
+// 주의사항 한 줄(화면 맨 아래). 원장 12-25 11:50 "간단하게 멍들수있다 이런거 조금 밑에". 드문 심한 부작용이 있다는 말은 의료법 제56조 2항 7호 때문에 남김, 글자를 더 줄이지 말 것
+const NOTE=['붓기나 멍이 생길 수 있고, 드물게 감염이나 혈관 막힘 같은 부작용이 있을 수 있어 시술 전에 대표원장이 직접 설명드립니다.','可能出现肿胀或淤青，罕见情况下可能发生感染、血管堵塞等副作用，治疗前由院长亲自为您说明。'];
+// 묶음 A~F는 위챗 첫인사 글의 글자와 같음. q: [손님 말], m: 먼저 이야기 나눌 시술, look: 원장이 먼저 보는 것, w: 함께(앞에 '='이면 m을 이것으로 바꿔 담음)
+const G=[
+ {id:'a',t:['이마, 미간','额头、眉间'],c:[
+  {q:['이마가 꺼지거나 밋밋해 보여요','额头扁平或凹陷'],m:'fore',w:['nose','sumul'],look:['눈썹 위에서 옆이마로 이어지는 원래의 곡선부터 봅니다.','先看从眉上延伸到侧额的原本弧线。']},
+  {q:['표정을 풀어도 주름이 남아요','放松表情后皱纹仍在'],m:'skintox',w:['=sumul','boost'],look:['표정으로 접히는 주름인지, 결에 남은 잔주름인지 나누어 봅니다.','先区分是表情纹，还是留在肤质上的细纹。']}]},
+ {id:'b',t:['얼굴형, 턱선','脸型、下颌线'],c:[
+  {q:['얼굴 아래가 넓어 보여요','脸的下半部显宽'],m:'vup',w:['chin','sumul'],look:['이를 꽉 물 때 잡히는 근육인지, 힘을 빼도 잡히는 살인지 만져 보고 나눕니다.','触诊区分：是咬紧时变硬的肌肉，还是放松时也在的脂肪。']},
+  {q:['입가 볼살이 신경 쓰여요','在意嘴边肉'],m:'jowl',w:['sumul','naso'],look:['만져 보고, 살이 이유인 분께만 권합니다.','触诊后，只推荐给确实由脂肪引起的客人。']},
+  {q:['옆모습이 밋밋해 보여요','侧脸线条平'],m:'chin',w:['nose','fore'],look:['코끝과 입술, 턱끝을 잇는 옆선을 봅니다.','看鼻尖、嘴唇、下巴连成的侧面线条。']}]},
+ {id:'c',t:['팔자, 입꼬리','法令纹、嘴角'],c:[
+  {q:['가만히 있으면 화났냐고 해요','不笑时像在生气'],m:'lips',w:['chin','naso'],look:['윗입술과 아랫입술의 비율, 입꼬리를 아래로 당기는 근육을 봅니다.','看上下唇的比例，以及向下牵拉嘴角的肌肉。']},
+  {q:['팔자 그늘이 깊어 보여요','法令纹阴影深'],m:'naso',w:['cheek','sumul'],look:['웃을 때와 쉴 때를 번갈아 보고, 필러가 맞는 자리인지 봅니다.','对比微笑与放松时的样子，看是否适合用填充剂。']}]},
+ {id:'d',t:['피부결, 모공, 건조함','肤质、毛孔、干燥'],c:[
+  {q:['화장이 뜨고 푸석해요','卡粉、干燥粗糙'],m:'sumul',w:['boost','vline'],look:['결과 수분, 탄력과 톤 가운데 무엇이 먼저인지 봅니다.','先看肤质、水分、弹性、肤色中，哪一项最需要照顾。']},
+  {q:['모공과 여드름 흉터가 보여요','毛孔粗大、有痘坑'],m:'boost',w:['skintox','sumul'],look:['번들거림 때문인지, 패인 자국인지 가까이서 나누어 봅니다.','近看区分：是出油引起，还是凹陷的痕迹。']},
+  {q:['피부가 얇아지고 탄력이 줄었어요','皮肤变薄、弹性下降'],m:'sumulb',w:['vline','british'],look:['피부의 두께와, 턱선을 아래로 당기는 힘을 함께 봅니다.','同时看皮肤的厚度，以及下颌线向下的拉力。']}]},
+ {id:'e',t:['기미, 피부 톤','色斑、肤色'],c:[
+  {q:['톤이 고르지 않고 칙칙해요','肤色不均、暗沉'],m:'sumul',w:['boost','=couture'],look:['톤만 볼지, 결과 수분까지 함께 볼지 이야기합니다. 맞지 않으면 권하지 않습니다.','一起商量只照顾肤色，还是连同肤质与水分。不适合时，不会推荐。']}]},
+ {id:'f',t:['목, 어깨, 종아리 라인','颈肩、小腿线条'],c:[
+  {q:['가로 목주름이 보여요','颈部横纹明显'],m:'neck',w:['nline','=couture'],look:['깊게 접힌 선인지, 넓게 퍼진 잔주름과 건조함인지 나누어 봅니다.','区分是深折的横纹，还是大片的细纹与干燥。']},
+  {q:['어깨가 솟아 목이 짧아 보여요','肩部隆起，显脖子短'],m:'trap',w:['nline','nape'],look:['목에서 어깨로 떨어지는 선과, 뭉친 근육의 크기를 봅니다.','看颈肩的线条，以及紧张肌肉的大小。']},
+  {q:['종아리 알이 도드라져요','小腿肌肉突出'],m:'calf',w:['knee','trap'],look:['서 있을 때와 걸을 때, 근육의 크기와 쓰임을 봅니다.','看站立与行走时肌肉的大小和用力方式。']},
+  {q:['팔뚝, 뱃살, 허벅지가 신경 쓰여요','在意手臂、小腹、大腿'],m:'body',w:['calf','trap'],look:['지방의 두께와 분포를 손으로 확인하고, 몸 전체의 선을 함께 봅니다.','用手确认脂肪的厚度与分布，并看全身的线条。']}]},
+ {id:'g',day:1,t:['중요한 날을 앞두고 있어요','重要的日子快到了'],c:[
+  {q:['한 달 넘게 남았어요','还有一个多月'],m:'couture',w:['fore','lips'],look:['약속 날짜부터 거꾸로 세어, 순서를 정합니다.','从重要日期倒推，安排先后顺序。']},
+  {q:['2주에서 한 달쯤 남았어요','还有两周到一个月'],m:'sumul',w:['boost','vline'],look:['가라앉는 시간을 빼고, 그날 전에 할 수 있는 것만 고릅니다.','扣除恢复时间，只选那天之前来得及的项目。']},
+  {q:['2주 안이에요','不到两周'],m:'date',w:[],look:['너무 가까우면 그날은 상담만 하고, 시술은 약속 뒤로 미루자고 말씀드리기도 합니다.','如果太近，有时会建议当天只面诊，治疗放在日子之后。']}]}
+];
+const T={
+ h:['어디가<br>마음에 걸리세요?','您最在意<br>哪里？'],
+ sub:['시술 이름은 모르셔도 됩니다.','不清楚项目名称也没关系。'],
+ more:['고르기 어려우시면, 예약부터 하셔도 됩니다','不好选？直接问我们就好'],
+ back:['다시 맞춰 보기','重新选择'],
+ first:['먼저 맞춰 볼 시술','先聊聊这个项目'],
+ look:['대표원장이 먼저 보는 것','院长先看什么'],
+ witha:['함께 구성하실 수 있는 시술','可以搭配的项目'],
+ withb:['궁금하신 것이 있으면 짚어 주세요.','如有想一起了解的，点一下即可。'],
+ say:['이렇게만 보내 주세요','这样发给我们就好'],
+ copy:['문장 복사','复制这段话'], done:['복사했습니다','已复制'],
+ hint:['예약하실 때나 카카오톡에 그대로 붙여 넣으시면 됩니다.','关闭此页，回到微信对话，长按粘贴发送即可。'],
+ nv:['날짜 정하기','NAVER 预约'], nvs:'네이버 예약',
+ id:['위챗 아이디 복사','还没加微信？复制微信号 toxmeclinic'], idd:['위챗 아이디를 복사했습니다','已复制微信号，请在微信中搜索添加'],
+ /* 한국어 화면만. 원장 12-25 11:53 '카톡으로 보내면안되는데 네이버예약으로 바로 본인이해야하는데' → 보낼 문장, 카카오톡 단추 없음 */
+ come:'날짜만 정하고 오세요. 고민은 대표원장이 직접 듣고, 맞지 않으면 권하지 않습니다.',
+ care:['옷을 짓기 전, 가볍게 맞춰 보는 자리입니다. 실제로 맞는지는 대표원장이 직접 보고 정하며, 맞지 않으면 권하지 않습니다.','这里就像裁衣之前的试身，先轻松看看。是否适合由院长亲自面诊后决定，不适合时不会推荐。'],
+ fee:['비용 보기','查看价格'], after:['시술 뒤 안내','术后须知'], home:['톡스미의원 홈페이지','托斯美诊所官网'],
+ addr:['서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호<br>월~금 10:00~15:30 · 토 · 일 · 공휴일 휴진 · 예약제','首尔瑞草区江南大路53街12号 Solatium City 5楼508室<br>周一至周五 10:00–15:30 · 周末及韩国公休日休息 · 预约制'],
+ pre:['상담받고 싶은 시술','想咨询的项目'], when:['원하는 날짜와 시간','希望的日期和时间']
+};
+
+/* 화면 그리기. 고민을 누르면 주소 뒤에 #b1 처럼 붙어 휴대폰의 뒤로 가기로 목록에 돌아온다. 고른 내용은 어디에도 보내지 않는다 */
+(function(){
+var d=document,$=function(i){return d.getElementById(i)},Z=+(d.documentElement.lang!=='ko'),KO=0,NV='https://naver.me/GvWGALz5',B='../',WX='toxmeclinic';
+var tx=function(a){return a[Z]+(KO?'<i class="ko">'+a[0]+'</i>':'')},pn=function(k){return [P[k][0],P[k][1]]},pd=function(k){return [P[k][2],P[k][3]]},pl=function(k){return P[k][4]?[P[k][4],P[k][5]]:pn(k)},same=function(k){return pl(k)[Z]===pn(k)[Z]};
+var X=' target="_blank" rel="noopener"',cur=null,pick=[];
+$('l').innerHTML='<div class="hero"><p class="eb"><span lang="en">FITTING</span>'+tx([NAME.ko,NAME.zh])+'</p><h1>'+tx(T.h)+'</h1><p>'+tx(T.sub)+'</p></div><ul class="li">'+G.map(function(g){var one=g.c.length<2;
+ return '<li'+(g.day?' class="day"':'')+' id="g-'+g.id+'"><button type="button" class="gb'+(one?' one':'')+'" '+(one?'data-c="'+g.id+'1"':'data-g="'+g.id+'" aria-expanded="false"')+'><i aria-hidden="true">'+g.id.toUpperCase()+'</i><span>'+tx(g.t)+'</span></button>'+(one?'':'<div class="cs"><ul>'+g.c.map(function(c,i){return '<li><button type="button" data-c="'+g.id+(i+1)+'"><span>'+tx(c.q)+'</span></button></li>'}).join('')+'</ul></div>')+'</li>'}).join('')+'</ul>'+
+ (Z?'':'<a class="ask" href="'+NV+'"'+X+'>'+tx(T.more)+'</a>');
+$('f').innerHTML='<p class="fm" lang="en">TOXME CLINIC</p><p>'+T.addr[Z]+'</p><nav><a href="'+B+(Z?'fees.html#zh':'fees.html')+'">'+T.fee[Z]+'</a><a href="'+B+(Z?'zh.html':'')+'">'+T.home[Z]+'</a></nav>';
+function find(h){var g=G.filter(function(x){return x.id===h.charAt(0)})[0],c=g&&g.c[h.slice(1)-1];return c?{g:g,c:c,h:h}:null}
+/* 담은 시술: '=' 표시는 맨 위 시술을 대신한다 */
+function list(){var m=cur.c.m;pick.forEach(function(k){if(k.charAt(0)==='=')m=k.slice(1)});return [m].concat(pick.filter(function(k){return k.charAt(0)!=='='}))}
+function say(){var L=list(),q=cur.c.q,g=cur.g,n=function(z){return L.map(function(k){return P[k][z]}).join(z?'、':', ')};
+ return Z?'2. '+T.pre[1]+'：'+n(1)+'\n（'+(g.day?g.t[1]+'，':g.id.toUpperCase()+' ')+q[1]+'）\n[한국어] '+n(0)+' / '+(g.day?g.t[0]+', ':'')+q[0]
+ :'['+NAME.ko+'] '+(g.day?g.t[0]+'. ':'')+q[0]+'.\n'+T.pre[0]+': '+n(0)+'\n'+T.when[0]+': '}
+function draw(){var c=cur.c,b=$('r');
+ b.innerHTML='<button type="button" class="bk" data-back>'+T.back[Z]+'</button><p class="qh">'+tx(cur.g.day?[cur.g.t[0]+'. '+c.q[0],cur.g.t[1]+'，'+c.q[1]]:c.q)+'</p>'+
+ '<section class="lk in"><p class="k">'+tx(T.look)+'</p><h1 tabindex="-1">'+tx(c.look)+'</h1></section>'+
+ '<section class="mn"><p class="k">'+tx(T.first)+'</p><h2>'+tx(pl(c.m))+'</h2>'+(same(c.m)?'':'<p class="rn">'+tx(pn(c.m))+'</p>')+'<p class="ds">'+tx(pd(c.m))+'</p></section>'+
+ (c.w.length?'<section class="wi"><p class="k">'+tx(T.witha)+'</p>'+(Z?'<p>'+tx(T.withb)+'</p>':'')+'<ul>'+c.w.map(function(k){var x=k.replace('=',''),g=Z?['<button type="button" aria-pressed="false" data-w="'+k+'">','</button>']:['<div class="it">','</div>'];return '<li>'+g[0]+'<b>'+tx(pl(x))+'</b><small>'+tx(same(x)?pd(x):pn(x))+'</small>'+g[1]+'</li>'}).join('')+'</ul></section>':'')+
+ (!Z?'':'<section class="sy"><p class="k">'+tx(T.say)+'</p><blockquote id="q"></blockquote><button type="button" class="cp" data-say>'+T.copy[Z]+'</button></section><p>'+tx(T.hint)+'</p>')+
+ '<div class="nt"><p>'+(Z?tx(T.care):T.come)+'</p><div class="ln"><a href="'+B+(Z?'fees.html#zh':'fees.html')+'">'+T.fee[Z]+'</a><a href="'+B+'care/'+(Z?'zh.html':'')+'">'+T.after[Z]+'</a>'+'</div><p class="rk">'+tx(NOTE)+'</p></div>'+
+ '<div class="bar">'+(Z?'<button type="button" class="p" data-say>'+T.copy[1]+'</button>':'<a class="p" href="'+NV+'"'+X+'>'+T.nv[0]+'<small>'+T.nvs+'</small></a>')+'</div>';
+ if(Z)$('q').textContent=say()}
+function copy(t){var ok=false,i=d.createElement('textarea');i.value=t;i.setAttribute('readonly','');i.style.cssText='position:fixed;top:0;opacity:0';d.body.appendChild(i);i.select();i.setSelectionRange(0,t.length);try{ok=d.execCommand('copy')}catch(_){}i.remove();
+ if(!ok&&navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){});ok=true}return ok}
+function flash(b,t){var o=b.getAttribute('data-o')||b.innerHTML;b.setAttribute('data-o',o);b.textContent=t;clearTimeout(b._t);b._t=setTimeout(function(){b.innerHTML=o},2600)}
+function route(){var f=find(location.hash.slice(1));d.body.classList.toggle('res',!!f);$('l').hidden=!!f;$('r').hidden=!f;
+ if(f){if(!cur||cur.h!==f.h)pick=[];cur=f;draw();scrollTo(0,0);var h=$('r').querySelector('h1');try{h.focus({preventScroll:true})}catch(_){}
+ }else{var g=location.hash.slice(1);if(/^[a-g]$/.test(g))open(g,true);else if(cur){open(cur.g.id,true)}cur=null;$('r').innerHTML=''}}
+function open(id,on){G.forEach(function(g){var li=$('g-'+g.id),b=li.querySelector('[data-g]'),v=g.id===id&&on;if(b){li.classList.toggle('on',v);b.setAttribute('aria-expanded',v)}})}
+d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-g],[data-c],[data-back],[data-w],[data-say],[data-wx]');if(!t)return;
+ if(t.hasAttribute('data-g')){var on=t.getAttribute('aria-expanded')!=='true';open(t.getAttribute('data-g'),on);
+  if(on)setTimeout(function(){var r=t.parentNode.getBoundingClientRect();if(r.bottom>innerHeight-10)scrollBy({top:Math.min(r.top-20,r.bottom-innerHeight+24),behavior:'smooth'})},420)}
+ else if(t.hasAttribute('data-c'))location.hash=t.getAttribute('data-c');
+ else if(t.hasAttribute('data-back')){location.hash=cur&&cur.g.c.length>1?cur.g.id:'list'}
+ else if(t.hasAttribute('data-w')){var k=t.getAttribute('data-w'),p=pick.indexOf(k)<0;/* 스킨 쿠튀르에는 다른 구성이 이미 들어 있어 하나만 담는다 */if(p){pick=k==='=couture'?[]:pick.filter(function(x){return x!=='=couture'});pick.push(k)}else pick.splice(pick.indexOf(k),1);[].forEach.call($('r').querySelectorAll('[data-w]'),function(b){b.setAttribute('aria-pressed',pick.indexOf(b.getAttribute('data-w'))>=0)});$('q').textContent=say()}
+ else if(t.hasAttribute('data-wx')){if(copy(WX))flash(t,T.idd[Z]);else flash(t,WX)}
+ else if(copy(say()))flash(t,T.done[Z]+(Z&&t.classList.contains('p')?'，请回到微信粘贴':''));
+});
+addEventListener('hashchange',route);route();
+/* 움직임을 줄인 휴대폰, 데이터 아끼기에서는 그림만 */
+var c=navigator.connection;if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)&&!(c&&c.saveData))addEventListener('load',function(){var v=d.createElement('video');v.muted=v.loop=v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('disablepictureinpicture','');v.tabIndex=-1;v.poster='silk.jpg';v.src='silk.mp4';d.querySelector('.lt').appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){v.remove()});
+ d.addEventListener('visibilitychange',function(){if(!v.isConnected)return;if(d.hidden)v.pause();else{var q=v.play();if(q&&q.catch)q.catch(function(){})}})});
+})();
+</script>
+<script>/* 방문 집계: 쿠키 없이 기기마다 하루 한 번, 주에 한 번만 센다. 이름과 주소 같은 개인 정보는 보내지 않는다 */
+(function(){try{
+var h=location.hostname;if(h!=='toxme.co.kr'&&h!=='www.toxme.co.kr')return;
+if(window.__txgo)return;
+var B='https://abacus.jasoncameron.dev/hit/toxme-co-kr/',hs=location.hash;
+if(hs==='#txtest'){fetch(B+'test',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'}).then(function(r){return r.json()}).then(function(j){document.title='txtest ok '+j.value}).catch(function(){document.title='txtest fail'});return}
+var L=window.localStorage;
+if(hs==='#nocount')L.setItem('tx_nc','1');else if(hs==='#count')L.removeItem('tx_nc');
+if(L.getItem('tx_nc'))return;
+if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|scrap|yeti|daumoa|inspection/i.test(navigator.userAgent))return;
+var hit=function(k){try{fetch(B+k,{mode:'no-cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(function(){})}catch(_){}};
+var d=new Date(Date.now()+324e5),f=function(x){return x.toISOString().slice(0,10)},day=f(d),wk=f(new Date(d.getTime()-((d.getUTCDay()+6)%7)*864e5));
+var lg=document.documentElement.getAttribute('data-lang');if(['zh','en','tw','ja'].indexOf(lg)<0)lg='ko';
+if(L.getItem('tx_vd')!==day){L.setItem('tx_vd',day);hit('d-'+wk);hit('t-'+day);hit('total')}
+if(L.getItem('tx_vw')!==wk){L.setItem('tx_vw',wk);hit('u-'+wk);hit('u-'+wk+'-'+lg)}
+/* 2026-12-19: 언어 화면별 방문 기기 수(한 주에 그 언어 화면을 본 기기마다 한 번), 위챗 상담 누름(기기마다 하루 한 번, 언어별) */
+if(L.getItem('tx_vl_'+lg)!==wk){L.setItem('tx_vl_'+lg,wk);hit('v-'+wk+'-'+lg)}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-copy="toxmeclinic"],a[href^="weixin:"]');if(!a)return;if(L.getItem('tx_wd')!==day+'-'+lg){L.setItem('tx_wd',day+'-'+lg);hit('w-'+wk+'-'+lg)}},true);
+/* 어디서 왔는지: 주소의 ?from= 이름표(유튜브·인스타 등)나, 없으면 들어오기 전 사이트로 나눠 기기마다 하루 한 번 센다. 네이버 예약 버튼 누름도 출처별로 센다 */
+var S=['share','naver','yt','ig','th','fb','gmap','kakao','wechat','xhs','clip','blog','line','cafe','sms'],qm=location.search.match(/[?&]from=([a-z]+)/),q=qm?qm[1]:'',src=S.indexOf(q)>=0?q:'';
+if(!src){var rf='';try{rf=document.referrer?new URL(document.referrer).hostname:''}catch(_){rf=''}
+if(rf&&rf.indexOf('toxme.co.kr')<0){src=/youtube|youtu\.be/.test(rf)?'yt':/instagram/.test(rf)?'ig':/threads/.test(rf)?'th':/facebook|fb\.com/.test(rf)?'fb':/google/.test(rf)?'google':/naver/.test(rf)?'naver':/kakao|daum/.test(rf)?'kakao':/xiaohongshu|xhslink/.test(rf)?'xhs':/weixin|qq\.com/.test(rf)?'wechat':/bing/.test(rf)?'bing':'etc'}}
+if(src){L.setItem('tx_src',src);if(L.getItem('tx_sd_'+src)!==day){L.setItem('tx_sd_'+src,day);hit('s-'+wk+'-'+src)}var cm=location.search.match(/[?&]c=([a-z0-9]{1,12})/);if(q&&cm){var ck=src+'-'+cm[1];L.setItem('tx_src',ck);if(L.getItem('tx_cd_'+ck)!==day){L.setItem('tx_cd_'+ck,day);hit('c-'+wk+'-'+ck)}}}
+if(q&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(_){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="naver.me/GvWGALz5"],a[href*="booking.naver.com"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_bd')!==day+'-'+s){L.setItem('tx_bd',day+'-'+s);hit('b-'+wk+'-'+s)}},true);
+/* 2026-12-20: 카카오톡 상담 누름도 출처별로 센다(기기마다 하루 한 번). 예약 대신 카톡 상담으로 오는 사람을 놓치지 않으려고 */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pf.kakao.com/_USqrl"]');if(!a)return;var s=L.getItem('tx_src')||'direct';if(L.getItem('tx_kd')!==day+'-'+s){L.setItem('tx_kd',day+'-'+s);hit('k-'+wk+'-'+s)}},true);
+}catch(_){}})();
+</script>
+</body>
+</html>
