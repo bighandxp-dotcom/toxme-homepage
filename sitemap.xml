@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://toxme.co.kr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/tw.html"/>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/zh.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/tw.html"/>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/en.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/tw.html"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/skin-set.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-set.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-set-zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/skin-set-tw.html"/>
@@ -84,7 +84,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/skin-set-zh.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-set.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-set-zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/skin-set-tw.html"/>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/skin-set-en.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-set.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-set-zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/skin-set-tw.html"/>
@@ -356,7 +356,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/tw.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/tw.html"/>
@@ -367,7 +367,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/ja.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/tw.html"/>
@@ -420,7 +420,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/skin-set-tw.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-set.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-set-zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/skin-set-tw.html"/>
@@ -431,7 +431,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/skin-set-ja.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-set.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-set-zh.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://toxme.co.kr/journal/skin-set-tw.html"/>
@@ -568,7 +568,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/re2o.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/re2o.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/re2o-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/re2o-en.html"/>
@@ -576,7 +576,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/re2o-zh.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/re2o.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/re2o-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/re2o-en.html"/>
@@ -584,7 +584,7 @@
   </url>
   <url>
     <loc>https://toxme.co.kr/journal/re2o-en.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/re2o.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/re2o-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/re2o-en.html"/>
