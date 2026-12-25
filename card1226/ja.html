@@ -1115,7 +1115,7 @@ html{scroll-padding-top:38px}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:14px}
 }
 @media(max-width:720px) and (min-height:480px){
-html{--cv:100vh;--dr:126px;--cs:280px;--fc:356px;--lc:260px;--bd:233px;--st:249px;scroll-padding-top:0}
+html{--cv:100vh;--dr:126px;--cs:306px;--fc:356px;--lc:260px;--bd:285px;--st:282px;scroll-padding-top:0}
 @supports(height:100lvh){html{--cv:100lvh}}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:50px}
 html.sn{scroll-snap-type:y mandatory}
@@ -1129,7 +1129,7 @@ html.sn{scroll-snap-type:y mandatory}
 .scn.fm.byh.cdk{margin-bottom:0!important}
 /* 스킨 쿠튀르: 사진과 제목이 한 화면, 금액은 그 아래 */
 .cs.cdk figure{aspect-ratio:auto;height:calc(var(--cv) - var(--cs))}
-.cs.cdk .cou-tx .wt{margin-bottom:26px}
+.cs.cdk .cou-tx .wt{margin-bottom:40px}
 .cs.cdk figure video,.cs.cdk figure img{object-position:12% 50%!important}
 /* 병원 이름 */
 .hero.cdk{padding-top:0;margin-top:0}
@@ -1156,7 +1156,8 @@ html.sn{scroll-snap-type:y mandatory}
 .visit.cdk{padding-top:72px}
 .line2 .stp.ct:not(.op) .fs,.line2 .stp.bt:not(.op) .fs{height:calc(var(--cv)/2)!important}
 .fin.cdk{min-height:var(--cv)}
-}</style>
+}
+@media(min-width:405px) and (max-width:720px) and (min-height:480px){html{--lc:233px}}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
