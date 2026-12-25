@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0b0a09"><title>TOXME</title><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0b0a09;color:#f3ecdd;font:16px/1.6 "Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
+main{width:100%;max-width:400px;padding:40px 28px;text-align:center}
+.lg{width:132px;display:block;margin:0 auto 64px}
+label{display:block;font-size:15px;letter-spacing:.06em;color:#a89c86}
+input{display:block;width:100%;margin:16px 0 26px;padding:12px 0;background:none;border:0;border-bottom:1px solid #d9bf86;border-radius:0;color:#f3ecdd;font-size:22px;letter-spacing:.12em;text-align:center;outline:0}
+button,.go{display:block;width:100%;padding:15px 20px;background:none;border:1px solid #8a7547;border-radius:0;color:#e9cf95;font:inherit;text-decoration:none;cursor:pointer}
+#e{min-height:52px;margin:20px 0 0;font-size:15px;color:#e6b48a}
+textarea{display:block;width:100%;height:96px;margin:0 0 14px;padding:12px;background:#15110c;border:1px solid #3a3226;border-radius:0;color:#a89c86;font:12px/1.4 monospace;word-break:break-all}#z{min-height:30px;margin:20px 0;font-size:15px;color:#f0dfb4}
+.go{margin:0 0 14px;padding:24px 20px;font:500 20px/1.4 "Noto Serif KR","Apple SD Gothic Neo",serif;letter-spacing:.04em}
+.go small{display:block;margin-top:6px;font:400 13px/1.5 "Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:0;color:#a89c86}
+.go.off{border-color:#3a3226;color:#8d8270;cursor:default}
+#x{width:auto;margin:40px auto 0;padding:10px 16px;border:0;font-size:13px;color:#8d8270}
+</style></head><body><main><img class="lg" src="/v/logo.png" alt="TOXME">
+<form id="f" hidden><input type="text" name="username" autocomplete="username" value="toxme" hidden><label for="p">비밀번호</label><input id="p" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required><button>열기</button><p id="e" role="alert"></p></form>
+<form id="s" hidden><label for="a">쓰실 비밀번호 (8자 이상)</label><input id="a" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" minlength="8" required><label for="c">한 번 더</label><input id="c" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" required><button>정하기</button><p id="z" role="alert"></p><textarea id="t" readonly hidden></textarea><button type="button" id="y" hidden>글 복사하기</button></form><div id="m" hidden><a class="go" href="view/">진료실 화면<small>시술 설명과 변화 모식도</small></a><span id="b" class="go off">외국인 예약 관리<small>예약 서버가 열리면 이어집니다</small></span><button id="x">이 기기에서 잠그기</button></div>
+</main><script>
+(async()=>{const $=i=>document.getElementById(i),u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),say=t=>$('e').textContent=t;
+const db=()=>new Promise((y,n)=>{const r=indexedDB.open('room',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>y(r.result);r.onerror=()=>n(r.error)});
+const kv=async(m,...a)=>{const d=await db();return new Promise((y,n)=>{const t=d.transaction('k','readwrite'),q=t.objectStore('k')[m](...a);t.oncomplete=()=>{d.close();y(q.result)};t.onerror=()=>{d.close();n(t.error)}})};
+const list=async k=>{const b=new Uint8Array(await(await fetch('d/m',{cache:'no-cache'})).arrayBuffer());return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},k,b.slice(12))))};
+const form=()=>{$('m').hidden=true;$('f').hidden=false};
+const menu=async k=>{const l=await list(k);await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;$('f').hidden=true;$('m').hidden=false;if(l.book){const a=document.createElement('a');a.className='go';a.id='b';a.href=l.book;a.rel='noreferrer';a.innerHTML='외국인 예약 관리<small>직원 화면이 열립니다</small>';$('b').replaceWith(a)}};
+$('x').onclick=async()=>{await kv('delete','k');$('p').value='';say('');form()};
+$('f').onsubmit=async v=>{v.preventDefault();const b=$('f').querySelector('button');b.disabled=true;say('여는 중입니다.');try{const g=await fetch('k.json',{cache:'no-store'});if(g.status==404){say('아직 비밀번호를 정하기 전입니다.');b.disabled=false;return}const w=await g.json(),
+ q=await crypto.subtle.importKey('raw',new TextEncoder().encode($('p').value.trim()),'PBKDF2',false,['deriveKey']),
+ z=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:u(w.s),iterations:w.n},q,{name:'AES-GCM',length:256},false,['decrypt']);let r;
+ try{r=await crypto.subtle.decrypt({name:'AES-GCM',iv:u(w.i)},z,u(w.c))}catch{say('비밀번호가 맞지 않습니다.');b.disabled=false;return}
+ const k=await crypto.subtle.importKey('raw',r,'AES-GCM',false,['decrypt']);await kv('put',k,'k');say('');await menu(k)}catch(e){say('인터넷 연결을 확인하고 다시 눌러 주세요.')}b.disabled=false};
+if(!('serviceWorker'in navigator)||!globalThis.crypto?.subtle||!globalThis.indexedDB){form();$('f').querySelector('button').disabled=true;say('이 창에서는 열 수 없습니다. 크롬이나 사파리에서 열어 주세요.');return}
+if(location.hash=='#set'){$('s').hidden=false;$('s').onsubmit=async v=>{v.preventDefault();const o=t=>$('z').textContent=t,p=$('a').value.trim();if(p.length<8)return o('8자 이상으로 정해 주세요.');if(p!=$('c').value.trim())return o('두 칸이 서로 다릅니다. 다시 넣어 주세요.');o('만드는 중입니다.');
+ const s=crypto.getRandomValues(new Uint8Array(16)),q=await crypto.subtle.importKey('raw',new TextEncoder().encode(p),'PBKDF2',false,['deriveBits']),d=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:s,iterations:1e6},q,256),R=await crypto.subtle.importKey('spki',u('MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAj1hC3TTlOLWnZ/6e5urdHsbafEO3B6CAYWxheeLa3/W7qxaes+3iaaEGuYRTNo7SCqQi6mMMR8KHSt2Jv572jBQnVIyIG3lEyAWZPe7K7q2uBwzkubGKMArKkIPGHaxL5E6m5Kzs13STjJ/h3jjOdf0KJZ3of5lQhb13TzqfykqnpaSLR4Ubuv5kosJzsnDrZqf8z2QDfvZhZtDtPkg0QCNVz8KB56yb53T9TtaaoeEXUofOAdWhJUBgaCRQIKpLtt8xJjEE5O11xv18r/J8f9yyI+bQ0PSG1J5wIeCR5o9ZpXXbh0ye//wjpTcjvYHEojgJJgw7Rrp9uhrXQh+x+wIDAQAB'),{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']),B=x=>btoa(String.fromCharCode(...new Uint8Array(x)));
+ $('t').value='TOXME-ROOM.'+B(s)+'.'+B(await crypto.subtle.encrypt({name:'RSA-OAEP'},R,d));$('a').value=$('c').value='';$('t').hidden=$('y').hidden=false;o('다 됐습니다. 아래 글을 복사해 Claude 대화에 붙여 넣어 주세요. 비밀번호는 이 글에서 읽을 수 없습니다.')};
+ $('y').onclick=async()=>{try{await navigator.clipboard.writeText($('t').value)}catch{$('t').select();document.execCommand('copy')}$('y').textContent='복사했습니다'};return}
+let k;try{k=await kv('get','k')}catch{}if(!k)return form();try{await menu(k)}catch(e){if(e?.name=='OperationError')await kv('delete','k');form();if(e?.name!='OperationError')say('인터넷 연결을 확인해 주세요.')}})();
+</script></body></html>

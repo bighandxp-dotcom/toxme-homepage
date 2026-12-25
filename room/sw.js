@@ -1,0 +1,10 @@
+const T={html:'text/html;charset=utf-8',js:'text/javascript;charset=utf-8',css:'text/css;charset=utf-8',jpg:'image/jpeg',png:'image/png',mp4:'video/mp4'};let L,LT=0;
+self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
+const key=()=>new Promise((y,n)=>{const r=indexedDB.open('room',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onerror=()=>n(r.error);r.onsuccess=()=>{const d=r.result,q=d.transaction('k').objectStore('k').get('k');q.onsuccess=()=>{d.close();y(q.result)};q.onerror=()=>{d.close();n(q.error)}}});
+const open=async(k,f,c)=>{const r=await fetch('d/'+f,{cache:c});if(!r.ok)throw Error(r.status);const b=new Uint8Array(await r.arrayBuffer());return crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12)},k,b.subarray(12))};
+const get=async(q,p)=>{const home=new URL('./',self.registration.scope).href,k=await key();if(!k)return q.mode=='navigate'?Response.redirect(home):new Response('',{status:403});
+ p=decodeURIComponent(p)||'index.html';try{if(!L||p=='index.html'){L=JSON.parse(new TextDecoder().decode(await open(k,'m','no-cache')))}
+ const f=L.f[p];if(!f)return new Response('',{status:404});const b=await open(k,f,'force-cache'),h={'Content-Type':T[p.split('.').pop()]||'application/octet-stream','Cache-Control':'no-store','Accept-Ranges':'bytes'},g=/^bytes=(\d*)-(\d*)$/.exec(q.headers.get('range')||'');
+ if(g&&(g[1]||g[2])){const n=b.byteLength,s=g[1]?+g[1]:Math.max(0,n-g[2]),t=g[1]&&g[2]?Math.min(+g[2],n-1):n-1;if(s>t)return new Response('',{status:416,headers:{'Content-Range':'bytes */'+n}});return new Response(b.slice(s,t+1),{status:206,headers:{...h,'Content-Range':`bytes ${s}-${t}/${n}`,'Content-Length':t-s+1}})}
+ return new Response(b,{headers:h})}catch(e){return q.mode=='navigate'?Response.redirect(home):new Response('',{status:503})}};
+self.addEventListener('fetch',e=>{const v=new URL('view/',self.registration.scope).pathname,u=new URL(e.request.url);if(u.origin==location.origin&&u.pathname.startsWith(v))e.respondWith(get(e.request,u.pathname.slice(v.length)))});

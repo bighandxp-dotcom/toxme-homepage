@@ -10,4 +10,5 @@ if(!t.closest||t.closest('a,button,input,textarea')||words(t)||t.closest('img'))
 var l=document.elementsFromPoint(e.clientX,e.clientY);for(var i=0;i<l.length;i++)if(media(l[i])){e.preventDefault();return}},true);
 document.addEventListener('dragstart',function(e){if(media(e.target))e.preventDefault()},true);
 [].forEach.call(document.querySelectorAll('video'),function(v){v.setAttribute('controlslist','nodownload noplaybackrate')});
+var c=document.querySelector('.crr'),n=0;if(c){c.style.touchAction='manipulation';c.style.userSelect=c.style.webkitUserSelect='none';c.addEventListener('click',function(){var d=Date.now();if(d-n<600)location.href='/room/';n=d})}
 })();
