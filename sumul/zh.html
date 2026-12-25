@@ -141,6 +141,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <script>/* 영상은 화면에 들어올 때만 소리 없이 돈다. 동작 줄이기와 데이터 절약에서는 그림만. 위챗 단추는 아이디를 복사하고 QR을 보여 준다 */(function(){var d=document,c=navigator.connection,no=matchMedia('(prefers-reduced-motion:reduce)').matches||(c&&c.saveData);if(!no&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(x){x.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()})},{threshold:.25});d.querySelectorAll('video').forEach(function(v){v.addEventListener('playing',function(){v.classList.add('on')});o.observe(v)})}else d.querySelectorAll('video.lv').forEach(function(v){v.controls=true});})();</script>
 <script>/* 스물연기 이벤트는 매달 연장, 그달 말일로 표시(첫 화면과 같은 규칙) */(function(){var k=new Date(Date.now()+9*3600e3),y=k.getUTCFullYear(),m=k.getUTCMonth()+1,l=document.documentElement.getAttribute('data-lang');if(y<2027){y=2027;m=1}var d=new Date(Date.UTC(y,m,0)).getUTCDate(),M=['January','February','March','April','May','June','July','August','September','October','November','December'];document.querySelectorAll('[data-sumul-end]').forEach(function(e){e.textContent=l==='zh'?y+'年'+m+'月'+d+'日':l==='en'?M[m-1]+' '+d+', '+y:y+'년 '+m+'월 '+d+'일'})})();</script>
 <script src="../guard.js?v=261224p" defer></script>
-<script src="../go.js?v=261224r2" defer></script>
+<script src="../go.js?v=261225i" defer></script>
 </body>
 </html>
