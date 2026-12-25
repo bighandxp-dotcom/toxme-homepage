@@ -34,7 +34,7 @@
 - 스물연기는 어떤 시술인가요? 스킨톡스 · 물광주사 · 연어주사 · 기미 톤 케어 네 가지를 하루에 함께 받는 구성으로, 3단계 마취와 33G 가는 바늘로 하고 시술과 용량은 대표원장이 상담 후 정합니다. (What is Seumul Yeongi? Four skin treatments in one visit, with three-step anesthesia and a 33G needle; the head doctor decides treatment and dosage.)
 - 톡스미의원은 어디에 있나요? 강남역 5번 출구에서 걸어서 2분, 솔라티움시티 5층 508호입니다. (Where is TOXME CLINIC? 2 minutes from Gangnam Station Exit 5, #508 on the 5th floor of Solatium City.)
 - 누가 시술하나요? 상담부터 시술까지 대표원장이 한 분씩 1:1로 직접 합니다. (Who treats patients? The head doctor, one patient at a time, from consultation to treatment.)
-- 약과 제품은 어떻게 확인하나요? 환자 앞에서 정품을 개봉하고, 시술이 끝나면 다 쓴 용기도 보여 드립니다. (Products are opened in front of the patient, and the empty container is shown afterwards.)
+- 약과 제품은 어떻게 확인하나요? 필러, 스킨부스터, 바디 보톡스는 환자 앞에서 새 제품을 열고 주름 보톡스는 원하시면 보여 드립니다. 시술이 끝나면 다 쓴 용기도 보여 드립니다. (Fillers, skin boosters and body toxin are opened in front of the patient, wrinkle toxin on request, and the empty vial or syringe is shown afterward.)
 - 통증이 걱정되면 어떻게 하나요? 크림 마취, 주사 마취, 필요한 부위에는 신경 차단 마취까지 세 단계로 마취하고 33G 바늘을 씁니다. 느낌은 사람과 부위에 따라 다릅니다.
 - 외국인도 상담할 수 있나요? 홈페이지는 중국어·일본어·영어로 볼 수 있고, 위챗(toxmeclinic)으로 중국어 상담을 받습니다.
 - 가격은 어디서 보나요? 홈페이지의 비급여 진료비용 표(https://toxme.co.kr/fees.html)와 네이버 예약에서 볼 수 있습니다.
@@ -53,6 +53,18 @@
 - [넓은 면일수록 모양부터, 이마 필러](https://toxme.co.kr/journal/forehead-filler.html)
 - [입술 볼륨에서 입꼬리까지, 볼륨입꼬리](https://toxme.co.kr/journal/volume-lips.html)
 - [약속이 있다면, 날짜에서 거꾸로 세어 봅니다](https://toxme.co.kr/journal/planning-around-a-date.html)
+
+## English and Chinese articles
+- [Your First Visit, Step by Step](https://toxme.co.kr/journal/first-visit-en.html)
+- [Seumul Yeongi: A Day in Four Syllables](https://toxme.co.kr/journal/seumul-yeongi-en.html)
+- [If You Worry About Pain: Three-Step Anesthesia and a 33G Needle](https://toxme.co.kr/journal/three-step-anesthesia-en.html)
+- [Opened in Front of You, and the Empty Vial Shown Afterward](https://toxme.co.kr/journal/opened-in-front-of-you-en.html)
+- [Rejuran: What We Check Before Recommending It](https://toxme.co.kr/journal/rejuran-en.html)
+- [Shape Before Volume: Forehead Filler](https://toxme.co.kr/journal/forehead-filler-en.html)
+- [初次到访，一步一步](https://toxme.co.kr/journal/first-visit-zh.html)
+- [演绎二十：藏在四个字里的一天](https://toxme.co.kr/journal/seumul-yeongi-zh.html)
+- [担心疼痛时：三重麻醉与33G细针](https://toxme.co.kr/journal/three-step-anesthesia-zh.html)
+- [丽珠兰：推荐之前，先确认的几件事](https://toxme.co.kr/journal/rejuran-zh.html)
 
 ## 페이지 / Pages
 - [한국어 홈페이지](https://toxme.co.kr/)
