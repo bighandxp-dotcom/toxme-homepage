@@ -1131,8 +1131,10 @@ html.sn{scroll-snap-type:y mandatory}
 /* 원장님: 첫 화면은 사진과 슬로건, 다음 화면은 편지 한 장. 표시 .sa 가 첫 화면의 멈춤 자리(보이는 화면 높이) */
 .sa{display:block;position:absolute;left:0;top:0;width:1px;height:var(--sv);pointer-events:none}
 .ld.cdk{scroll-snap-align:none;position:relative;padding-bottom:calc(var(--cv) - var(--sv))}
-.ld.cdk .pt img{aspect-ratio:auto;height:calc(var(--sv) - var(--dr))}
-.ld .state{margin-bottom:24px}
+.ld.cdk{--ph:min(calc(var(--sv) - var(--dr)),117vw);--sl:calc(var(--sv) - var(--dr) - var(--ph))}
+.ld.cdk .pt{margin-top:calc(var(--sl)*.35)}.ld.cdk .pt img{aspect-ratio:auto;height:var(--ph)}
+.ld .state{margin-bottom:calc(24px + var(--sl)*.65)}
+html[data-lang=ja] .ld .ltr .ld1{font-size:clamp(20px,6.9vw,31px)}
 .lt.cdk{min-height:var(--sv);padding-top:max(58px,calc((var(--sv) - var(--lh))/2 + 14px));padding-bottom:20px}
 .lt .ltr{margin-top:0!important;gap:14px;line-height:1.8}
 .ld.cdk:not(:has(details[open]))~.k1{scroll-snap-align:none}
@@ -1175,8 +1177,8 @@ html.sn{scroll-snap-type:y mandatory}
 .one.cdk .fb .pz{margin-top:2px}.one.cdk .fb .more>summary{margin-top:8px;min-height:46px;padding:8px 0}
 .one.bt>.fs picture,.one.bt>.fs video{inset:-5% 0 auto!important}
 .one.ct{--xb:var(--xc)}
-.one.cdk .fs::after{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 12%,rgba(0,0,0,0) 40%,rgba(0,0,0,.62) 56%,rgba(0,0,0,.86) 74%,#000)!important}
-.one.ct .fs::after{background:linear-gradient(180deg,rgba(0,0,0,0) 44%,rgba(0,0,0,.6) 60%,#000 82%)!important}
+.one.cdk .fs::after{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 12%,rgba(0,0,0,0) calc(100% - var(--xb) - 190px),rgba(0,0,0,.5) calc(100% - var(--xb) - 108px),rgba(0,0,0,.72) calc(100% - var(--xb) - 40px),rgba(0,0,0,.86) calc(100% - var(--xb)*.6),#000)!important}
+.one.ct .fs::after{background:linear-gradient(180deg,rgba(0,0,0,0) calc(100% - var(--xb) - 190px),rgba(0,0,0,.56) calc(100% - var(--xb) - 112px),rgba(0,0,0,.84) calc(100% - var(--xb) - 40px),#000 calc(100% - var(--xb)))!important}
 .one.cdk:not(:has(details[open]))+.ke{scroll-snap-align:none}
 /* 5층의 오후: 제목과 영상이 꼭 한 화면. 맺음말은 다음 칸이라 바로 아래에 멈추는 선이 또 생기지 않음 */
 .real{padding:0}
@@ -2047,7 +2049,7 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="ask.js?v=261225b" defer></script>
-<script src="card1226/snap.js?v=b4" defer></script>
+<script src="card1226/snap.js?v=b5" defer></script>
 <script src="guard.js?v=261226r" defer></script>
 </body>
 </html>
