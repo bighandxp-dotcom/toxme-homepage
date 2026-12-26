@@ -16,4 +16,6 @@ document.addEventListener('click',function(e){if(e.target.closest&&e.target.clos
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.sb');if(c&&q.matches)scrollTo({top:c.closest('.stp').getBoundingClientRect().top+scrollY-P(),behavior:'smooth'})});
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.sc0');if(!c||!q.matches)return;var s=c.closest('.stp'),k=c.closest('.cdk'),b=k.getBoundingClientRect();
 if(s===k.lastElementChild&&b.height>innerHeight-40)scrollBy({top:b.bottom-innerHeight,behavior:'instant'});else scrollBy({top:b.top-P(),behavior:'instant'})});
+/* 진료 안내를 접으면 그림 칸 맨 위로 부드럽게 */
+document.addEventListener('click',function(e){var s=e.target.closest&&e.target.closest('#info>summary');if(!s||!q.matches||!s.parentNode.open)return;requestAnimationFrame(function(){requestAnimationFrame(function(){scrollTo({top:s.closest('.cdk').getBoundingClientRect().top+scrollY-P(),behavior:'smooth'})})})});
 R.classList.add('sn')})();
