@@ -1143,7 +1143,7 @@ html[data-lang=ja] .ld .ltr .ld1{font-size:clamp(20px,6.9vw,31px)}
 .scn.st.cdk .fs.stv picture{height:100%!important;aspect-ratio:auto!important}
 /* 이마 쿠튀르, 볼륨입꼬리, 스킨톡스, 레이저는 없습니다, 승무원주사(.fit): 보이는 화면(--sv)에 꼭 맞춰 늘 맨 윗선에만 멈춤.
    그림 높이 = 화면 - 글 높이(--tx, snap.js 가 재서 넣음). 칸 밑의 검은 여백은 주소창이 숨을 때 자리. 펼치면 끝선(.ke)도 켜짐 */
-.fit.cdk{min-height:var(--sv);margin:0 0 calc(var(--cv) - var(--sv))!important}
+.fit.cdk,.scn.st.fit.cdk{min-height:var(--sv);margin:0 0 calc(var(--cv) - var(--sv))!important}
 .fit.cdk:not(:has(details[open]))+.ke{scroll-snap-align:none}
 #signature:not(:has(.lc details[open]))~.k3{scroll-snap-align:none}
 .fit .fb{gap:0}.sg1.fit .fc .fb,.fit.cdk>.fb{padding-block:4px 16px!important}
@@ -2017,7 +2017,7 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="ask.js?v=261225b" defer></script>
-<script src="card1226/snap.js?v=a" defer></script>
+<script src="card1226/snap.js?v=b" defer></script>
 <script src="guard.js?v=261226r" defer></script>
 </body>
 </html>
