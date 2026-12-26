@@ -1082,7 +1082,7 @@ html[lang^=zh] .sumul .per,html[lang^=ja] .sumul .per{word-break:normal}
 .qnav a,.qnav button,.qnav a:last-child{position:static;margin:0;padding:13px 10px;background:none;box-shadow:none;color:var(--silver);line-height:1.6}.qnav>:last-child,.qnav a:last-child{color:var(--champ)}}</style>
 <style id="snap-css">/* 휴대폰: 칸마다 화면 맨 위 선에 맞춰 멈춤. .cdk 한 칸, .ke 칸의 끝. 한 화면보다 긴 칸 안에서는 자유롭게 움직임. 움직임은 snap.js.
    --dr --cs --fc --lc --bd --st 는 그림 아래 글이 차지하는 높이(언어마다 다름). 글을 늘리거나 줄이면 여기도 고침 */
-@media(min-width:721px),(max-height:479px){.ke{display:none}.sg1{display:contents}.sg1>.wrap{grid-column:1/-1}}
+@media(min-width:721px),(max-height:479px){.ke,.sa{display:none}.sg1{display:contents}.sg1>.wrap{grid-column:1/-1}}
 /* 위쪽 줄: 51에서 38로 얇게. 네모난 띠 대신 위만 어둡고 아래로 사라지는 배경, 그림은 화면 맨 위부터 */
 @media(max-width:720px){
 html{scroll-padding-top:38px}
@@ -1093,7 +1093,7 @@ html{scroll-padding-top:38px}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:14px}
 }
 @media(max-width:720px) and (min-height:480px){
-html{--cv:100vh;--sv:100vh;--dr:186px;--cs:238px;--fc:356px;--lc:260px;--bd:260px;--st:289px;scroll-padding-top:0}
+html{--cv:100vh;--sv:100vh;--dr:150px;--cs:238px;--fc:356px;--lc:260px;--bd:260px;--st:289px;scroll-padding-top:0}
 @supports(height:100lvh){html{--cv:100lvh;--sv:100svh}}
 #anesthesia,#record,#first,#info,[id^="m-"]{scroll-margin-top:50px}
 html.sn{scroll-snap-type:y mandatory}
@@ -1101,7 +1101,17 @@ html.sn{scroll-snap-type:y mandatory}
 .ke{display:block;height:2px;margin-top:-2px;pointer-events:none;scroll-snap-align:end}
 .ft{scroll-snap-align:end}
 /* 원장님: 사진과 슬로건이 첫 화면에 */
-.ld.cdk .pt img{aspect-ratio:auto;height:calc(var(--cv) - var(--dr))}
+/* 원장님: 첫 화면은 사진과 슬로건, 다음 화면은 편지 한 장. 표시 .sa 가 첫 화면의 멈춤 자리(보이는 화면 높이) */
+.sa{display:block;position:absolute;left:0;top:0;width:1px;height:var(--sv);pointer-events:none}
+.ld.cdk{scroll-snap-align:none;position:relative;padding-bottom:calc(var(--cv) - var(--sv))}
+.ld.cdk{--ph:min(calc(var(--sv) - var(--dr)),117vw);--sl:calc(var(--sv) - var(--dr) - var(--ph))}
+.ld.cdk .pt{margin-top:calc(var(--sl)*.35)}.ld.cdk .pt img{aspect-ratio:auto;height:var(--ph)}
+.ld .state{margin-bottom:calc(24px + var(--sl)*.65)}
+html[data-lang=ja] .ld .ltr .ld1{font-size:clamp(20px,6.9vw,31px)}
+.lt.cdk{min-height:var(--sv);padding-top:max(58px,calc((var(--sv) - var(--lh))/2 + 14px));padding-bottom:20px}
+.lt .ltr{margin-top:0!important;gap:14px;line-height:1.8}
+.ld.cdk:not(:has(details[open]))~.k1{scroll-snap-align:none}
+.duo:not(:has(#bodyline details[open]))~.k2{scroll-snap-align:none}
 /* 스물연기: 영상이 한 화면 */
 .sumul.cdk .fs.mob,.byh.cdk .fs.mob{aspect-ratio:auto;height:var(--cv)}
 .scn.fm.byh.cdk{margin-bottom:0!important}
@@ -1132,8 +1142,17 @@ html.sn{scroll-snap-type:y mandatory}
 .scn.st.cdk .fs.stv{aspect-ratio:auto!important;height:max(300px,calc(var(--cv) - var(--st) - 42px))!important}
 .scn.st.cdk .fs.stv picture{height:100%!important;aspect-ratio:auto!important}
 .visit.cdk{padding-top:72px}
-.line2 .stp.ct:not(.op) .fs,.line2 .stp.bt:not(.op) .fs{height:calc(var(--sv)/2)!important}
-.line2.cdk:not(:has(.op))+.ke{scroll-snap-align:none}
+/* 윤곽주사, 종아리 · 승모근: 한 화면에 한 컷. 영상이 보이는 화면(--sv)을 채우고 글은 그 위 아래쪽. 칸 밑의 검은 여백은 주소창이 숨을 때 자리 */
+.one.cdk{position:relative;min-height:var(--sv);margin:0 0 calc(var(--cv) - var(--sv))!important}
+.one.cdk>.fs.mob{aspect-ratio:auto;height:var(--sv)}
+.one.cdk .ftw{bottom:calc(var(--xb) + 8px)!important}
+.one.cdk .fb{position:relative;z-index:2;margin-top:calc(-1*var(--xb))!important;padding-block:0 16px!important;gap:0}
+.one.cdk .fb .pz{margin-top:2px}.one.cdk .fb .more>summary{margin-top:8px;min-height:46px;padding:8px 0}
+.one.bt>.fs picture,.one.bt>.fs video{inset:-5% 0 auto!important}
+.one.ct{--xb:var(--xc)}
+.one.cdk .fs::after{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 12%,rgba(0,0,0,0) calc(100% - var(--xb) - 190px),rgba(0,0,0,.5) calc(100% - var(--xb) - 108px),rgba(0,0,0,.72) calc(100% - var(--xb) - 40px),rgba(0,0,0,.86) calc(100% - var(--xb)*.6),#000)!important}
+.one.ct .fs::after{background:linear-gradient(180deg,rgba(0,0,0,0) calc(100% - var(--xb) - 190px),rgba(0,0,0,.56) calc(100% - var(--xb) - 112px),rgba(0,0,0,.84) calc(100% - var(--xb) - 40px),#000 calc(100% - var(--xb)))!important}
+.one.cdk:not(:has(details[open]))+.ke{scroll-snap-align:none}
 /* 5층의 오후: 제목과 영상이 꼭 한 화면. 맺음말은 다음 칸이라 바로 아래에 멈추는 선이 또 생기지 않음 */
 .real{padding:0}
 .real+.ke{scroll-snap-align:none}
@@ -1146,7 +1165,7 @@ html.sn{scroll-snap-type:y mandatory}
 }
 .ld .ltr .ld1{font-family:var(--ks);font-weight:500;color:var(--champ);font-size:clamp(25px,2.1vw,34px);line-height:1.4}
 @media(max-width:720px){.ld .ltr{margin-top:22px}.ld .ltr .ld1{font-size:clamp(24px,7.2vw,31px);margin-bottom:2px}}
-@media(min-width:405px) and (max-width:720px) and (min-height:480px){html{--lc:233px;--bd:233px;--st:273px;--dr:206px}}
+@media(min-width:405px) and (max-width:720px) and (min-height:480px){html{--lc:233px;--bd:233px;--st:273px;--dr:170px}}
 /* 맨 끝: 작은 금빛 해시계와 두 줄, 바로 아래 예약 */
 .fin.dl{padding-top:clamp(56px,7vw,112px)}
 .dl .dial{width:min(84vw,460px,calc(var(--cv,100vh)*.44));height:auto;aspect-ratio:1/.72;min-height:0;max-height:none;margin:0 auto;-webkit-mask-image:radial-gradient(56% 60% at 50% 44%,#000 62%,transparent 100%);mask-image:radial-gradient(56% 60% at 50% 44%,#000 62%,transparent 100%)}
@@ -1161,7 +1180,7 @@ html.sn{scroll-snap-type:y mandatory}
 /* 개봉 영상 바로 아래 맺음말: 휴대폰에서는 영상과 글이 한 화면. 그림 세 장과 진료 안내는 다음 칸 */
 .wrap.prm{padding-bottom:clamp(56px,6vw,96px);padding-top:0}
 @media(max-width:720px) and (min-height:480px){
-html{--un:343px;--tl:124px}
+html{--un:343px;--lh:400px;--xc:195px;--xb:195px;--tl:124px}
 .un1.cdk{min-height:var(--cv);padding-top:clamp(38px,calc((var(--cv) - 69.3vw - var(--un))*.5),160px)}
 .un1 .rl figcaption{padding-bottom:36px}
 .wrap.prm{padding-bottom:26px}
@@ -1237,13 +1256,14 @@ function g(){if(k)return;k=1;requestAnimationFrame(f)}addEventListener('scroll',
 <style id="ltr-css">/* 2026-12-25 대표원장 칸: 처음의 편지 모양으로. 사진, 슬로건, 편지 세 문단, 서명과 이름, 맨 아래 학력 */
 .ld .ltr{display:grid;gap:18px;max-width:31em;margin-top:clamp(28px,3vw,44px);color:var(--silver);font-size:clamp(16.5px,1.3vw,18.5px);line-height:2;word-break:keep-all;text-wrap:pretty}
 html[data-lang=zh] .ld .ltr,html[data-lang=tw] .ld .ltr,html[data-lang=ja] .ld .ltr{word-break:normal}
-.ld .lsn{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;margin-top:clamp(26px,2.8vw,40px)}
-.ld .lsn .sg{flex:0 0 100%;margin:0 0 10px}
-.ld .lsn .sg img{width:clamp(118px,10vw,150px)}
+/* 편지 끝맺음: 오른쪽에 이름, 그 옆에 서명 */
+.ld .lsn{display:grid;grid-template-columns:auto auto;justify-content:end;align-content:center;gap:3px 16px;max-width:31em;margin-top:clamp(20px,2.4vw,34px);text-align:right}
+.ld .lsn .sg{grid-column:2;grid-row:1/3;margin:0}.ld .lsn .role{align-self:end;margin:0}.ld .lsn h2.nm{align-self:start}
+.ld .lsn .sg img{display:block;width:clamp(104px,9vw,136px)}
 html[data-lang] .ld .lsn .role{letter-spacing:.08em;font-size:14.5px;color:var(--mute)}
 .ld .lsn h2.nm{margin:0;font-size:18px!important;letter-spacing:.14em;line-height:1.4;color:var(--champ)}
 html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
-.ld .more.pf>summary{justify-content:flex-start;gap:14px;min-height:44px;margin-top:clamp(34px,3.4vw,52px);padding:8px 0;border:0;font-size:14px;color:var(--mute)}
+.ld .more.pf{max-width:31em}.ld .more.pf>summary{margin-top:clamp(20px,2.4vw,34px)}
 .fin .tri li+li a,.fin .tri li+li button{font-size:clamp(18px,1.5vw,22px);color:var(--silver)}
 @media(min-width:721px){.fin .tri{align-items:baseline}}
 .scn.fm.byh .fs picture,.scn.fm.byh .fs video{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%);mask-image:linear-gradient(180deg,transparent 0,#000 16%)}
@@ -1255,10 +1275,10 @@ html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
 .real .epi{margin:0 0 clamp(14px,1.4vw,22px);font-size:12px;letter-spacing:.32em;text-indent:.32em;color:var(--gold)}
 @media(max-width:720px){.stp.ct:not(.op) .fs{height:330px!important}.scn.ct .fs.mob img,.scn.ct .fs.mob video{object-position:50% 0!important}.stp.ct:not(.op) .sb{padding-bottom:24px}.stp.ct .sb b{font-size:28px}.stp.ct .sb em{font-size:15.5px}.stp.ct .sb small{margin-top:7px}.stp.ct .sb small s{font-size:18px}}
 </style>
-<section class="band doc ld cdk" id="doctor"><div class="wrap"><div class="ldg">
+<section class="band doc ld cdk" id="doctor"><i class="sa cdk" aria-hidden="true"></i><div class="wrap"><div class="ldg">
   <figure class="pt"><img src="doctor.jpg?v=261224r2" srcset="doctor-800.jpg?v=261224r2 800w, doctor.jpg?v=261224r2 1200w" sizes="(max-width:720px) 92vw, 740px" width="1200" height="1800" loading="lazy" decoding="async" alt="Head doctor of TOXME CLINIC"></figure>
   <div class="ldt"><p class="eng" lang="en">ONE DOCTOR, ONE PATIENT</p><p class="state" data-i="h_state">One pair of hands,<br>for one face</p>
-    <div class="ltr">
+    <div class="lt cdk"><div class="ltr">
       <p class="ld1" data-i="dr_p0">No sales consultants.</p>
       <p data-i="dr_p1">I listen to how you wish to look, and I perform the treatment myself, from beginning to end.</p>
       <p data-i="dr_p2">It is how TOXME has worked since opening in 2014.</p>
@@ -1286,12 +1306,12 @@ html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
       <p class="ens" data-only="en">Member of nine Korean medical societies in aesthetic surgery, fillers, laser and skin, obesity and body contouring, and anti-aging medicine.</p>
     </div>
   </div>
-  </div></details>
+  </div></details></div>
   </div>
 </div></div></section>
 <style></style>
 <style></style>
-<i class="ke" aria-hidden="true"></i><section class="band sumul lx cdk" id="sumul" data-nosnippet><div class="scn fm su r"><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-su-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-su-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-su-m-a.jpg?v=261223t"><img src="media/f-su-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-su-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-su.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">Seumul Yeongi</h2><p class="msg">Before the stage,<br>we read the texture.</p></div></div></div></div>
+<i class="ke k1" aria-hidden="true"></i><section class="band sumul lx cdk" id="sumul" data-nosnippet><div class="scn fm su r"><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-su-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-su-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-su-m-a.jpg?v=261223t"><img src="media/f-su-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-su-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-su.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">Seumul Yeongi</h2><p class="msg">Before the stage,<br>we read the texture.</p></div></div></div></div>
 <ul class="lq"><li><img src="media/four-1.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">스</b><span><i>texture</i>Skin toxin</span></li><li><img src="media/four-2.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">물</b><span><i>hydration</i>Water-glow</span></li><li><img src="media/four-3.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">연</b><span><i>firmness</i>Salmon PDRN</span></li><li><img src="media/four-4.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">기</b><span><i>tone</i>Melasma tone care</span></li></ul>
 <div class="wrap sue"><p class="sut">Skin care that remembers the texture of twenty</p><p class="sud">Texture, hydration, firmness, tone.<br class="mbr"> Our signature: four treatments in one session.</p></div>
 <div class="wrap lxp">
@@ -1414,11 +1434,11 @@ html[lang^=zh] .tru h2,html[lang^=zh] .tru .trq span,html[lang^=zh] .tru .trm,ht
 <i class="ke" aria-hidden="true"></i><section class="scn fm byh l cdk" id="byhand"><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/hand-m-z.jpg?v=261224k"><source media="(prefers-reduced-motion:reduce)" srcset="media/hand-z.jpg?v=261224k"><source media="(max-width:720px)" srcset="media/hand-m-a.jpg?v=261224k"><img src="media/hand-a.jpg?v=261224k" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="hand-m.mp4?v=261224k" media="(max-width:720px)" type="video/mp4"><source src="hand.mp4?v=261224k" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><p class="eng" lang="en">BY HAND, SINCE 2014</p><h2 class="msg">No lasers.<br>Since 2014,<br class="mbr"> made only by hand.</h2><p class="wt">A syringe and a cannula. Only these two.</p></div></div></div></section>
 <i class="ke" aria-hidden="true"></i><section class="scn fm bd r cdk" id="body" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-bd-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-bd-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-bd-m-a.jpg?v=261223t"><img src="media/f-bd-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-bd-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-bd.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3" data-i="b_h">Seungmuwon Jusa</h2><p class="msg">The body<br>has a stage, too.</p></div></div></div><div class="wrap fb"><div><p class="wt">A body injection for arms, thighs, back and belly</p><p class="pz"><b>₩110,000</b><small>One area · VAT not included</small></p></div><details class="more pf"><summary><span>Details</span><i class="fx"></i></summary><div class="mb"><p class="lead">'Seungmuwon Jusa' (승무원주사) is TOXME's own brand and a registered trademark in Korea.<span class='rn'>Reg. No. 41-0361014</span></p><p class="lead">Per area · knees and ankles ₩130,000, with 100 units of toxin</p><p class="lead" data-i="b_lead">A body injection for the lines of the arms, thighs, bra-line, belly and upper back. Knee and ankle treatments include 100 units of toxin.</p><p class="bdoc" data-i="b_doc">The head doctor personally checks the thickness and distribution of the fat under the skin, looks at the line of the whole body, and decides where and how much to inject for each area. From the consultation to the last injection, the head doctor does it personally.</p><ul class="areas"><li data-i="ar1">Arms<small>front and back</small></li><li data-i="ar2">Thighs<small>inner · outer · beside the knee</small></li><li data-i="ar3">Bra-line<small>the whole back · along the bra-line</small></li><li data-i="ar4">Belly<small>front · sides · back of the waist, 360° with the love handles</small></li><li data-i="ar5">Upper back</li><li data-i="ar6">Knees · ankles<small>with 100 units of toxin</small></li></ul><p class="also" data-i="b_also">Calf and trapezius toxin are also available for body lines.</p></div></details></div></section>
 
-<i class="ke" aria-hidden="true"></i><div class="duo cdk line2"><section class="scn fm ct l" id="contour" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-ct-m-z.jpg?v=261226c"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-ct-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-ct-m-a.jpg?v=261226c"><img src="media/f-ct-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-ct-m.mp4?v=261226c" media="(max-width:720px)" type="video/mp4"><source src="f-ct.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">Contour injection</h2><p class="msg">First, we choose<br>the line to keep.</p></div></div></div><div class="wrap fb"><div><p class="wt">A facial injection for cheeks, cheekbones and the under-jaw line</p><p class="pz"><b>₩90,000</b><small>Full face + under-jaw line · VAT not included</small></p></div><details class="more pf"><summary><span>Details</span><i class="fx"></i></summary><div class="mb"><p class="lead">We decide which line to keep before anything else.</p><p class="lead">Full face and under-jaw line together · VAT not included</p><p class="lead">A face line only shows when the front, the side and the under-jaw are read together. The head doctor feels each area by hand, then decides where and how much.</p><ul class="ext"><li><span>Contour-tox package<small>Contour injection + jaw (masseter) toxin</small></span><b>₩120,000</b></li><li><span>Contour upgrade set<small>Contour-tox package + jawline lifting toxin</small></span><b>₩190,000</b></li><li><span>Rolling injection (with PDRN)<small>Full face + under-jaw line</small></span><b>₩110,000</b></li></ul></div></details></div></section>
-<section class="scn fm bt r" id="bodyline" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-bt-m-z.jpg?v=261224"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-bt-z.jpg?v=261224"><source media="(max-width:720px)" srcset="media/f-bt-m-a.jpg?v=261224"><img src="media/f-bt-a.jpg?v=261224" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-bt-m.mp4?v=261224" media="(max-width:720px)" type="video/mp4"><source src="f-bt.mp4?v=261224" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">Calf · trapezius toxin</h2><p class="msg">Every step<br>has an expression.</p></div></div></div><div class="wrap fb"><div><p class="wt">Toxin for the calf and shoulder line</p><p class="pz"><b>₩90,000</b><small>200u · VAT not included</small></p></div><details class="more pf"><summary><span>Details</span><i class="fx"></i></summary><div class="mb"><p class="lead">From shoulder to calf, read as one long line.</p><p class="lead">200u · 300u ₩120,000 · VAT not included</p><p class="lead">The head doctor looks at your line standing and walking, checks the size and use of the muscle, then decides the dose.</p><ul class="ext"><li><span>Another product, 200u<small>Chosen after consultation</small></span><b>₩190,000</b></li><li><span>Another product, 300u<small>Chosen after consultation</small></span><b>₩270,000</b></li></ul><p class="also">Avoid strenuous exercise, high heels and heavy bags for 1 to 2 weeks. For calves, no massage devices for 2 weeks and no compression stockings for at least 3 days.</p></div></details></div></section></div>
-<i class="ke" aria-hidden="true"></i><div class="cdk un1"><figure class="rl un"><video class="pvid" muted loop playsinline preload="none" poster="media/unseal2-p.jpg?v=261225w" width="1600" height="900" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="Gloved hands opening a new product box"><source src="unseal2-m.mp4?v=261225w" media="(max-width:720px)" type="video/mp4"><source src="unseal2.mp4?v=261225w" type="video/mp4"></video><figcaption><span class="eng">UNSEALED</span><span data-i="pr_c2">A new product, unsealed in front of you</span></figcaption></figure>
+<i class="ke" aria-hidden="true"></i><div class="duo line2"><section class="scn fm ct l one cdk" id="contour" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-ct-m-z.jpg?v=261226d"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-ct-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-ct-m-a.jpg?v=261226d"><img src="media/f-ct-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-ct-m.mp4?v=261226d" media="(max-width:720px)" type="video/mp4"><source src="f-ct.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">Contour injection</h2><p class="msg">First, we choose<br>the line to keep.</p></div></div></div><div class="wrap fb"><div><p class="wt">A facial injection for cheeks, cheekbones and the under-jaw line</p><p class="pz"><b>₩90,000</b><small>Full face + under-jaw line · VAT not included</small></p></div><details class="more pf"><summary><span>Details</span><i class="fx"></i></summary><div class="mb"><p class="lead">We decide which line to keep before anything else.</p><p class="lead">Full face and under-jaw line together · VAT not included</p><p class="lead">A face line only shows when the front, the side and the under-jaw are read together. The head doctor feels each area by hand, then decides where and how much.</p><ul class="ext"><li><span>Contour-tox package<small>Contour injection + jaw (masseter) toxin</small></span><b>₩120,000</b></li><li><span>Contour upgrade set<small>Contour-tox package + jawline lifting toxin</small></span><b>₩190,000</b></li><li><span>Rolling injection (with PDRN)<small>Full face + under-jaw line</small></span><b>₩110,000</b></li></ul></div></details></div></section>
+<i class="ke" aria-hidden="true"></i><section class="scn fm bt r one cdk" id="bodyline" data-nosnippet><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-bt-m-z.jpg?v=261224"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-bt-z.jpg?v=261224"><source media="(max-width:720px)" srcset="media/f-bt-m-a.jpg?v=261224"><img src="media/f-bt-a.jpg?v=261224" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-bt-m.mp4?v=261224" media="(max-width:720px)" type="video/mp4"><source src="f-bt.mp4?v=261224" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">Calf · trapezius toxin</h2><p class="msg">Every step<br>has an expression.</p></div></div></div><div class="wrap fb"><div><p class="wt">Toxin for the calf and shoulder line</p><p class="pz"><b>₩90,000</b><small>200u · VAT not included</small></p></div><details class="more pf"><summary><span>Details</span><i class="fx"></i></summary><div class="mb"><p class="lead">From shoulder to calf, read as one long line.</p><p class="lead">200u · 300u ₩120,000 · VAT not included</p><p class="lead">The head doctor looks at your line standing and walking, checks the size and use of the muscle, then decides the dose.</p><ul class="ext"><li><span>Another product, 200u<small>Chosen after consultation</small></span><b>₩190,000</b></li><li><span>Another product, 300u<small>Chosen after consultation</small></span><b>₩270,000</b></li></ul><p class="also">Avoid strenuous exercise, high heels and heavy bags for 1 to 2 weeks. For calves, no massage devices for 2 weeks and no compression stockings for at least 3 days.</p></div></details></div></section></div>
+<i class="ke k2" aria-hidden="true"></i><div class="cdk un1"><figure class="rl un"><video class="pvid" muted loop playsinline preload="none" poster="media/unseal2-p.jpg?v=261225w" width="1600" height="900" tabindex="-1" disablepictureinpicture disableremoteplayback aria-label="Gloved hands opening a new product box"><source src="unseal2-m.mp4?v=261225w" media="(max-width:720px)" type="video/mp4"><source src="unseal2.mp4?v=261225w" type="video/mp4"></video><figcaption><span class="eng">UNSEALED</span><span data-i="pr_c2">A new product, unsealed in front of you</span></figcaption></figure>
 <div class="wrap prm"><p class="eb">One doctor, responsible from start to finish.</p><details class="more pf" id="five"><summary><span>Five promises we keep</span><i class="fx"></i></summary><div class="mb"><ul class="pl"><li><h3 data-i="pr1t">The doctor who consults is the doctor who treats</h3><p data-i="pr1">The head doctor examines you, explains everything and performs the treatment personally.</p></li><li><h3 data-i="pr6t">We recommend only what you need</h3><p data-i="pr6">We tell you what is worth doing and what is not. The choice is yours, and we never hurry a decision.</p></li><li><h3 data-i="pr2t">New products, unsealed in front of you</h3><p data-i="pr2">Fillers, skin boosters and body toxin are opened fresh in front of you. If you would like to see your wrinkle toxin opened too, just ask.</p></li><li><h3 data-i="pr3t">The published fee is the fee</h3><p data-i="pr3">Fees are published on our fee page, and all three steps of anesthesia are included in them.</p></li><li><h3 data-i="pr4t">Priced per session</h3><p data-i="pr4">We don't sell prepaid multi-session courses. Our sets are single-visit combinations.</p></li></ul></div></details></div></div><i class="ke" aria-hidden="true"></i><div class="cdk un2">
-<script>/* 휴대폰: 시술 여섯 칸을 낮은 영상 띠로. 메뉴나 주소(#body 등)로 오면 그 칸을 열어 둠 */(function(){var S=[].slice.call(document.querySelectorAll('#signature>article.scn,#contour,#bodyline')),m=matchMedia('(max-width:720px)');
+<script>/* 휴대폰: 시술 여섯 칸을 낮은 영상 띠로. 메뉴나 주소(#body 등)로 오면 그 칸을 열어 둠 */(function(){var S=[].slice.call(document.querySelectorAll('#signature>article.scn')),m=matchMedia('(max-width:720px)');
 S.forEach(function(s){var n=s.querySelector('.nm3')||s.querySelector('.pz>span:not(.u)'),g=s.querySelector('.msg'),p=s.querySelector('.pz b'),u=s.querySelector('.pz .u'),b=document.createElement('button'),c=document.createElement('button');if(!n||!g)return;var k=n.cloneNode(true),e=k.querySelector('.eng');if(e)e.remove();
 b.type=c.type='button';b.className='sb';c.className='sc0';b.setAttribute('aria-expanded','false');b.innerHTML='<b></b><em></em><small><s></s></small><u><i></i></u>';b.children[0].textContent=k.textContent.trim();b.children[1].textContent=(g.innerHTML.replace(/<br[^>]*>/g,' ')).replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();var w=s.querySelector('.pz small'),r=b.children[2];if(p){r.firstChild.textContent=u?p.textContent+(document.documentElement.lang==='en'?' ':'')+u.textContent.trim():p.textContent;if(w)r.appendChild(document.createTextNode(w.textContent.trim()))}b.setAttribute('aria-label',b.children[0].textContent+', Open');c.textContent='Close';
 function top(){var h=document.querySelector('.hd'),q=document.querySelector('.qnav');return s.getBoundingClientRect().top+pageYOffset-(q&&getComputedStyle(q).position==='sticky'?q.offsetHeight:h?h.offsetHeight:0)}
@@ -1984,7 +2004,7 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="ask.js?v=261225b" defer></script>
-<script src="snap.js?v=261226u" defer></script>
+<script src="snap.js?v=261226w" defer></script>
 <script src="guard.js?v=261226r" defer></script>
 </body>
 </html>
