@@ -16,6 +16,9 @@ document.addEventListener('click',function(e){if(e.target.closest&&e.target.clos
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.sb');if(c&&q.matches)scrollTo({top:c.closest('.stp').getBoundingClientRect().top+scrollY-P(),behavior:'smooth'})});
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.sc0');if(!c||!q.matches)return;var s=c.closest('.stp'),k=c.closest('.cdk'),b=k.getBoundingClientRect();
 if(s===k.lastElementChild&&b.height>innerHeight-40)scrollBy({top:b.bottom-innerHeight,behavior:'instant'});else scrollBy({top:b.top-P(),behavior:'instant'})});
+/* 한 컷 칸의 글 높이(--xb)와 편지 글 높이(--lh)를 실제로 재서 맞춤. 펼쳐져 있으면 건너뜀 */
+function M(){if(!q.matches)return;document.querySelectorAll('.one').forEach(function(s){var b=s.querySelector('.fb');if(!s.querySelector('details[open]'))s.style.setProperty('--xb',b.offsetHeight+'px')});var t=document.querySelector('.lt'),a=t&&t.firstElementChild,z=t&&t.lastElementChild;if(t&&!z.open)t.style.setProperty('--lh',Math.round(z.getBoundingClientRect().bottom-a.getBoundingClientRect().top)+'px')}
+M();addEventListener('load',M);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(M);var vw=innerWidth;addEventListener('resize',function(){if(innerWidth!==vw){vw=innerWidth;M()}});
 /* 진료 안내를 접으면 그림 칸 맨 위로 부드럽게 */
 document.addEventListener('click',function(e){var s=e.target.closest&&e.target.closest('#info>summary');if(!s||!q.matches||!s.parentNode.open)return;requestAnimationFrame(function(){requestAnimationFrame(function(){scrollTo({top:s.closest('.cdk').getBoundingClientRect().top+scrollY-P(),behavior:'smooth'})})})});
 R.classList.add('sn')})();
