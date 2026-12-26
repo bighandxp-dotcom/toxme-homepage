@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>재기</title><style>body{margin:0;background:#fff;color:#000;font:12px/1.45 monospace}iframe{border:0;position:absolute;top:0;opacity:.02;pointer-events:none}pre{white-space:pre-wrap;position:relative;z-index:2;margin:0}</style></head><body><pre id="o">재는 중</pre><script>
+/* s=폭x보이는높이x큰높이x작은높이 (주소창 있을 때 340x594x647x594, 없을 때 340x647x647x594). 칸 높이, 어디서 놓아도 멈추는 자리, 펼치기 */
+var P=new URLSearchParams(location.search),B=P.get('b')||'',L=(P.get('l')||'index').split(','),S=(P.get('s')||'340x594x647x594').split(','),ids=(P.get('i')||'.un2,.line2').split(','),o=document.getElementById('o'),O=[],J=[];
+L.forEach(function(l){S.forEach(function(s){J.push([l,s])})});var n=J.length;
+function W(ms){return new Promise(function(r){setTimeout(r,ms)})}
+setTimeout(function(){J.forEach(function(j,i){var q=j[1].split('x'),f=document.createElement('iframe');f.style.width=q[0]+'px';f.style.height=q[1]+'px';f.style.left=(i*160)+'px';f.setAttribute('aria-hidden','true');f.src=B+j[0]+'.html?'+Math.random()+'#nocount';f.onload=function(){run(f,j[0],q,i)};document.body.appendChild(f)})},+(P.get('t')||2500));
+async function run(f,l,q,i){var w=f.contentWindow,d=w.document,h=+q[1],z=d.createElement('style'),A=['■ '+l+' '+q.join('x')];z.textContent='html::-webkit-scrollbar{display:none}';d.head.appendChild(z);
+d.documentElement.style.setProperty('--cv',q[2]+'px');d.documentElement.style.setProperty('--sv',q[3]+'px');d.querySelectorAll('img').forEach(function(i){i.loading='eager'});await W(4500);
+var F=function(){return new Promise(function(r){w.requestAnimationFrame(function(){w.requestAnimationFrame(r)})})},R=function(e){return e.getBoundingClientRect()},H=function(s){var e=d.querySelector(s);return e?Math.round(R(e).height*10)/10:'-'};
+A.push('높이 un2 '+H('.un2')+' 그림 '+H('.un2 .tls')+' 단추 '+H('#info>summary')+' 글 '+H('.rq')+' line2 '+H('.line2')+' un1 '+H('.un1')+' / 넘침 '+(d.documentElement.scrollWidth-w.innerWidth));
+for(var j=0;j<ids.length;j++){var e=d.querySelector(ids[j]),b=R(e),t=b.top+w.scrollY,s1={};for(var y=t-h*.48;y<t+b.height-h*.5;y+=9){w.scrollTo({top:y,behavior:'instant'});await F();var r=Math.round(w.scrollY-t);s1[r]=(s1[r]||0)+1}A.push(ids[j]+' 멈춘 자리 '+JSON.stringify(s1))}
+var u=d.querySelector('.un2'),x=d.querySelector('#info>summary'),t=R(u).top+w.scrollY;w.scrollTo({top:t,behavior:'instant'});await F();var a=R(u.querySelector('.tls')),y0=R(x).top;x.click();await W(900);var c=R(u.querySelector('.tls'));A.push('펼침: 그림 '+Math.round(a.top)+'→'+Math.round(c.top)+' 높이 '+Math.round(a.height)+'→'+Math.round(c.height)+' 단추 '+Math.round(R(x).top-y0)+' 켜짐 '+d.documentElement.classList.contains('sn'));
+var bt=R(u).bottom+w.scrollY,s2={};for(var y=bt-h*1.4;y<bt+h*.4;y+=23){w.scrollTo({top:y,behavior:'instant'});await F();var r=Math.round(w.scrollY+h-bt);s2[r]=(s2[r]||0)+1}A.push('펼친 채 끝 둘레(끝에서 거리) '+Object.keys(s2).map(Number).sort(function(a,b){return a-b}).join(' '));
+w.scrollTo({top:R(x).top+w.scrollY-h*.5,behavior:'instant'});await F();x.click();await W(1200);A.push('접은 뒤 un2 위 '+Math.round(R(u).top)+' 켜짐 '+d.documentElement.classList.contains('sn'));
+O[i]=A.join('\n');n--;o.textContent=(n?'재는 중 '+n:'다됨')+'\n\n'+O.filter(Boolean).join('\n\n')}
+</script></body></html>
