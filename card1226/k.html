@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>확인용</title><style>body{margin:0;background:#333}iframe{border:0;background:#000;position:absolute;left:0;top:0}pre{position:absolute;left:380px;top:0;margin:0;color:#ddd;font:12px/1.5 monospace;white-space:pre-wrap}</style></head><body><pre id="o">확인용</pre><script>
+/* 휴대폰 폭 한 칸을 실제로 굴려 보며 멈춘 자리를 적음. 부드럽게 움직이는 스크롤(손가락 넘기기에 가까운 방식) */
+var P=new URLSearchParams(location.search),h=+(P.get('h')||693),o=document.getElementById('o'),f=document.createElement('iframe');f.width=360;f.height=h;f.setAttribute('aria-hidden','true');
+function W(ms){return new Promise(function(r){setTimeout(r,ms)})}
+setTimeout(function(){f.src=(new URLSearchParams(location.search).get('f')||'index')+'.html?'+Math.random();document.body.appendChild(f);f.onload=async function(){var w=f.contentWindow,d=w.document,L=[];var z=d.createElement('style');z.textContent='html::-webkit-scrollbar{display:none}';d.head.appendChild(z);await W(3500);
+function where(){var best='',m=1e9;[].forEach.call(d.querySelectorAll('.cdk'),function(k){var b=k.getBoundingClientRect();if(Math.abs(b.top)<3)best=k.id+' 윗선';else if(!best&&Math.abs(b.bottom-h)<3)best=k.id+' 끝선';else if(!best&&b.top<0&&b.bottom>h)best=k.id+' 안'});return best||'걸침!'}
+async function go(n,dy,name){L.push('■ '+name);var r=[];for(var i=0;i<n;i++){var a=w.scrollY;w.scrollBy({top:dy,behavior:'smooth'});var last=-1,c=0;while(c<4){await W(90);var y=w.scrollY;if(y===last)c++;else c=0;last=y}r.push(where()+(Math.abs(w.scrollY-a)<2?'(그대로)':''));if(dy>0&&w.scrollY+h>=d.documentElement.scrollHeight-2)break;if(dy<0&&w.scrollY<2)break}L.push(r.join(' → '));o.textContent=L.join('\n')}
+await go(30,560,'한 화면쯤씩 아래로');await go(30,-560,'한 화면쯤씩 위로');await go(12,1900,'빠르게 아래로');await go(12,-1900,'빠르게 위로');await go(26,340,'반 화면씩 아래로');L.push('다됨');o.textContent=L.join('\n')}},+(P.get('t')||3000));
+</script></body></html>
