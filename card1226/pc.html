@@ -1,8 +1,0 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>넓은 화면</title><style>body{margin:0;font:13px/1.5 monospace}iframe{border:0;position:absolute;top:0;left:0;opacity:.01;pointer-events:none}pre{margin:0;position:relative;z-index:2}</style></head><body><pre id="o">재는 중</pre><script>
-/* 지금 올라간 화면과 미리 보기를 넓은 화면에서 견줌 */
-var o=document.getElementById('o'),O=[];function W(ms){return new Promise(function(r){setTimeout(r,ms)})}
-setTimeout(async function(){var J=[];[1440,820].forEach(function(w){['index','zh','tw','ja','en'].forEach(function(l){J.push([w,l])})});
-await Promise.all([0,1].map(async function(m){for(var j=m;j<J.length;j+=2){var R=[];for(var k=0;k<2;k++){var f=document.createElement('iframe');f.width=J[j][0];f.height=900;f.setAttribute('aria-hidden','true');f.src=(k?'':'../')+J[j][1]+'.html?'+Math.random()+'#nocount';document.body.appendChild(f);await new Promise(function(r){f.onload=r});await W(1500);var d=f.contentDocument;d.querySelectorAll('img').forEach(function(i){i.loading='eager'});await W(1500);
-R.push(['#real','#real .fs','#real .end','#real h2','#contact','#visit','.ft'].map(function(s){var b=d.querySelector(s).getBoundingClientRect();return [b.left,b.top+f.contentWindow.scrollY,b.width,b.height].map(Math.round).join(',')}));f.remove()}
-O[j]=J[j].join(' ')+' '+(JSON.stringify(R[0])===JSON.stringify(R[1])?'같음':'다름 '+R[0].join(' ')+' / '+R[1].join(' '));o.textContent=O.filter(Boolean).join('\n')}}));o.textContent='다됨\n'+O.join('\n')},3000)
-</script></body></html>
