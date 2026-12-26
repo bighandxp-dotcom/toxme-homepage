@@ -1157,6 +1157,9 @@ html[data-lang=ja] .ld .ltr .ld1{font-size:clamp(20px,6.9vw,31px)}
 .byh.fit>.fs.mob{height:var(--sv)}
 .scn.st.fit .sc>.wrap{padding-block:0 16px!important;margin-top:max(180px,calc(var(--sv) - var(--tx,var(--st))))}
 .scn.st.fit .fs.stv{height:max(194px,calc(var(--sv) - var(--tx,var(--st)) + 14px))!important}
+/* 중국어 · 일본어 설명이 낱말 가운데서 끊기지 않게 */
+.fit .nb{display:inline-block}
+@media(max-width:359px){html[data-lang=ja] .st.fit .pz span[data-i]{flex-basis:100%}}
 .visit.cdk{padding-top:72px}
 /* 윤곽주사, 종아리 · 승모근: 한 화면에 한 컷. 영상이 보이는 화면(--sv)을 채우고 글은 그 위 아래쪽. 칸 밑의 검은 여백은 주소창이 숨을 때 자리 */
 .one.cdk{position:relative;min-height:var(--sv);margin:0 0 calc(var(--cv) - var(--sv))!important}
@@ -2021,7 +2024,7 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="pair.js?v=261225b" defer></script>
-<script src="card1226/snap.js?v=b" defer></script>
+<script src="card1226/snap.js?v=c" defer></script>
 <script src="guard.js?v=261226r" defer></script>
 </body>
 </html>
