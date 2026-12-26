@@ -2,7 +2,7 @@
 /* 다섯 언어 한꺼번에: 화면보다 긴 칸, 지정한 칸 둘레에서 멈추는 자리 */
 var P=new URLSearchParams(location.search),L=(P.get('l')||'index,zh,tw,ja,en').split(','),q=(P.get('s')||'412x793').split('x'),ids=(P.get('i')||'.rl1,.real .end,#contact').split(','),o=document.getElementById('o'),O=[],n=L.length,h=+q[1];
 function W(ms){return new Promise(function(r){setTimeout(r,ms)})}
-L.forEach(function(l,i){var f=document.createElement('iframe');f.style.width=q[0]+'px';f.style.height=h+'px';f.style.left=(i*300)+'px';f.setAttribute('aria-hidden','true');f.src=l+'.html?'+Math.random()+'#nocount';f.onload=function(){run(f,l,i)};document.body.appendChild(f)});
+setTimeout(function(){L.forEach(function(l,i){var f=document.createElement('iframe');f.style.width=q[0]+'px';f.style.height=h+'px';f.style.left=(i*300)+'px';f.setAttribute('aria-hidden','true');f.src=l+'.html?'+Math.random()+'#nocount';f.onload=function(){run(f,l,i)};document.body.appendChild(f)})},3500);
 async function run(f,l,i){var w=f.contentWindow,d=w.document,z=d.createElement('style'),A=['■ '+l+' '+q.join('x')];z.textContent='html::-webkit-scrollbar{display:none}';d.head.appendChild(z);d.querySelectorAll('img').forEach(function(i){i.loading='eager'});await W(5000);
 var F=function(){return new Promise(function(r){w.requestAnimationFrame(function(){w.requestAnimationFrame(r)})})};
 A.push('화면보다 긴 칸: '+[].filter.call(d.querySelectorAll('.cdk'),function(k){return k.getBoundingClientRect().height>h+3}).map(function(k){return (k.id||k.className.slice(0,22)||k.firstElementChild.className)+' +'+Math.round(k.getBoundingClientRect().height-h)}).join(', '));
