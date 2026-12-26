@@ -1170,7 +1170,7 @@ html.sn{scroll-snap-type:y mandatory}
 .one.cdk{position:relative;min-height:var(--sv);margin:0 0 calc(var(--cv) - var(--sv))!important}
 .one.cdk>.fs.mob{aspect-ratio:auto;height:var(--sv)}
 .one.cdk .ftw{bottom:calc(var(--xb) + 8px)!important}
-.one.cdk .fb{position:relative;z-index:2;margin-top:calc(-1*var(--xb))!important;padding-block:0 12px!important;gap:0}
+.one.cdk .fb{position:relative;z-index:2;margin-top:calc(-1*var(--xb))!important;padding-block:0 16px!important;gap:0}
 .one.cdk .fb .pz{margin-top:2px}.one.cdk .fb .more>summary{margin-top:8px;min-height:46px;padding:8px 0}
 .one.bt>.fs picture,.one.bt>.fs video{inset:-5% 0 auto!important}
 .one.ct{--xb:var(--xc)}
@@ -2046,7 +2046,7 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="ask.js?v=261225b" defer></script>
-<script src="card1226/snap.js?v=b2" defer></script>
+<script src="card1226/snap.js?v=b3" defer></script>
 <script src="guard.js?v=261226r" defer></script>
 </body>
 </html>
