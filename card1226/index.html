@@ -1163,7 +1163,7 @@ html.sn{scroll-snap-type:y mandatory}
 /* 개봉 영상 바로 아래 맺음말: 휴대폰에서는 영상과 글이 한 화면. 그림 세 장과 진료 안내는 다음 칸 */
 .wrap.prm{padding-bottom:clamp(56px,6vw,96px);padding-top:0}
 @media(max-width:720px) and (min-height:480px){
-html{--un:275px;--tl:350px}
+html{--un:275px;--tl:124px}
 .un1.cdk{min-height:var(--cv);padding-top:clamp(38px,calc((var(--cv) - 69.3vw - var(--un))*.5),160px)}
 .un1 .rl figcaption{padding-bottom:36px}
 .wrap.prm{padding-bottom:26px}
@@ -1174,8 +1174,9 @@ html{--un:275px;--tl:350px}
 .un2 .tls li:first-child img{object-position:50% 26%}
 .un2 .tls li{min-height:0}
 .un2 .tls a,.un2 .tls li:first-child a{aspect-ratio:auto;height:100%}
-.un2 .info[id]>summary{min-height:66px}
-.un2 .rq{padding-block:16px 24px;border-top:0}.un2 .rq .eng{margin-bottom:12px}.un2 .rq h2{margin-bottom:12px}.un2 .rq p{margin-bottom:12px;font-size:16px;line-height:1.65}.un2 .rq .how{margin-bottom:0}
+.un2 .info[id]>summary{min-height:80px}
+.rq.cdk{min-height:var(--sv);display:grid;align-content:center;padding-block:44px 24px;border-top:0}
+.rq.cdk+.ke{scroll-snap-align:none}
 }</style>
 </head>
 <body>
@@ -1737,8 +1738,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <style></style>
 
 <style></style>
-<style>.rq{background:#000;color:#f3ecdd;text-align:center}.rq .eng{display:block;letter-spacing:.32em;font-size:12px;color:#d9bf86;margin-bottom:22px}.rq h2{margin:0 0 18px;font-size:clamp(24px,2.8vw,36px)!important;letter-spacing:.01em!important;line-height:1.4!important;text-indent:0!important}.rq p{color:#cfc5b2;margin:0 auto 34px;max-width:32em;line-height:1.75}.rq p{margin-bottom:22px;text-wrap:balance}.rq .how{color:#d9bf86;margin:0 auto;font-size:.95em}</style><section class="band rq" id="request" data-nosnippet><div class="wrap"><span class="eng" lang="en">BY REQUEST</span><h2>궁금한 시술만,<br>말씀해 주신 분께만.</h2><p>받기 전과 뒤를 그린 설명&nbsp;그림은 홈페이지에 싣지 않고,<br>이야기 나눈 분께만 따로 보내 드립니다.</p><p class="how">궁금한 시술 이름을 상담으로 보내 주세요.</p></div></section>
-</div><i class="ke" aria-hidden="true"></i><section class="band real" id="real"><div class="rl1 cdk"><div class="wrap"><p class="epi" lang="en">EPILOGUE</p><h2>5층의 오후</h2></div><div class="fs"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/real-m-z.jpg?v=261224h"><source media="(prefers-reduced-motion:reduce)" srcset="media/real-z.jpg?v=261224h"><source media="(max-width:720px)" srcset="media/real-m-a.jpg?v=261224h"><img src="media/real-a.jpg?v=261224h" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="real-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="real.mp4?v=261224p" type="video/mp4"></video><p class="rcp" data-a="0.8" data-b="3.3">오후의 5층,<br> 불이 켜집니다.</p><p class="rcp" data-a="4.1" data-b="6.4">복도 끝에<br> 켜 둔 불빛 하나,</p><p class="rcp" data-a="7.1" data-b="9.4">조용한 문 하나.</p><p class="rcp" data-a="10.1" data-b="12.4">문을 열면, 한 분의<br> 시간이 시작됩니다.</p><p class="rcp" data-a="13.2" data-b="15.6">서두르지<br> 않으셔도 됩니다.</p><p class="rcp" data-a="16.6" data-b="20.8">원하시는 것을<br> 먼저 적습니다.</p><p class="rcp" data-a="21.8" data-b="24.3">담요 한 장<br> 덮어 드립니다.</p><p class="rcp" data-a="25.6" data-b="28.6">그리고<br> 새 장갑을 낍니다.</p><p class="rcp" data-a="30.0" data-b="33.4">집으로 가시는 길에는,<br> 편지 한 장을 드립니다.</p><div class="rcp rend" data-a="44.5" data-b="99"><p class="rm">시술은 오늘 끝나도,<br> 저의 진료는 계속됩니다.</p><span class="rs"><img src="signature-l.png" width="1100" height="823" loading="lazy" decoding="async" alt=""></span><p class="rn">대표원장</p></div></div></div></section>
+</div><i class="ke" aria-hidden="true"></i><style>.rq{background:#000;color:#f3ecdd;text-align:center}.rq .eng{display:block;letter-spacing:.32em;font-size:12px;color:#d9bf86;margin-bottom:22px}.rq h2{margin:0 0 18px;font-size:clamp(24px,2.8vw,36px)!important;letter-spacing:.01em!important;line-height:1.4!important;text-indent:0!important}.rq p{color:#cfc5b2;margin:0 auto 34px;max-width:32em;line-height:1.75}.rq p{margin-bottom:22px;text-wrap:balance}.rq .how{color:#d9bf86;margin:0 auto;font-size:.95em}</style><section class="band rq cdk" id="request" data-nosnippet><div class="wrap"><span class="eng" lang="en">BY REQUEST</span><h2>궁금한 시술만,<br>말씀해 주신 분께만.</h2><p>받기 전과 뒤를 그린 설명&nbsp;그림은 홈페이지에 싣지 않고,<br>이야기 나눈 분께만 따로 보내 드립니다.</p><p class="how">궁금한 시술 이름을 상담으로 보내 주세요.</p></div></section>
+<i class="ke" aria-hidden="true"></i><section class="band real" id="real"><div class="rl1 cdk"><div class="wrap"><p class="epi" lang="en">EPILOGUE</p><h2>5층의 오후</h2></div><div class="fs"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/real-m-z.jpg?v=261224h"><source media="(prefers-reduced-motion:reduce)" srcset="media/real-z.jpg?v=261224h"><source media="(max-width:720px)" srcset="media/real-m-a.jpg?v=261224h"><img src="media/real-a.jpg?v=261224h" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="real-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="real.mp4?v=261224p" type="video/mp4"></video><p class="rcp" data-a="0.8" data-b="3.3">오후의 5층,<br> 불이 켜집니다.</p><p class="rcp" data-a="4.1" data-b="6.4">복도 끝에<br> 켜 둔 불빛 하나,</p><p class="rcp" data-a="7.1" data-b="9.4">조용한 문 하나.</p><p class="rcp" data-a="10.1" data-b="12.4">문을 열면, 한 분의<br> 시간이 시작됩니다.</p><p class="rcp" data-a="13.2" data-b="15.6">서두르지<br> 않으셔도 됩니다.</p><p class="rcp" data-a="16.6" data-b="20.8">원하시는 것을<br> 먼저 적습니다.</p><p class="rcp" data-a="21.8" data-b="24.3">담요 한 장<br> 덮어 드립니다.</p><p class="rcp" data-a="25.6" data-b="28.6">그리고<br> 새 장갑을 낍니다.</p><p class="rcp" data-a="30.0" data-b="33.4">집으로 가시는 길에는,<br> 편지 한 장을 드립니다.</p><div class="rcp rend" data-a="44.5" data-b="99"><p class="rm">시술은 오늘 끝나도,<br> 저의 진료는 계속됩니다.</p><span class="rs"><img src="signature-l.png" width="1100" height="823" loading="lazy" decoding="async" alt=""></span><p class="rn">대표원장</p></div></div></div></section>
 <i class="ke" aria-hidden="true"></i><section class="band fin dl cdk" id="contact">
   <div class="fs dial" aria-hidden="true"><picture><source media="(prefers-reduced-motion:reduce)" srcset="media/hours-m-z.jpg?v=261225h"><img src="media/hours-m-a.jpg?v=261225h" alt="" width="1080" height="1920" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" disablepictureinpicture disableremoteplayback><source src="hours-m.mp4?v=261225h" type="video/mp4"></video></div>
 <div class="wrap">
@@ -1986,7 +1987,7 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="pair.js?v=261225b" defer></script>
-<script src="card1226/snap.js?v=a1" defer></script>
+<script src="card1226/snap.js?v=a2" defer></script>
 <script src="guard.js?v=261226r" defer></script>
 </body>
 </html>
