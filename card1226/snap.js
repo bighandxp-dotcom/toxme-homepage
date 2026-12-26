@@ -1,0 +1,19 @@
+/* 휴대폰 칸 멈춤 켜고 끄기. 펼치거나 접을 때, 화면 안 이동 때는 꺼 두어 화면이 튀지 않게 하고,
+   한 칸이 화면을 다 덮거나 칸 맨 위에 맞춰 가만히 있으면 다시 켬(필러 칸과 윤곽 · 종아리 칸은 주소창이 없을 때 화면보다 조금 짧음). 손으로 움직인 뒤 두 칸에 걸쳐 멈추면 가까운 선까지 부드럽게 옮긴 다음 켬 */
+(function(){var R=document.documentElement,K=[].slice.call(document.querySelectorAll('.cdk')),t=0,l=0,u=0,f=0;
+function P(){return parseFloat(getComputedStyle(R).scrollPaddingTop)||0}
+function B(){return K.map(function(k){return k.getBoundingClientRect()})}
+function cov(){var h=innerHeight,p=P();return B().some(function(b){return b.top<=p+1&&b.bottom>=h-1})}
+function near(){var h=innerHeight,m=1e9,p=P();B().forEach(function(b){(b.height<h-1?[b.top-p]:[b.top-p,b.bottom-h]).forEach(function(d){if(Math.abs(d)<Math.abs(m))m=d})});return m}
+function tick(){if(f||Date.now()-l<260)return;if(cov()||Math.abs(near())<=1||(scrollY+innerHeight>=R.scrollHeight-2)){clearInterval(t);t=0;R.classList.add('sn')}else if(u){u=0;l=Date.now()+300;scrollBy({top:near(),behavior:'smooth'})}}
+function off(){R.classList.remove('sn');u=0;l=Date.now();if(!t)t=setInterval(tick,130)}
+addEventListener('scroll',function(){if(t)l=Math.max(l,Date.now())},{passive:true});
+addEventListener('touchstart',function(){f=1},{passive:true});
+['touchend','touchcancel'].forEach(function(n){addEventListener(n,function(e){f=e.touches.length;l=Date.now()},{passive:true})});
+['touchmove','wheel','keydown'].forEach(function(n){addEventListener(n,function(){u=1},{passive:true})});
+var q=matchMedia('(max-width:720px) and (min-height:480px)');
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('summary,main button,a[href^="#"]'))off()},true);
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.sb');if(c&&q.matches)scrollTo({top:c.closest('.stp').getBoundingClientRect().top+scrollY-P(),behavior:'smooth'})});
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.sc0');if(!c||!q.matches)return;var s=c.closest('.stp'),k=c.closest('.cdk'),b=k.getBoundingClientRect();
+if(s===k.lastElementChild&&b.height>innerHeight-40)scrollBy({top:b.bottom-innerHeight,behavior:'instant'});else scrollBy({top:b.top-P(),behavior:'instant'})});
+R.classList.add('sn')})();
