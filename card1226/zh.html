@@ -1173,7 +1173,18 @@ html.sn{scroll-snap-type:y mandatory}
 }
 .ld .ltr .ld1{font-family:var(--ks);font-weight:500;color:var(--champ);font-size:clamp(25px,2.1vw,34px);line-height:1.4}
 @media(max-width:720px){.ld .ltr{margin-top:22px}.ld .ltr .ld1{font-size:clamp(24px,7.2vw,31px);margin-bottom:2px}}
-@media(min-width:405px) and (max-width:720px) and (min-height:480px){html{--dr:206px}}</style>
+@media(min-width:405px) and (max-width:720px) and (min-height:480px){html{--dr:206px}}
+/* 맨 끝: 작은 금빛 해시계와 두 줄, 바로 아래 예약 */
+.fin.dl{padding-top:clamp(40px,4vw,72px)}
+.dl .dial{width:min(84vw,460px,calc(var(--cv,100vh)*.44));height:auto;aspect-ratio:1/.72;min-height:0;max-height:none;margin:0 auto;-webkit-mask-image:radial-gradient(56% 60% at 50% 44%,#000 62%,transparent 100%);mask-image:radial-gradient(56% 60% at 50% 44%,#000 62%,transparent 100%)}
+.dl .dial::before,.dl .dial::after{content:none}
+.dl .dial picture{display:contents}
+.dl .dial img,.dl .dial video{position:absolute;z-index:-2;left:0;top:0;width:100%;height:auto;aspect-ratio:9/16;transform:translateY(-42.6%);object-fit:cover}
+.dl .dial video{z-index:-1}
+.dl .dm{margin:clamp(8px,1vw,18px) 0 0;text-align:center;color:var(--champ);font:400 clamp(24px,2.5vw,40px)/1.46 var(--ks);letter-spacing:.01em;word-break:keep-all;text-wrap:balance}
+.dl .ds{margin:clamp(10px,.9vw,16px) 0 clamp(28px,3.4vw,56px);text-align:center;color:#d6cab0;font-size:clamp(16px,1.15vw,20px);line-height:1.7;word-break:keep-all;text-wrap:balance}
+@media(max-width:720px){.fin.dl.cdk{display:flex;flex-direction:column;justify-content:center;padding-top:44px;padding-bottom:26px}.dl>.wrap{width:100%}
+.dl .tri{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:4px 14px}.dl .tri li:first-child{flex:0 0 100%}.dl .tri a,.dl .tri button{min-width:0;padding:10px 12px}.dl .tri li:first-child :is(a,button){margin:0 auto;width:fit-content;min-width:190px}.dl .soc{margin-top:12px}}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
@@ -1744,10 +1755,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <style></style>
 </div><i class="ke" aria-hidden="true"></i><section class="band real" id="real"><div class="rl1 cdk"><div class="wrap"><p class="epi" lang="en">EPILOGUE</p><h2>五楼的午后</h2></div><div class="fs"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/real-m-z.jpg?v=261224h"><source media="(prefers-reduced-motion:reduce)" srcset="media/real-z.jpg?v=261224h"><source media="(max-width:720px)" srcset="media/real-m-a.jpg?v=261224h"><img src="media/real-a.jpg?v=261224h" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="real-m.mp4?v=261224p" media="(max-width:720px)" type="video/mp4"><source src="real.mp4?v=261224p" type="video/mp4"></video><p class="rcp" data-a="0.8" data-b="3.3">五楼的午后，<br>灯亮了。</p><p class="rcp" data-a="4.1" data-b="6.4">走廊尽头，<br>留着一盏灯。</p><p class="rcp" data-a="7.1" data-b="9.4">一扇安静的门。</p><p class="rcp" data-a="10.1" data-b="12.4">推开门，<br>只属于您的时间开始了。</p><p class="rcp" data-a="13.2" data-b="15.6">不必着急，<br>慢慢说。</p><p class="rcp" data-a="16.6" data-b="20.8">先写下<br>您想要的。</p><p class="rcp" data-a="21.8" data-b="24.3">为您<br>盖上一条毛毯。</p><p class="rcp" data-a="25.6" data-b="28.6">再戴上<br>一双新手套。</p><p class="rcp" data-a="30.0" data-b="33.4">临走时，<br>递上一封信。</p><div class="rcp rend" data-a="44.5" data-b="99"><p class="rm">今天的治疗结束了，<br>我的关照仍在继续。</p><span class="rs"><img src="signature-l.png" width="1100" height="823" loading="lazy" decoding="async" alt=""></span><p class="rn">代表院长</p></div></div></div><i class="ke" aria-hidden="true"></i><div class="wrap end cdk"><p class="eb">从头到尾，<br class="mbr">由一人负责。</p><details class="more pf" id="five"><summary><span>TOXME 坚守的五个约定</span><i class="fx"></i></summary><div class="mb"><ul class="pl"><li><h3 data-i="pr1t">面诊和注射是同一位医生</h3><p data-i="pr1">代表院长亲自看诊、亲自说明、亲自注射。</p></li><li><h3 data-i="pr6t">只推荐您需要的</h3><p data-i="pr6">把需要的和不需要的分开说明，选择权在您，我们不催促您做决定。</p></li><li><h3 data-i="pr2t">全新产品当面开封</h3><p data-i="pr2">玻尿酸、水光再生和身体肉毒，均在您面前开封全新产品。除皱针如有需要，也可以当面开封给您看。</p></li><li><h3 data-i="pr3t">公开价格，如实收费</h3><p data-i="pr3">价格公开在官网的诊疗费用页面，三重麻醉也已包含在该价格中。</p></li><li><h3 data-i="pr4t">均按单次收费</h3><p data-i="pr4">不推荐预付多次的疗程卡。套餐也是当天完成的单次组合。</p></li></ul></div></details></div></section>
-<i class="ke" aria-hidden="true"></i><section class="band fin cdk" id="contact">
-  <div class="film2" aria-hidden="true"><video id="film2" muted loop playsinline preload="none" poster="film-poster.jpg" tabindex="-1" disablepictureinpicture disableremoteplayback><source src="film-m.mp4" media="(max-width:820px)" type="video/mp4"><source src="film.mp4" type="video/mp4"></video></div>
-  <p class="sig2" lang="en" aria-hidden="true">Naturally, more you.</p>
+<i class="ke" aria-hidden="true"></i><section class="band fin dl cdk" id="contact">
+  <div class="fs dial" aria-hidden="true"><picture><source media="(prefers-reduced-motion:reduce)" srcset="media/hours-m-z.jpg?v=261225h"><img src="media/hours-m-a.jpg?v=261225h" alt="" width="1080" height="1920" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" disablepictureinpicture disableremoteplayback><source src="hours-m.mp4?v=261225h" type="video/mp4"></video></div>
 <div class="wrap">
+  <p class="dm">一日之中，<br class="mbr">能雕琢的面容不多。</p>
+  <p class="ds">十点至三点半，皆出自一人之手。</p>
   <h2 class="vh">咨询 · 价格 · 来院路线</h2>
   <ul class="tri"><li><button type="button" data-copy="toxmeclinic">微信咨询<small>toxmeclinic</small></button></li><li><a href="fees.html#zh">价格</a></li><li><a href="map/zh.html">来院路线</a></li></ul>
   <p class="soc">
