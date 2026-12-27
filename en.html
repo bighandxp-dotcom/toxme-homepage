@@ -1271,6 +1271,12 @@ html[lang^=zh] .cu2 :is(.cu-h,li),html[lang^=ja] .cu2 :is(.cu-h,li){word-break:n
 .un1 .wrap.prm{padding-bottom:clamp(8px,calc(10px + var(--r)*.12),26px)}
 .hero:not(.ov)~.k7,.un1:not(.ov)+.k8{scroll-snap-align:none}
 }</style>
+<style id="visit-css">/* 맨 끝 오시는 길 칸: 보이는 화면(--sv)에 맞춰 맨 윗선에만 멈춤. 칸 밑의 검은 여백은 주소창이 숨을 때 자리. 화면이 넉넉하면(--g) 줄 사이도 넓어짐 */
+@media(max-width:720px) and (min-height:480px){
+.visit.cdk{--g:max(0px,calc(var(--sv) - 558px));display:flex;flex-direction:column;justify-content:center;min-height:var(--sv);margin-bottom:calc(var(--cv) - var(--sv));padding:50px 0 8px}
+.visit.cdk>.wrap{width:100%}
+.visit .info dl{gap:2px}.visit .info dt{line-height:22px}.visit .info dd{font-size:clamp(13.8px,4.32vw,16px);letter-spacing:-.008em;line-height:clamp(24px,calc(24px + var(--g)*.06),28px);margin-bottom:clamp(12px,calc(12px + var(--g)*.06),16px)}.visit .info dd small{font-size:13px;line-height:20px}.visit .info .adr{margin-top:6px;font-size:13.5px}.visit .tls2{margin-top:8px}
+}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->

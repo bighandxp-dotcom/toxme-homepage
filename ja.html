@@ -1324,6 +1324,12 @@ html[data-lang=ja] .gd li{--p:clamp(6px,calc(7px + var(--r)*.055),18px)}html[dat
 .un1 .wrap.prm{padding-bottom:clamp(8px,calc(10px + var(--r)*.12),26px)}
 .hero:not(.ov)~.k7,.un1:not(.ov)+.k8{scroll-snap-align:none}
 }</style>
+<style id="visit-css">/* 맨 끝 오시는 길 칸: 보이는 화면(--sv)에 맞춰 맨 윗선에만 멈춤. 칸 밑의 검은 여백은 주소창이 숨을 때 자리. 화면이 넉넉하면(--g) 줄 사이도 넓어짐 */
+@media(max-width:720px) and (min-height:480px){
+.visit.cdk{--g:max(0px,calc(var(--sv) - 558px));display:flex;flex-direction:column;justify-content:center;min-height:var(--sv);margin-bottom:calc(var(--cv) - var(--sv));padding:50px 0 8px}
+.visit.cdk>.wrap{width:100%}
+.visit .info dd{line-height:clamp(26px,calc(26px + var(--g)*.05),29px);margin-bottom:11px}.visit .info dd small{line-height:clamp(21px,calc(21px + var(--g)*.05),25px)}.visit .tls2{margin-top:12px}
+}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
