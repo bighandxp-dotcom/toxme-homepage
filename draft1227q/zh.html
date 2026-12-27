@@ -1289,7 +1289,7 @@ html[lang^=zh] .cu2 :is(.cu-h,li),html[lang^=ja] .cu2 :is(.cu-h,li){word-break:n
 }</style>
 <style id="guide-css">/* 첫 서울 방문 안내: 휴대폰에서 네 가지 안내가 한 컷, 위챗 QR 이 한 컷(중국어). 보이는 화면(--sv)에 맞춰 맨 윗선에만 멈춤.
    칸 밑의 검은 여백은 주소창이 숨을 때 자리. .ov(넘침)는 snap.js 가 잼. PC 는 그대로 */
-.gd .gqn,.gd .gqh,.gd .gqt{display:none}.gd li span u{text-decoration:none}
+.gd .gqn,.gd .gqh,.gd .gqt{display:none}.gd li span u{text-decoration:none}.gd li span em{font-style:normal}
 @media(max-width:720px) and (min-height:480px){
 .gd.cdk{scroll-snap-align:none;padding-block:0;background:#000}
 .gd .gdg{display:block}
@@ -1302,7 +1302,7 @@ html[lang^=zh] .cu2 :is(.cu-h,li),html[lang^=ja] .cu2 :is(.cu-h,li){word-break:n
 .gd li:last-child{border-bottom:1px solid var(--line2)}
 .gd li i{font-size:14px;line-height:1.9}.gd li b{font-size:18px;line-height:1.45}
 .gd li span{margin-top:2px;font-size:14.5px;line-height:1.6;text-wrap:balance}
-.gd li span u{display:none}
+.gd li span u{display:none}.gd li span em{display:inline-block}
 .gd li .adr{margin-top:2px;padding:3px 0 1px;font-size:14.5px}
 html[data-lang=ja] .gd h2{font-size:clamp(22px,7.1vw,32px)}
 @media(max-width:359px){html[data-lang=ja] .gd li{--p:7px}html[data-lang=ja] .gd li span{font-size:14px;line-height:1.55}html[data-lang=ja] .gd1.cdk{padding-block:44px 6px}html[data-lang=ja] .gd ol{margin-top:10px}}
@@ -1436,8 +1436,8 @@ html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
   <ol>
     <li><i>01</i><div><b>添加微信</b><span>发送想咨询的项目和来韩日期即可。</span></div></li>
     <li><i>02</i><div><b>出示地址</b><span>复制韩文地址，给司机看就能到。</span><button type="button" class="adr" data-addr="서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호 톡스미의원">复制韩文地址</button></div></li>
-    <li><i>03</i><div><b>当天完成</b><span>面诊与注射当天完成，可使用银联、Visa 等海外卡。</span></div></li>
-    <li><i>04</i><div><b>回国之后</b><span>次日问候。如有不适，请用微信告诉我们。</span></div></li>
+    <li><i>03</i><div><b>当天完成</b><span>面诊与注射当天完成，<em>可使用银联、Visa 等海外卡。</em></span></div></li>
+    <li><i>04</i><div><b>回国之后</b><span>次日问候。<em>如有不适，请用微信告诉我们。</em></span></div></li>
   </ol></div>
   <div class="gdq gd2 cdk"><p class="gqn" lang="en">WECHAT</p><p class="gqh">从预约到回国之后，<br>都可以用微信找到我们。</p><span class="plate"><img src="wechat-qr.png?v=261224r2" width="800" height="800" loading="lazy" decoding="async" alt="托斯美诊所微信二维码"></span><p class="gid">toxmeclinic</p><p class="gqt"><span class="in">长按二维码，识别后添加好友</span><button type="button" class="out" data-copy="toxmeclinic">复制微信号</button></p></div>
 </div></section>
