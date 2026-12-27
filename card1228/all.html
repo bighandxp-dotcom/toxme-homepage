@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>전부 훑기</title><style>body{margin:0;background:#fff;color:#000;font:12px/1.4 monospace}iframe{border:0;position:absolute;top:0;opacity:.02;pointer-events:none}pre{white-space:pre-wrap;position:relative;z-index:2;margin:0}</style></head><body><pre id="o">재는 중</pre><script>
+/* 쪽 전체를 16px 간격으로 훑어, 손을 뗐을 때 멈추는 자리를 모두 적음. 칸 윗선이면 0. l=쪽들 w,h,cv,sv */
+var P=new URLSearchParams(location.search),h=+(P.get('h')||558),L=(P.get('l')||'../index').split(','),o=document.getElementById('o'),O=[],n=L.length;
+function W(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function fin(){n--;o.textContent=(n?'재는 중 '+n:'다됨')+'\n'+O.filter(Boolean).join('\n')}
+setTimeout(function(){L.forEach(function(l,i){var f=document.createElement('iframe');f.style.cssText='width:'+(P.get('w')||320)+'px;height:'+h+'px;left:'+i*200+'px';f.setAttribute('aria-hidden','true');f.src=l+'.html?'+Math.random()+'#nocount';f.onload=function(){run(f,l,i).catch(function(e){O[i]='■ '+l+' 오류 '+e;fin()})};document.body.appendChild(f)})},1200);
+async function run(f,l,i){var w=f.contentWindow,d=w.document,D=d.documentElement,z=d.createElement('style');z.textContent='html::-webkit-scrollbar{display:none}';d.head.appendChild(z);D.style.setProperty('--cv',(P.get('cv')||608)+'px');D.style.setProperty('--sv',(P.get('sv')||558)+'px');d.querySelectorAll('img').forEach(function(x){x.loading='eager'});await W(4500);
+var K=[].filter.call(d.querySelectorAll('.cdk'),function(k){return w.getComputedStyle(k).scrollSnapAlign!=='none'});
+function nm(k){return k.id||'.'+k.className.split(' ').filter(function(c){return !/^(cdk|fit|wrap|lxp|scn|fm|r|l|band)$/.test(c)})[0]}
+var T=K.map(function(k){return [nm(k),Math.round(k.getBoundingClientRect().top+w.scrollY),Math.round(k.offsetHeight),0,{}]}),end=Math.round(D.scrollHeight-h);
+for(var y=0;y<=end;y+=16){w.scrollTo({top:y,behavior:'instant'});await new Promise(function(r){w.requestAnimationFrame(function(){w.requestAnimationFrame(r)})});var s=Math.round(w.scrollY),c=null;T.forEach(function(t){if(t[1]<=s+2)c=t});if(!c)continue;var v=s-c[1];if(Math.abs(v)<=2)c[3]++;else c[4][v]=(c[4][v]||0)+1}
+O[i]='■ '+l+' 칸 '+T.length+' 끝 '+end+'\n'+T.map(function(t){var k=Object.keys(t[4]);return t[0]+(t[3]?'':'(0없음)')+(k.length?' ['+t[2]+'] '+k.slice(0,8).join(' ')+(k.length>8?' … '+k[k.length-1]:''):'')}).join(' · ');fin()}
+</script></body></html>
