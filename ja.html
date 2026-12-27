@@ -1282,6 +1282,37 @@ html[data-lang=en] .tru.cdk{--e:42px}html[lang^=zh] .tru.cdk{--e:26px}
 html[data-lang=en] .su2 .lq span{font-size:14px;letter-spacing:.01em}
 html[lang^=zh] .cu2 :is(.cu-h,li),html[lang^=ja] .cu2 :is(.cu-h,li){word-break:normal}
 }</style>
+<style id="guide-css">/* 첫 서울 방문 안내: 휴대폰에서 네 가지 안내가 한 컷, 위챗 QR 이 한 컷(중국어). 보이는 화면(--sv)에 맞춰 맨 윗선에만 멈춤.
+   칸 밑의 검은 여백은 주소창이 숨을 때 자리. .ov(넘침)는 snap.js 가 잼. PC 는 그대로 */
+.gd .gqn,.gd .gqh,.gd .gqt{display:none}.gd li span u{text-decoration:none}.gd li span em{font-style:normal}
+@media(max-width:720px) and (min-height:480px){
+.gd.cdk{scroll-snap-align:none;padding-block:0;background:#000}
+.gd .gdg{display:block}
+.gd1.cdk,.gd2.cdk{min-height:var(--sv);margin-bottom:calc(var(--cv) - var(--sv));box-sizing:border-box;display:grid;align-content:center;--r:calc(var(--sv) - 558px)}
+.gd1.cdk{padding-block:48px 12px;margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%);background:radial-gradient(70% 46% at 50% 0,rgba(197,160,89,.13),transparent 70%)}
+.gd h2{font-size:clamp(25px,8.2vw,36px);line-height:1.34}
+.gd1 .gl0{display:none}
+.gd ol{margin:clamp(12px,calc(16px + var(--r)*.1),34px) 0 0}
+.gd li{--p:clamp(8px,calc(10px + var(--r)*.055),19px);padding-block:var(--p);grid-template-columns:36px minmax(0,1fr)}
+.gd li:last-child{border-bottom:1px solid var(--line2)}
+.gd li i{font-size:14px;line-height:1.9}.gd li b{font-size:18px;line-height:1.45}
+.gd li span{margin-top:2px;font-size:14.5px;line-height:1.6}
+.gd li span u{display:none}.gd li span em{display:inline-block}
+.gd li .adr{margin-top:2px;padding:3px 0 1px;font-size:14.5px}
+html[data-lang=ja] .gd h2{font-size:clamp(22px,7.1vw,32px)}
+html[data-lang=ja] .gd li{--p:clamp(6px,calc(7px + var(--r)*.055),18px)}html[data-lang=ja] .gd li span{font-size:14px;line-height:1.55}html[data-lang=ja] .gd1.cdk{padding-block:44px 6px}html[data-lang=ja] .gd ol{margin-top:clamp(8px,calc(10px + var(--r)*.12),32px)}
+.gdq:not(.gd2){display:none}
+.gd2.cdk{padding-block:46px 14px;justify-items:center;background:radial-gradient(66% 40% at 50% 56%,rgba(197,160,89,.17),transparent 72%)}
+.gd2 .gqn{display:block;margin:0;font:400 15px/1.5 "Marcellus",serif;letter-spacing:.2em;text-indent:.2em;color:var(--gold)}
+.gd2 .gqh{display:block;margin:8px 0 0;font-family:var(--ks);font-size:clamp(22px,7.1vw,32px);line-height:1.46;color:var(--champ)}
+.gd2 .plate{width:min(66vw,calc(var(--sv)*.4));margin:clamp(20px,calc(24px + var(--r)*.12),44px) auto 0}
+.gd2 .gid{margin:clamp(12px,calc(14px + var(--r)*.06),24px) 0 0;font-size:22px;line-height:1.3}
+.gd2 .gqt{display:block;margin:clamp(6px,calc(8px + var(--r)*.04),14px) 0 0;font-size:15px;line-height:1.6;color:var(--ink)}
+.gd2 .gqt .in,html.in-wx .gd2 .gqt .out{display:none}html.in-wx .gd2 .gqt .in{display:inline}
+.gd2 .gqt .out{position:relative;padding:4px 0 2px;background:none;border:0;border-bottom:1px solid var(--brass);color:var(--champ);font-size:15px;cursor:pointer}
+.gd2 .gqt .out::after{content:"";position:absolute;inset:-10px -24px}
+#guide:not(:has(.ov))~.k6{scroll-snap-align:none}
+}</style>
 </head>
 <body>
 <!-- 로고 부품(간판의 TOXME · 장식 문양 · 톡스미의원을 따 온 것). 머리 줄 · 맨 아래 · 문양에서 불러 씀 -->
@@ -1398,19 +1429,19 @@ html:not([data-lang=ko]) .ld .lsn h2.nm{letter-spacing:.04em}
 </div></div></section>
 <style></style>
 <i class="ke k1" aria-hidden="true"></i><section class="band gd cdk" id="guide"><div class="wrap gdg">
-  <div><h2>はじめてのソウルでも、<br>どうぞ安心して。</h2>
+  <div class="gd1 cdk"><h2>はじめてのソウルでも、<br>どうぞ安心して。</h2>
   <ol>
-    <li><i>01</i><div><b>日にちを選ぶ</b><span>Instagram、KakaoTalk、WeChatの中から、お使いのものでご連絡ください。予約ページで日にちを選ぶこともできます。</span></div></li>
+    <li><i>01</i><div><b>日にちを選ぶ</b><span>Instagram、KakaoTalk、WeChatの中から、お使いのものでご連絡ください。<u>予約ページで日にちを選ぶこともできます。</u></span></div></li>
     <li><i>02</i><div><b>住所を見せる</b><span>韓国語の住所をコピーして、運転手さんに見せるだけです。</span><button type="button" class="adr" data-addr="서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호 톡스미의원">韓国語の住所をコピー</button></div></li>
-    <li><i>03</i><div><b>その日に終わる</b><span>カウンセリングから施術まで1日で終わります。Visaなど海外発行のカードもご利用いただけます。</span></div></li>
-    <li><i>04</i><div><b>ご帰国のあと</b><span>翌日にごあいさつをお送りします。気になることは、いつでもお知らせください。</span></div></li>
+    <li><i>03</i><div><b>その日に終わる</b><span><u>カウンセリングから施術まで1日で終わります。</u>Visaなど海外発行のカードもご利用いただけます。</span></div></li>
+    <li><i>04</i><div><b>ご帰国のあと</b><span>翌日にごあいさつをお送りします。<em>気になることは、</em><em>いつでもお知らせください。</em></span></div></li>
   </ol></div>
   <div class="gdq"><p class="gid" lang="en">ONE DOCTOR,<br>ONE PATIENT</p></div>
 </div></section>
 
 <style></style>
 <style></style>
-<i class="ke" aria-hidden="true"></i><section class="band sumul lx cdk" id="sumul" data-nosnippet><div class="scn fm su r su1 cdk"><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-su-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-su-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-su-m-a.jpg?v=261223t"><img src="media/f-su-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-su-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-su.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">スムルヨンギ <small style="font-size:.45em;letter-spacing:.05em;color:var(--mute)">스물연기</small></h2><p class="msg">舞台に立つ前に、<br>まず、きめから。</p></div></div></div></div>
+<i class="ke k6" aria-hidden="true"></i><section class="band sumul lx cdk" id="sumul" data-nosnippet><div class="scn fm su r su1 cdk"><div class="fs mob"><picture><source media="(prefers-reduced-motion:reduce) and (max-width:720px)" srcset="media/f-su-m-z.jpg?v=261223t"><source media="(prefers-reduced-motion:reduce)" srcset="media/f-su-z.jpg?v=261223t"><source media="(max-width:720px)" srcset="media/f-su-m-a.jpg?v=261223t"><img src="media/f-su-a.jpg?v=261223t" alt="" width="1920" height="1080" loading="lazy" decoding="async"></picture><video class="fvid" muted playsinline preload="none" data-hold tabindex="-1" aria-hidden="true" disablepictureinpicture disableremoteplayback><source src="f-su-m.mp4?v=261223t" media="(max-width:720px)" type="video/mp4"><source src="f-su.mp4?v=261223t" type="video/mp4"></video><div class="wrap ftw"><div class="ftx"><h2 class="nm3">スムルヨンギ <small style="font-size:.45em;letter-spacing:.05em;color:var(--mute)">스물연기</small></h2><p class="msg">舞台に立つ前に、<br>まず、きめから。</p></div></div></div></div>
 <div class="su2 cdk fit"><ul class="lq"><li><img src="media/four-1.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">스</b><span><i>きめ</i>スキントックス</span></li><li><img src="media/four-2.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">물</b><span><i>うるおい</i>水光注射</span></li><li><img src="media/four-3.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">연</b><span><i>はり</i>サーモン注射</span></li><li><img src="media/four-4.jpg?v=261223t" alt="" width="800" height="932" loading="lazy" decoding="async"><b aria-hidden="true">기</b><span><i>トーン</i>しみ・トーンケア</span></li></ul>
 <div class="wrap sue"><p class="sut">二十歳のきめを<br class="mbr">思い出すスキンケア</p><p class="sud">きめ、うるおい、はり、トーン。<br class="mbr">四つの施術を一度に行う<span class="nb">シグネチャーです。</span></p></div>
 </div>
@@ -1898,7 +1929,7 @@ go();[150,500,1000,1800,3000].forEach(function(ms){setTimeout(go,ms)});addEventL
 </script>
 <script>/* 큰 제목이 화면보다 넓으면 한 줄에 들어갈 때까지 줄임 */(function(){var S='.sgn .sh .big,.cp.t .c0,.cp.k .c0';function fit(){document.querySelectorAll(S).forEach(function(e){e.style.fontSize='';var w=document.documentElement.clientWidth-40,r=document.createRange();r.selectNodeContents(e);var x=r.getBoundingClientRect().width;if(x>w){var c=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(c*w/x*.98)+'px';x=r.getBoundingClientRect().width;if(x>w)e.style.fontSize=(parseFloat(e.style.fontSize)*w/x*.98)+'px'}})}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('resize',fit)})()</script>
 <script src="ask.js?v=261225b" defer></script>
-<script src="snap.js?v=261227c" defer></script>
+<script src="snap.js?v=261227g" defer></script>
 <script src="guard.js?v=261226r" defer></script>
 </body>
 </html>
