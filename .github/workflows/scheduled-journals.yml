@@ -1,0 +1,68 @@
+name: 예약 저널 (12-29, 12-30, 12-31)
+
+# 승인된 저널 세 편을 정해진 날에 한 편씩 올린다.
+# 그날의 글이 이미 있으면 아무것도 하지 않고, 만들기나 점검이 하나라도 실패하면 아무것도 올리지 않는다.
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 매일 오전 9시(한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scheduled-journals
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 오늘 올릴 글 고르기
+        id: pick
+        run: |
+          d=$(TZ=Asia/Seoul date +%F)
+          case "$d" in
+            2026-12-29) w=booster; f=journal/skin-booster-types.html ;;
+            2026-12-30) w=couture; f=journal/seumul-and-couture-zh.html ;;
+            2026-12-31) w=wait;    f=journal/when-we-wait.html ;;
+            *) w= ;;
+          esac
+          if [ -n "$w" ] && [ -e "$f" ]; then echo "이미 올라가 있음: $f"; w=; fi
+          echo "which=$w" >> "$GITHUB_OUTPUT"
+          echo "date=$d" >> "$GITHUB_OUTPUT"
+      - name: 만들기
+        if: steps.pick.outputs.which != ''
+        run: python3 .github/scheduled-journals/build.py "${{ steps.pick.outputs.which }}" "${{ steps.pick.outputs.date }}"
+      - name: 점검 (깨진 링크, 사이트맵, RSS)
+        if: steps.pick.outputs.which != ''
+        run: |
+          python3 - <<'PY'
+          import re, os, sys, xml.etree.ElementTree as ET
+          bad = []
+          for root, _, files in os.walk('journal'):
+              for n in files:
+                  if not n.endswith('.html'): continue
+                  p = os.path.join(root, n); s = open(p, encoding='utf-8').read()
+                  for href in re.findall(r'href="([^"#?]+)', s):
+                      if href.startswith(('http', 'mailto:', 'tel:', '//', 'javascript:')): continue
+                      t = os.path.normpath(os.path.join(root, href))
+                      if href.endswith('/'): t = os.path.join(t, 'index.html')
+                      if not os.path.exists(t): bad.append((p, href))
+          ET.parse('sitemap.xml'); ET.parse('rss.xml')
+          locs = re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml', encoding='utf-8').read())
+          if len(locs) != len(set(locs)): sys.exit('사이트맵에 같은 주소가 두 번 있음')
+          if bad: sys.exit('깨진 링크: %r' % bad[:10])
+          print('점검 통과')
+          PY
+      - name: 올리기
+        if: steps.pick.outputs.which != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A journal media sitemap.xml rss.xml llms.txt
+          git commit -m "예약 저널: ${{ steps.pick.outputs.which }} (${{ steps.pick.outputs.date }})"
+          git push origin HEAD:main
