@@ -968,4 +968,31 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/body/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/body/"/>
   </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skin-booster-types.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-booster-types.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-booster-types-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-booster-types-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-booster-types.html"/>
+    <image:image><image:loc>https://toxme.co.kr/media/journal/skin-booster-types.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skin-booster-types-zh.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-booster-types.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-booster-types-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-booster-types-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-booster-types.html"/>
+    <image:image><image:loc>https://toxme.co.kr/media/journal/skin-booster-types.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/skin-booster-types-en.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/skin-booster-types.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/skin-booster-types-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/skin-booster-types-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/skin-booster-types.html"/>
+    <image:image><image:loc>https://toxme.co.kr/media/journal/skin-booster-types.jpg</image:loc></image:image>
+  </url>
 </urlset>
