@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""저널 세 묶음을 홈페이지 저장소에 넣는다. 저장소 맨 위에서:
+"""저널 여섯 묶음을 홈페이지 저장소에 넣는다. 저장소 맨 위에서:
    python3 build.py booster 2026-12-29   (스킨부스터 네 가지, 한·중·영)
    python3 build.py couture 2026-12-30   (스물연기와 스킨 쿠튀르, 중·영 번역판)
    python3 build.py wait 2026-12-31      (권하지 않는 날, 한·중·영)
+   python3 build.py contour 2027-01-05   (윤곽주사, 한·중·영)
+   python3 build.py both 2027-01-12      (보톡스와 필러, 한·중·영)
+   python3 build.py nose 2027-01-21      (코 조각주사, 한·중·영)
 날짜는 실제 올리는 날로. 올리기 전 원장님 '올려'가 필요하다. 사진 두 장은 build.py 옆에 있다."""
 import sys,re,json,os,shutil,html,subprocess
 S='https://toxme.co.kr/journal/';W="https://naver.me/GvWGALz5"
@@ -194,6 +197,7 @@ q=[('Can I have injections if I have acne or a breakout?','If the area to be tre
 ('I had a toxin injection a few days ago. Can I add more?','Toxin settles in between two and four weeks. Before that, we suggest waiting. Tell us the date and the area treated.'),
 ('Can I come for a consultation only?','Yes. You do not have to decide that day. We are open Monday to Friday, 10:00 to 15:30, by appointment, and closed on weekends and Korean public holidays.')],
 rel='<a href="before-your-visit-en.html">Five things to tell us before your consultation</a><br>Read next: <a href="planning-around-a-date-en.html">Counting back from your date</a> · <a href="first-visit-en.html">Your first visit, step by step</a>'))
+P.update(json.loads(rd(os.path.join(HERE,'jan.json'))))   # 1월 세 편(contour, both, nose). 문장은 jan.json에서 고친다
 L=dict(ko=dict(suf='',hl='ko',at='ko',n='톡스미의원 TOXME CLINIC',c='톡스미의원',idx='index.html',tpl='seumul-yeongi.html',faq='자주 묻는 질문',vis='방문 안내',
  v='톡스미의원은 예약제로 운영합니다. 비용은 <a href="../fees.html" style="color:#ecdcb2;border-bottom:1px solid #8c7239">비급여 진료비용 안내</a>에서, 예약 가능한 시간은 네이버 예약에서 보실 수 있습니다.',lab='한국어',
  rv='의료진 감수 · 톡스미의원 대표원장(의사)이 직접 상담하고 시술하는 내용을 바탕으로 썼습니다. <a href="../#doctor">의료진 소개</a> · '),
