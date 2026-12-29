@@ -151,7 +151,7 @@ b='''<p class="lead">미루는 편이 나은 날이 있습니다. 시술할 자�
 q=[('뾰루지나 여드름이 있어도 시술받을 수 있나요?','시술할 자리에 염증이 있다면 가라앉은 뒤로 미루시기를 권합니다. 자리와 정도에 따라 다르므로 대표원장이 직접 보고 정합니다.'),
 ('보톡스를 맞은 지 며칠 안 됐는데 더 맞아도 되나요?','보톡스는 2~4주 사이에 자리를 잡습니다. 그 전이라면 더하기보다 기다려 보시기를 권합니다. 받으신 날짜와 부위를 알려 주시면 상담이 정확해집니다.'),
 ('상담만 받고 돌아가도 되나요?','네. 그날 정하지 않으셔도 괜찮습니다. 톡스미의원은 평일 오전 10시부터 오후 3시 30분까지 예약제로 진료하고, 토요일·일요일·공휴일은 쉽니다.')],
-rel='<a href="before-your-visit.html">상담 전에 알려 주시면 좋은 다섯 가지</a>'),
+rel='<a href="before-your-visit.html">상담 전에 알려 주시면 좋은 다섯 가지</a><br>함께 읽을 글: <a href="skin-toxin.html">피부 결을 위한 보톡스, 스킨톡스</a> · <a href="first-visit.html">처음 오시는 날, 흐름 그대로</a>'),
 zh=dict(t='皮肤敏感、长痘时能做医美注射吗？院长会建议改期的三种情况',h='有些日子，我们会说"今天先不做"',
 d='长痘发炎、上次的肉毒或玻尿酸还没稳定、想做的项目和想要的样子不一致。托斯美诊所代表院长写下会建议改期的三种情况，以及来首尔之前可以先告诉我们的事。',
 alt='从托斯美诊所治疗室内看到的门，暖光落在门把手上',
@@ -175,7 +175,7 @@ b='''<p class="lead">有些日子，改期更合适：想做的部位正在发�
 q=[('脸上长痘，还能做注射项目吗？','如果想做的部位正在发炎，建议等平静之后再做。位置和程度不同，情况也不同，由代表院长看过后决定。'),
 ('几天前刚打过肉毒，可以再加吗？','肉毒在2至4周之间稳定。在那之前，我们建议先等一等。请告诉我们注射的日期和部位。'),
 ('可以只面诊，当天不做吗？','可以，当天不做决定也没有关系。看诊时间为周一至周五10:00至15:30，预约制，周六、周日及韩国公休日休诊。')],
-rel='<a href="before-your-visit-zh.html">面诊之前，请先告诉我们五件事</a>'),
+rel='<a href="before-your-visit-zh.html">面诊之前，请先告诉我们五件事</a><br>延伸阅读: <a href="square-jaw-zh.html">脸显方：是肉，还是咬肌？</a> · <a href="first-visit-zh.html">初次到访，一步一步</a>'),
 en=dict(t='Can I Get Injections with Irritated Skin? Three Times We Suggest Waiting',h='Some Days, We Say Not Today',
 d='A breakout where the needle would go, recent toxin or filler that has not settled, or a treatment that does not match what you want. The head doctor of TOXME CLINIC in Seoul on when waiting is the better choice.',
 alt='A closed treatment room door at TOXME CLINIC, warm light resting on the handle',
@@ -193,7 +193,7 @@ b='''<p class="lead">Some days, waiting is the better choice: when the area is i
 q=[('Can I have injections if I have acne or a breakout?','If the area to be treated is inflamed, we suggest waiting until it calms down. It depends on where and how much, so the head doctor decides after seeing it.'),
 ('I had a toxin injection a few days ago. Can I add more?','Toxin settles in between two and four weeks. Before that, we suggest waiting. Tell us the date and the area treated.'),
 ('Can I come for a consultation only?','Yes. You do not have to decide that day. We are open Monday to Friday, 10:00 to 15:30, by appointment, and closed on weekends and Korean public holidays.')],
-rel='<a href="before-your-visit-en.html">Five things to tell us before your consultation</a>'))
+rel='<a href="before-your-visit-en.html">Five things to tell us before your consultation</a><br>Read next: <a href="planning-around-a-date-en.html">Counting back from your date</a> · <a href="first-visit-en.html">Your first visit, step by step</a>'))
 L=dict(ko=dict(suf='',hl='ko',at='ko',n='톡스미의원 TOXME CLINIC',c='톡스미의원',idx='index.html',tpl='seumul-yeongi.html',faq='자주 묻는 질문',vis='방문 안내',
  v='톡스미의원은 예약제로 운영합니다. 비용은 <a href="../fees.html" style="color:#ecdcb2;border-bottom:1px solid #8c7239">비급여 진료비용 안내</a>에서, 예약 가능한 시간은 네이버 예약에서 보실 수 있습니다.',lab='한국어',
  rv='의료진 감수 · 톡스미의원 대표원장(의사)이 직접 상담하고 시술하는 내용을 바탕으로 썼습니다. <a href="../#doctor">의료진 소개</a> · '),
@@ -224,7 +224,9 @@ for l in langs:
   org={"@type":"MedicalClinic","@id":"https://toxme.co.kr/#clinic","name":x['c'],"url":"https://toxme.co.kr/"}
   art={"@context":"https://schema.org","@type":"Article","headline":a['t'],"description":a['d'],"inLanguage":x['at'],"datePublished":date,"dateModified":date,"mainEntityOfPage":url,"author":org,"publisher":org,"image":IMG}
   fq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":r}} for q,r in a['q']]}
-  J=''.join(f'<script type="application/ld+json">{json.dumps(o,ensure_ascii=False)}</script>\n' for o in(art,fq))
+  hs=dict(ko='',zh='zh.html',en='en.html')[l];jn=dict(ko='저널',zh='诊所手记',en='Journal')[l];U='https://toxme.co.kr/'
+  bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":v} for i,(n,v) in enumerate([(x['c'],U+hs),(jn,U+'journal/'+hs),(a['h'],url)])]}
+  J=''.join(f'<script type="application/ld+json">{json.dumps(o,ensure_ascii=False)}</script>\n' for o in(art,fq,bc))
   sub(r'(<script type="application/ld\+json">.*?</script>\s*)+',J)
   sub(r'(<nav class="lang"[^>]*>).*?</nav>',re.search(r'<nav class="lang"[^>]*>',T).group(0)+nav(l)+'</nav>')
   cap=f'\n<figcaption style="margin-top:10px;font-size:13px;color:#8f897e">{a["cap"]}</figcaption>' if 'cap' in a else ''
@@ -233,7 +235,7 @@ for l in langs:
 <h1>{a['h']}</h1>
 <p class="kick" lang="en">ONE DOCTOR, ONE PATIENT.</p>
 <figure>
-<img src="../{p['img']}" width="{p['wh'][0]}" height="{p['wh'][1]}" alt="{e(a['alt'])}" decoding="async">{cap}
+<img src="../{p['img']}" width="{p['wh'][0]}" height="{p['wh'][1]}" alt="{e(a['alt'])}" fetchpriority="high" decoding="async">{cap}
 </figure>
 {a['b']}
 <h2>{x['faq']}</h2>
