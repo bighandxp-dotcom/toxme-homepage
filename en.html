@@ -1861,7 +1861,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <dt data-i="v_at">Address</dt>
         <dd><span data-i="v_a">#508, 5F Solatium City, <span class="bl">12 Gangnam-daero 53-gil, Seocho-gu, Seoul</span></span><small>About 2 minutes on foot from Gangnam Station, Exit 5</small><small data-only="zh en">서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호</small><button type="button" class="adr" data-only="zh en" data-addr="서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호 톡스미의원" data-i="v_cp">Copy the Korean address</button></dd>
         <dt data-i="v_ht">Hours</dt>
-        <dd><span data-i="v_hx">Mon to Fri, 10:00 to 15:30 · by appointment<br>Closed weekends and Korean public holidays</span></dd>
+        <dd><span data-i="v_hx">Mon to Fri, 10:00 to 15:30 · by appointment<br>Closed weekends and Korean public holidays</span><small id="seol" style="display:none">Closed for Seollal, Saturday 6 to Tuesday 9 February.<br>We reopen on Wednesday 10 February at 10:00.</small></dd><script>/* 설 휴진 한 줄: 한국 날짜로 2027-01-25부터 02-09까지만 보임 */(function(){var e=document.getElementById('seol'),d=new Date(Date.now()+324e5).toISOString().slice(0,10);if(e&&d>='2027-01-25'&&d<='2027-02-09')e.style.display='block'})();</script>
         <dt data-i="v_pt">Parking</dt>
         <dd data-i="v_p">Parking in the building · no time limit</dd>
         <dt data-i="v_ft">Fees</dt>

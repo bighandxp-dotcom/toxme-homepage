@@ -1721,7 +1721,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <dt data-i="v_at">住所</dt>
         <dd><span data-i="v_a">ソウル特別市瑞草区江南大路53ギル12 <span class="bl">ソラティウムシティ5階508号</span></span><small>江南駅5番出口から徒歩約2分</small><small data-only="ja en">서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호</small><button type="button" class="adr" data-only="ja en" data-addr="서울 서초구 강남대로53길 12, 솔라티움시티 5층 508호 톡스미의원" data-i="v_cp">韓国語の住所をコピー</button></dd>
         <dt data-i="v_ht">診療時間</dt>
-        <dd><span data-i="v_hx">月曜~金曜 10:00~15:30 · 予約制<br>土曜・日曜・韓国の祝日は休診</span></dd>
+        <dd><span data-i="v_hx">月曜~金曜 10:00~15:30 · 予約制<br>土曜・日曜・韓国の祝日は休診</span><small id="seol" style="display:none">2月6日（土）から9日（火）は旧正月のため休診です。<br>10日（水）10:00より診療します。</small></dd><script>/* 설 휴진 한 줄: 한국 날짜로 2027-01-25부터 02-09까지만 보임 */(function(){var e=document.getElementById('seol'),d=new Date(Date.now()+324e5).toISOString().slice(0,10);if(e&&d>='2027-01-25'&&d<='2027-02-09')e.style.display='block'})();</script>
         <dt data-i="v_pt">駐車場</dt>
         <dd data-i="v_p">ビルの駐車場をご利用いただけます · 時間の制限なし</dd>
       </dl>
