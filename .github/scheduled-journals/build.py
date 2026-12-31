@@ -8,6 +8,7 @@
    python3 build.py nose 2027-01-21      (코 조각주사, 한·중·영)
 날짜는 실제 올리는 날로. 올리기 전 원장님 '올려'가 필요하다. 사진 두 장은 build.py 옆에 있다."""
 import sys,re,json,os,shutil,html,subprocess
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import nx
 S='https://toxme.co.kr/journal/';W="https://naver.me/GvWGALz5"
 which,date=sys.argv[1],sys.argv[2];dd=date.replace('-','. ')
 HERE=os.path.dirname(os.path.abspath(__file__));rd=lambda p:open(p,encoding='utf-8').read()
@@ -252,6 +253,7 @@ for l in langs:
   if '.rv{' not in T:sub(r'</style>\s*(?=<script|</head>)','.rv{margin:48px 0 0;padding-top:20px;border-top:1px solid #24211d;font-size:13px;line-height:1.8;color:#a59f93}.rv a{color:#ecdcb2;border-bottom:1px solid #4a4335}\n</style>\n')
   if 'h3{' not in T:sub(r'\.rv\{','h3{margin:22px 0 6px;font:500 17px/1.5 "Noto Serif KR","Noto Serif SC",Georgia,serif;color:#ecdcb2}\n.rv{')
   if l=='zh':assert 'data-copy="toxmeclinic"' in T   # 위챗 상담 단추는 이제 틀에 들어 있음
+  T=nx.fix(T,l)   # 함께 읽을 글과 집계 스크립트
   wr(f'journal/{slug}{x["suf"]}.html',T)
   i='journal/'+x['idx'];s=rd(i);assert slug+x['suf']+'.html"' not in s
   li=f'<li><a href="{slug}{x["suf"]}.html"><time datetime="{date}">{DD(l)}</time><span class="tt">{html.escape(a["t"],quote=False)}</span><span class="sm">{html.escape(a["d"],quote=False)}</span></a></li>\n'
@@ -269,4 +271,8 @@ subprocess.run([sys.executable,'tools/make_rss.py'],check=True)
 if which!='couture':
   s=rd('llms.txt');k='- [리쥬란, 권하기 전에 먼저 살피는 것]';assert k in s
   wr('llms.txt',s.replace(k,f'- [{p["ko"]["t"]}]({S}{slug}.html)\n'+k,1))
+if which=='contour':   # 첫 화면 윤곽주사 칸의 '이야기 읽기'를 이 글로 바꿈
+  for f,u in(('index.html',''),('zh.html','-zh'),('en.html','-en')):
+    s=rd(f);k=f'href="journal/jawline{u}.html" data-jr="contour"'
+    if s.count(k)==1:wr(f,s.replace(k,f'href="journal/contour-injection{u}.html" data-jr="contour"'))
 print('done',which,date)

@@ -101,5 +101,30 @@ th{color:#a59f93;font-weight:400}
 <li>이름표: yt 유튜브, ig 인스타그램, th 스레드, fb 페이스북, gmap 구글 지도, kakao 카카오, wechat 위챗, xhs 샤오홍슈, clip 네이버 클립, blog 네이버 블로그, cafe 네이버 카페, line 라인, sms 환자 문자(2026-12-24부터), google 구글 검색, naver 네이버 검색, bing 빙, etc 그 밖</li>
 <li>share-friend: 안부 문자 공유로 온 방문(2026-12-30부터)</li>
 </ul>
+<h1 id="read" style="margin-top:64px">저널과 시술, 달마다 보기 <small style="font-size:13px;color:#a59f93">2026-12-31부터</small></h1>
+<p>글마다 본 수와 끝까지 읽은 수, 첫 화면 시술 칸마다 본 수와 머문 수입니다. 달과 언어를 고르고 불러오면 30초쯤 걸려 표가 채워집니다.</p>
+<p><select id="rm" aria-label="달"></select> <select id="rl" aria-label="언어"><option value="ko">한국어</option><option value="zh">중국어</option><option value="en">영어</option></select> <button type="button" id="rb">불러오기</button> <span id="rs"></span></p>
+<style>#rm,#rl,#rb{padding:10px 14px;background:#0b0a09;color:#ecdcb2;border:1px solid #8c7239;font:inherit;font-size:15px}#rb{cursor:pointer}#rt td:nth-child(n+2),#rt th:nth-child(n+2){text-align:right;white-space:nowrap}</style>
+<div id="rt"></div>
+<ul>
+<li>저널 본 수: 글을 3초 넘게 화면에 둔 기기. 끝까지 읽은 수: 글 끝까지 내려가고 20초 넘게 본 기기.</li>
+<li>시술 본 수: 그 칸을 2초 넘게 본 기기. 머문 수: 합쳐서 10초 넘게 본 기기. PC에서는 나란히 놓인 두 칸이 함께 세어질 수 있습니다.</li>
+<li>모두 기기마다 하루 한 번만 셉니다. 쿠키와 개인 정보는 없습니다. 세지 않으려면 주소 끝에 #nocount 를 한 번 붙여 엽니다.</li>
+<li>주소로 읽을 때: jv-달-글(본 수), je-달-글(끝까지), jf-달-온곳(home 첫 화면, list 저널 목록, next 다른 글, page 다른 화면, google·naver·kakao 같은 바깥, direct 바로), sv-달-언어-칸(본 수), ss-달-언어-칸(머문 수). 달은 2027-01처럼 쓰고, 주로 볼 때는 달 자리에 w와 월요일 날짜(w2027-01-04)를 씁니다. 예: <a href="https://abacus.jasoncameron.dev/get/toxme-co-kr/jv-2027-01-forehead-filler" rel="noopener">jv-2027-01-forehead-filler</a></li>
+</ul>
+<script>(function(){var G='https://abacus.jasoncameron.dev/get/toxme-co-kr/',$=function(i){return document.getElementById(i)},w=function(n){return new Promise(function(r){setTimeout(r,n)})};
+var now=new Date(Date.now()+324e5).toISOString().slice(0,7),y=2026,m=12,o='';while(true){var k=y+'-'+('0'+m).slice(-2);o='<option value="'+k+'">'+y+'년 '+m+'월</option>'+o;if(k>=now)break;m++;if(m>12){m=1;y++}}$('rm').innerHTML=o;
+async function get(k){for(var i=0;i<4;i++){try{var r=await fetch(G+k,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(r.status===404)return 0;if(r.ok)return (await r.json()).value||0}catch(e){}await w(2500)}return null}
+function table(h,rows){rows.sort(function(a,b){return b[1]-a[1]||b[2]-a[2]});var e=function(s){return String(s).replace(/[&<>]/g,function(c){return'&#'+c.charCodeAt(0)+';'})};return '<table><tr>'+h.map(function(x){return'<th>'+x+'</th>'}).join('')+'</tr>'+rows.map(function(r){return'<tr>'+r.map(function(x){return'<td>'+(x===null?'못 읽음':e(x))+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
+$('rb').addEventListener('click',async function(){var b=this,M=$('rm').value,l=$('rl').value,sf=l==='ko'?'':'-'+l;b.disabled=true;$('rt').innerHTML='';
+var d=new DOMParser().parseFromString(await (await fetch('journal/'+(l==='ko'?'index':l)+'.html',{cache:'no-store'})).text(),'text/html'),A=[].slice.call(d.querySelectorAll('ul.list a')).map(function(a){return[a.getAttribute('href').replace('.html',''),a.querySelector('.tt').textContent]});
+var S=[['sumul','스물연기'],['couture','스킨 쿠튀르'],['forehead','이마 쿠튀르'],['lips','볼륨입꼬리'],['skintox','스킨톡스'],['body','승무원주사'],['contour','윤곽주사'],['bodyline','종아리 · 승모근 보톡스']],F=[['home','첫 화면'],['list','저널 목록'],['next','다른 글에서 이어서'],['page','홈페이지 다른 화면'],['google','구글'],['naver','네이버'],['kakao','카카오'],['yt','유튜브'],['ig','인스타그램'],['th','스레드'],['wechat','위챗'],['sms','문자'],['etc','그 밖의 사이트'],['direct','주소로 바로']],n=A.length*2+S.length*2+F.length,c=0,J=[],T=[],W=[];
+async function q(k){$('rs').textContent=(++c)+' / '+n;var v=await get(k);await w(420);return v}
+for(var i=0;i<S.length;i++)T.push([S[i][1],await q('sv-'+M+'-'+l+'-'+S[i][0]),await q('ss-'+M+'-'+l+'-'+S[i][0])]);
+var hs='<h2 style="font-size:17px;font-weight:400;color:#ecdcb2;margin-top:34px">',out=hs+'시술 칸</h2>'+table(['시술','본 수','10초 넘게'],T);$('rt').innerHTML=out;
+for(i=0;i<A.length;i++)J.push([A[i][1],await q('jv-'+M+'-'+A[i][0]),await q('je-'+M+'-'+A[i][0])]);
+out+=hs+'저널</h2>'+table(['글','본 수','끝까지'],J);$('rt').innerHTML=out;
+for(i=0;i<F.length;i++)W.push([F[i][1],await q('jf-'+M+'-'+F[i][0])]);
+out+=hs+'저널로 온 길 (모든 언어)</h2>'+table(['온 곳','기기 수'],W);$('rt').innerHTML=out;$('rs').textContent='다 불러왔습니다';b.disabled=false})})();</script>
 </body>
 </html>

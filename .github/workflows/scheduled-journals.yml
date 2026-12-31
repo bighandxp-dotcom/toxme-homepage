@@ -4,10 +4,10 @@ name: 예약 저널 (12-29~31, 1-05, 1-12, 1-21)
 # 그날의 글이 이미 있으면 아무것도 하지 않고, 만들기나 점검이 하나라도 실패하면 아무것도 올리지 않는다.
 on:
   schedule:
-    # 정각(0분)은 깃허브가 자주 건너뛰어서 12-29에 돌지 않았음 → 붐비지 않는 분으로 두 번
-    - cron: "13 0 * * *"   # 매일 오전 9시 13분(한국 시간)
-    - cron: "43 1 * * *"   # 놓쳤을 때 다시, 오전 10시 43분(이미 올라가 있으면 아무것도 안 함)
-    - cron: "23 3 * * *"   # 그래도 놓쳤을 때, 오후 12시 23분
+    # 깃허브 예약은 몇 시간씩 늦거나 건너뛸 때가 있음(12-30에는 여섯 시간 늦음) → 새벽부터 한 시간마다 두고, 오전 9시 전에는 올리지 않음.
+    # 그날 글이 이미 올라가 있으면 아무것도 하지 않음
+    - cron: "13 18-23 * * *"   # 오전 3시 13분~8시 13분(한국 시간)
+    - cron: "13 0-6 * * *"     # 오전 9시 13분~오후 3시 13분
   workflow_dispatch:
 
 permissions:
@@ -37,6 +37,7 @@ jobs:
             2027-01-21) w=nose;    f=journal/slim-nose.html ;;
             *) w= ;;
           esac
+          if [ -n "$w" ] && [ "$(TZ=Asia/Seoul date +%H)" -lt 9 ]; then echo "아직 오전 9시 전"; w=; fi
           if [ -n "$w" ] && [ -e "$f" ]; then echo "이미 올라가 있음: $f"; w=; fi
           echo "which=$w" >> "$GITHUB_OUTPUT"
           echo "date=$d" >> "$GITHUB_OUTPUT"
@@ -69,6 +70,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A journal media sitemap.xml rss.xml llms.txt
+          git add -A journal media sitemap.xml rss.xml llms.txt index.html zh.html en.html
           git commit -m "예약 저널: ${{ steps.pick.outputs.which }} (${{ steps.pick.outputs.date }})"
           git push origin HEAD:main
