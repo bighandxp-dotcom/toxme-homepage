@@ -1018,4 +1018,31 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/seumul-and-couture.html"/>
     <image:image><image:loc>https://toxme.co.kr/media/journal/seumul-and-couture.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/when-we-wait.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/when-we-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/when-we-wait-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/when-we-wait-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/when-we-wait.html"/>
+    <image:image><image:loc>https://toxme.co.kr/media/journal/when-we-wait.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/when-we-wait-zh.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/when-we-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/when-we-wait-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/when-we-wait-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/when-we-wait.html"/>
+    <image:image><image:loc>https://toxme.co.kr/media/journal/when-we-wait.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://toxme.co.kr/journal/when-we-wait-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://toxme.co.kr/journal/when-we-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://toxme.co.kr/journal/when-we-wait-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toxme.co.kr/journal/when-we-wait-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toxme.co.kr/journal/when-we-wait.html"/>
+    <image:image><image:loc>https://toxme.co.kr/media/journal/when-we-wait.jpg</image:loc></image:image>
+  </url>
 </urlset>
