@@ -1,6 +1,6 @@
-name: 예약 저널 (12-29~31, 1-05, 1-12, 1-21)
+name: 예약 저널 (1-05, 1-08, 1-12, 1-15, 1-19, 1-21)
 
-# 승인된 저널 여섯 편을 정해진 날에 한 편씩 올린다.
+# 승인된 저널을 정해진 날에 한 편씩 올린다.
 # 그날의 글이 이미 있으면 아무것도 하지 않고, 만들기나 점검이 하나라도 실패하면 아무것도 올리지 않는다.
 on:
   schedule:
@@ -33,7 +33,10 @@ jobs:
             2026-12-30) w=couture; f=journal/seumul-and-couture-zh.html ;;
             2026-12-31) w=wait;    f=journal/when-we-wait.html ;;
             2027-01-05) w=contour; f=journal/contour-injection.html ;;
+            2027-01-08) w=jowl;    f=journal/jowl-sculpting.html ;;
             2027-01-12) w=both;    f=journal/toxin-and-filler.html ;;
+            2027-01-15) w=light;   f=journal/no-laser.html ;;
+            2027-01-19) w=rolling; f=journal/rolling-injection.html ;;
             2027-01-21) w=nose;    f=journal/slim-nose.html ;;
             *) w= ;;
           esac

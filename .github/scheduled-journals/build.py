@@ -6,6 +6,9 @@
    python3 build.py contour 2027-01-05   (윤곽주사, 한·중·영)
    python3 build.py both 2027-01-12      (보톡스와 필러, 한·중·영)
    python3 build.py nose 2027-01-21      (코 조각주사, 한·중·영)
+   python3 build.py jowl 2027-01-08      (심부볼 조각주사, 문답, 한·중·영)
+   python3 build.py light 2027-01-15     (레이저 없는 병원, 편지, 한·중·영)
+   python3 build.py rolling 2027-01-19   (롤링주사, 한 바이알 이야기, 한·중·영)
 날짜는 실제 올리는 날로. 올리기 전 원장님 '올려'가 필요하다. 사진 두 장은 build.py 옆에 있다."""
 import sys,re,json,os,shutil,html,subprocess
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import nx
@@ -199,6 +202,8 @@ q=[('Can I have injections if I have acne or a breakout?','If the area to be tre
 ('Can I come for a consultation only?','Yes. You do not have to decide that day. We are open Monday to Friday, 10:00 to 15:30, by appointment, and closed on weekends and Korean public holidays.')],
 rel='<a href="before-your-visit-en.html">Five things to tell us before your consultation</a><br>Read next: <a href="planning-around-a-date-en.html">Counting back from your date</a> · <a href="first-visit-en.html">Your first visit, step by step</a>'))
 P.update(json.loads(rd(os.path.join(HERE,'jan.json'))))   # 1월 세 편(contour, both, nose). 문장은 jan.json에서 고친다
+P.update(json.loads(rd(os.path.join(HERE,'jan2.json'))))   # 1월 둘째 세 편(jowl, light, rolling). 문장은 jan2.json에서 고친다. 'q'가 없는 글은 자주 묻는 질문·방문 안내 칸을 두지 않는다
+JC='.jq{margin:clamp(30px,5vw,44px) 0;padding-left:22px;border-left:1px solid #c5a059;font:400 clamp(20px,3.4vw,27px)/1.65 "Noto Serif KR","Noto Serif SC",Georgia,serif}article .jq{color:#ecdcb2}.js{margin:36px 0 0;text-align:right;font:400 17px/1.7 "Noto Serif KR","Noto Serif SC",Georgia,serif}article .js{color:#ecdcb2}.jp{margin-top:36px;padding-top:24px;border-top:1px solid #24211d;font-size:15px}.jp b{font-weight:400;color:#ecdcb2}.jt i{display:block;margin-bottom:8px;font-style:normal;font-size:13px;letter-spacing:.14em;color:#c5a059}article table{width:100%;margin:clamp(40px,6vw,56px) 0 30px;border-collapse:collapse;font-size:15px;line-height:1.65}article th,article td{padding:14px 12px 14px 0;border-bottom:1px solid #24211d;text-align:left;vertical-align:top;font-weight:300;color:#cbcac5}article th{font-weight:400;color:#ecdcb2}article td:first-child{width:27%;color:#a59f93}article .jm{font-size:14.5px;color:#a59f93}'
 L=dict(ko=dict(suf='',hl='ko',at='ko',n='톡스미의원 TOXME CLINIC',c='톡스미의원',idx='index.html',tpl='seumul-yeongi.html',faq='자주 묻는 질문',vis='방문 안내',
  v='톡스미의원은 예약제로 운영합니다. 비용은 <a href="../fees.html" style="color:#ecdcb2;border-bottom:1px solid #8c7239">비급여 진료비용 안내</a>에서, 예약 가능한 시간은 네이버 예약에서 보실 수 있습니다.',lab='한국어',
  rv='의료진 감수 · 톡스미의원 대표원장(의사)이 직접 상담하고 시술하는 내용을 바탕으로 썼습니다. <a href="../#doctor">의료진 소개</a> · '),
@@ -228,31 +233,32 @@ for l in langs:
   for k,v in(('title',full),('description',a['d']),('url',url),('image',IMG)):sub(rf'<meta property="og:{k}" content="[^"]*">',f'<meta property="og:{k}" content="{e(v)}">')
   org={"@type":"MedicalClinic","@id":"https://toxme.co.kr/#clinic","name":x['c'],"url":"https://toxme.co.kr/"}
   art={"@context":"https://schema.org","@type":"Article","headline":a['t'],"description":a['d'],"inLanguage":x['at'],"datePublished":date,"dateModified":date,"mainEntityOfPage":url,"author":org,"publisher":org,"image":IMG}
-  fq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":r}} for q,r in a['q']]}
+  fq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":r}} for q,r in(a['q'] if 'q' in a else [(u,re.sub('<[^>]+>','',' '.join(re.findall(r'<p[^>]*>(.*?)</p>',v,re.S)))) for u,v in re.findall(r'<h2>([^<]*[?？])</h2>(.*?)(?=<h2|$)',a['b'],re.S)])]}
   hs=dict(ko='',zh='zh.html',en='en.html')[l];jn=dict(ko='저널',zh='诊所手记',en='Journal')[l];U='https://toxme.co.kr/'
   bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":v} for i,(n,v) in enumerate([(x['c'],U+hs),(jn,U+'journal/'+hs),(a['h'],url)])]}
-  J=''.join(f'<script type="application/ld+json">{json.dumps(o,ensure_ascii=False)}</script>\n' for o in(art,fq,bc))
+  J=''.join(f'<script type="application/ld+json">{json.dumps(o,ensure_ascii=False)}</script>\n' for o in(art,fq,bc) if o.get('mainEntity',1))
   sub(r'(<script type="application/ld\+json">.*?</script>\s*)+',J)
   sub(r'(<nav class="lang"[^>]*>).*?</nav>',re.search(r'<nav class="lang"[^>]*>',T).group(0)+nav(l)+'</nav>')
   cap=f'\n<figcaption style="margin-top:10px;font-size:13px;color:#8f897e">{a["cap"]}</figcaption>' if 'cap' in a else ''
   A=f'''<article>
 <p class="eb"><a href="{'./' if l=='ko' else x['idx']}" lang="en">JOURNAL</a><time datetime="{date}">{DD(l)}</time></p>
-<h1>{a['h']}</h1>
+<h1>{a.get('hh',a['h'])}</h1>
 <p class="kick" lang="en">ONE DOCTOR, ONE PATIENT.</p>
 <figure>
 <img src="../{p['img']}" width="{p['wh'][0]}" height="{p['wh'][1]}" alt="{e(a['alt'])}" fetchpriority="high" decoding="async">{cap}
 </figure>
 {a['b']}
-<h2>{x['faq']}</h2>
+'''+(f'''<h2>{x['faq']}</h2>
 '''+'\n'.join(f'<h3>{q}</h3>\n<p>{r}</p>' for q,r in a['q'])+f'''
 <h2>{x['vis']}</h2>
 <p>{x['v']}</p>
-<p class="rv">{x['rv']}{a['rel']}</p>
+''' if 'q' in a else '')+f'''<p class="rv">{x['rv']}{a['rel']}</p>
 </article>'''
   sub(r'<article>.*</article>',A)
   if '.rv{' not in T:sub(r'</style>\s*(?=<script|</head>)','.rv{margin:48px 0 0;padding-top:20px;border-top:1px solid #24211d;font-size:13px;line-height:1.8;color:#a59f93}.rv a{color:#ecdcb2;border-bottom:1px solid #4a4335}\n</style>\n')
   if 'h3{' not in T:sub(r'\.rv\{','h3{margin:22px 0 6px;font:500 17px/1.5 "Noto Serif KR","Noto Serif SC",Georgia,serif;color:#ecdcb2}\n.rv{')
   if l=='zh':assert 'data-copy="toxmeclinic"' in T   # 위챗 상담 단추는 이제 틀에 들어 있음
+  if 'q' not in a:sub(r'\.rv\{',JC+'\n.rv{')
   T=nx.fix(T,l)   # 함께 읽을 글과 집계 스크립트
   wr(f'journal/{slug}{x["suf"]}.html',T)
   i='journal/'+x['idx'];s=rd(i);assert slug+x['suf']+'.html"' not in s
